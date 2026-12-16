@@ -212,17 +212,18 @@ export default function PracticePage({
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
       
-      {/* Top Controls: Filter & Toggles Bar */}
-      <div className="space-y-3 bg-white dark:bg-slate-900 p-4 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-sm">
+      {/* Top Controls: Clean Unified Toolbar */}
+      <div className="space-y-3 bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200/90 dark:border-slate-800 shadow-sm">
         
         {/* Row 1: Filter Pills */}
         <div className="flex items-center justify-between gap-3 flex-wrap">
           <div className="flex items-center gap-1.5 overflow-x-auto pb-1 sm:pb-0">
             <button
+              type="button"
               onClick={() => setFilterMode('all')}
-              className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition ${
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition cursor-pointer ${
                 filterMode === 'all'
-                  ? 'bg-indigo-600 text-white shadow-sm'
+                  ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900 shadow-sm'
                   : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
               }`}
             >
@@ -230,10 +231,11 @@ export default function PracticePage({
             </button>
 
             <button
+              type="button"
               onClick={() => setFilterMode('unanswered')}
-              className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition ${
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition cursor-pointer ${
                 filterMode === 'unanswered'
-                  ? 'bg-indigo-600 text-white shadow-sm'
+                  ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900 shadow-sm'
                   : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
               }`}
             >
@@ -241,11 +243,12 @@ export default function PracticePage({
             </button>
 
             <button
+              type="button"
               onClick={() => setFilterMode('wrong')}
-              className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition flex items-center gap-1 ${
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition flex items-center gap-1 cursor-pointer ${
                 filterMode === 'wrong'
                   ? 'bg-rose-600 text-white shadow-sm'
-                  : 'bg-slate-100 dark:bg-slate-800 text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40'
+                  : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-rose-50 hover:text-rose-600 dark:hover:bg-rose-950/40 dark:hover:text-rose-400'
               }`}
             >
               <AlertCircle className="w-3.5 h-3.5" />
@@ -253,11 +256,12 @@ export default function PracticePage({
             </button>
 
             <button
+              type="button"
               onClick={() => setFilterMode('bookmarked')}
-              className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition flex items-center gap-1 ${
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition flex items-center gap-1 cursor-pointer ${
                 filterMode === 'bookmarked'
                   ? 'bg-amber-600 text-white shadow-sm'
-                  : 'bg-slate-100 dark:bg-slate-800 text-amber-600 dark:text-amber-400 hover:bg-amber-50 dark:hover:bg-amber-950/40'
+                  : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-amber-50 hover:text-amber-700 dark:hover:bg-amber-950/40 dark:hover:text-amber-400'
               }`}
             >
               <Bookmark className="w-3.5 h-3.5" />
@@ -271,7 +275,7 @@ export default function PracticePage({
                   setSelectedPart(e.target.value);
                   setCurrentIndex(0);
                 }}
-                className="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 max-w-[200px] sm:max-w-[260px] truncate"
+                className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 max-w-[200px] sm:max-w-[260px] truncate cursor-pointer"
                 title="Lọc theo phần kiến thức"
               >
                 <option value="all">Tất cả các phần ({questions.length})</option>
@@ -287,72 +291,78 @@ export default function PracticePage({
           {/* Action buttons: Chấm điểm & Danh sách */}
           <div className="flex items-center gap-2">
             <button
+              type="button"
               onClick={() => setIsRickRollOpen(true)}
-              className="flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold text-amber-800 dark:text-amber-300 bg-amber-100/90 dark:bg-amber-950/70 border border-amber-300 dark:border-amber-800 hover:bg-amber-200 dark:hover:bg-amber-900 transition shadow-sm active:scale-95"
+              className="flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700 transition cursor-pointer"
               title="Xem bảng điểm & xem Rick Roll"
             >
-              <span>🕺</span>
-              <span className="hidden sm:inline">Rick Roll ({answeredTotal}/{questions.length})</span>
+              <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+              <span className="hidden sm:inline tabular-nums">Thống kê ({answeredTotal}/{questions.length})</span>
             </button>
 
             <button
+              type="button"
               onClick={() => setIsScoreReportOpen(true)}
-              className="flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-900/60 hover:bg-emerald-100 dark:hover:bg-emerald-900 transition shadow-sm active:scale-95"
+              className="flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700 transition cursor-pointer tabular-nums"
               title="Xem bảng điểm chi tiết, xếp loại học lực và phân tích từng phần kiến thức"
             >
-              <Award className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
+              <Award className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />
               <span>Chấm điểm ({Object.keys(practiceAnswers).length}/{questions.length})</span>
             </button>
 
             {/* Drawer button */}
             <button
+              type="button"
               onClick={() => setIsDrawerOpen(true)}
-              className="flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-900/60 hover:bg-indigo-100 dark:hover:bg-indigo-900 transition"
+              className="flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-white bg-indigo-600 hover:bg-indigo-700 transition shadow-sm cursor-pointer tabular-nums"
             >
-              <Layers className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />
+              <Layers className="w-3.5 h-3.5" />
               <span>Danh sách ({filteredQuestions.length})</span>
             </button>
           </div>
         </div>
 
         {/* Row 2: Action Toggles (Auto-Next & Shuffle) */}
-        <div className="pt-2 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3 flex-wrap text-xs">
+        <div className="pt-2.5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3 flex-wrap text-xs">
           
           <div className="flex items-center gap-2 flex-wrap">
             
             {/* Toggle Tự động chuyển câu */}
             <button
+              type="button"
               onClick={toggleAutoNext}
-              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-medium border transition ${
+              className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg font-medium border transition cursor-pointer ${
                 autoNext
-                  ? 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border-emerald-300 dark:border-emerald-800'
-                  : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 border-slate-200 dark:border-slate-700'
+                  ? 'bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800'
+                  : 'bg-slate-50 dark:bg-slate-800/60 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700'
               }`}
               title="Tự động chuyển sang câu tiếp sau khi chọn đúng 1.2s"
             >
               <Zap className={`w-3.5 h-3.5 ${autoNext ? 'text-emerald-600 dark:text-emerald-400 fill-current' : ''}`} />
-              <span>Tự động chuyển câu: <strong>{autoNext ? 'BẬT' : 'TẮT'}</strong></span>
+              <span>Tự chuyển câu: <strong>{autoNext ? 'BẬT' : 'TẮT'}</strong></span>
             </button>
 
             {/* Toggle Đảo câu hỏi */}
             <div className="flex items-center gap-1">
               <button
+                type="button"
                 onClick={toggleShuffle}
-                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-medium border transition ${
+                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg font-medium border transition cursor-pointer ${
                   isShuffled
-                    ? 'bg-purple-50 dark:bg-purple-950/60 text-purple-700 dark:text-purple-300 border-purple-300 dark:border-purple-800'
-                    : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 border-slate-200 dark:border-slate-700'
+                    ? 'bg-indigo-50 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300 border-indigo-200 dark:border-indigo-800'
+                    : 'bg-slate-50 dark:bg-slate-800/60 text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700'
                 }`}
                 title="Xáo trộn thứ tự các câu hỏi trong ngân hàng đề"
               >
                 <Shuffle className="w-3.5 h-3.5" />
-                <span>Đảo câu hỏi: <strong>{isShuffled ? 'ĐANG BẬT' : `GỐC (1-${questions.length})`}</strong></span>
+                <span>Đảo câu: <strong>{isShuffled ? 'BẬT' : `GỐC (1-${questions.length})`}</strong></span>
               </button>
 
               {isShuffled && (
                 <button
+                  type="button"
                   onClick={handleReshuffle}
-                  className="px-2.5 py-1.5 rounded-xl bg-purple-100 dark:bg-purple-900/60 text-purple-700 dark:text-purple-300 hover:bg-purple-200 font-semibold flex items-center gap-1 transition"
+                  className="px-2.5 py-1.5 rounded-lg bg-indigo-50 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800 hover:bg-indigo-100 font-semibold flex items-center gap-1 transition cursor-pointer"
                   title="Xáo trộn lại một lần nữa"
                 >
                   <Dices className="w-3.5 h-3.5" />
@@ -366,8 +376,9 @@ export default function PracticePage({
           {/* Nút Làm lại từ đầu */}
           <div className="flex items-center gap-2">
             <button
+              type="button"
               onClick={onOpenResetModal}
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-semibold border text-rose-600 dark:text-rose-400 bg-rose-50/80 dark:bg-rose-950/40 border-rose-200 dark:border-rose-900/60 hover:bg-rose-100 dark:hover:bg-rose-900/50 hover:border-rose-300 transition active:scale-95 shadow-sm"
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg font-semibold border text-slate-600 dark:text-slate-300 bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 hover:text-rose-600 dark:hover:text-rose-400 hover:border-rose-300 transition cursor-pointer"
               title="Làm lại từ đầu (Xóa tiến độ ôn tập hoặc xóa sạch toàn bộ)"
             >
               <RotateCcw className="w-3.5 h-3.5" />
@@ -375,7 +386,7 @@ export default function PracticePage({
             </button>
 
             <span className="text-slate-400 dark:text-slate-500 font-mono text-[11px] hidden md:inline">
-              {isShuffled ? 'Chế độ: Đảo ngẫu nhiên' : 'Chế độ: Tuần tự chuẩn'}
+              {isShuffled ? 'Đảo ngẫu nhiên' : 'Tuần tự chuẩn'}
             </span>
           </div>
 
@@ -385,14 +396,15 @@ export default function PracticePage({
 
       {/* Auto-Next Progress Banner */}
       {isAutoNexting && (
-        <div className="flex items-center justify-between px-4 py-2.5 rounded-2xl bg-indigo-600 text-white shadow-lg shadow-indigo-500/25 text-xs sm:text-sm font-semibold animate-pop">
+        <div className="flex items-center justify-between px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-indigo-600 text-white shadow-md text-xs sm:text-sm font-semibold animate-pop">
           <div className="flex items-center gap-2">
-            <Zap className="w-4 h-4 text-amber-300 animate-pulse" />
+            <Zap className="w-4 h-4 text-emerald-400" />
             <span>Chính xác! Đang tự động chuyển sang câu tiếp theo...</span>
           </div>
           <button
+            type="button"
             onClick={cancelAutoNext}
-            className="px-2.5 py-1 rounded-lg bg-white/20 hover:bg-white/30 text-white text-xs font-bold transition flex items-center gap-1"
+            className="px-2.5 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-white text-xs font-bold transition flex items-center gap-1 cursor-pointer"
           >
             <X className="w-3 h-3" />
             <span>Dừng</span>
@@ -403,13 +415,13 @@ export default function PracticePage({
       {/* Progress Bar */}
       {filteredQuestions.length > 0 && (
         <div className="space-y-1.5">
-          <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 font-medium px-1 tabular-nums">
+          <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 font-medium px-0.5 tabular-nums">
             <span>Tiến độ: Câu {currentIndex + 1} / {filteredQuestions.length}</span>
-            <span>{progressPercent}%</span>
+            <span className="font-mono font-semibold text-slate-700 dark:text-slate-300">{progressPercent}%</span>
           </div>
-          <div className="w-full h-2.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+          <div className="w-full h-2 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
             <div 
-              className="h-full bg-amber-600 rounded-full transition-all duration-300"
+              className="h-full bg-indigo-600 dark:bg-indigo-500 rounded-full transition-all duration-300"
               style={{ width: `${progressPercent}%` }}
             />
           </div>

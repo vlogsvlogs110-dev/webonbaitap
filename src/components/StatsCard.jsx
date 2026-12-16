@@ -8,68 +8,45 @@ export default function StatsCard({
   color = 'indigo', 
   onClick 
 }) {
-  const colorMap = {
-    indigo: {
-      bg: 'bg-indigo-50 dark:bg-indigo-950/40',
-      text: 'text-indigo-600 dark:text-indigo-400',
-      border: 'border-indigo-100 dark:border-indigo-900/50',
-      iconBg: 'bg-indigo-100 dark:bg-indigo-900/60'
-    },
-    emerald: {
-      bg: 'bg-emerald-50 dark:bg-emerald-950/40',
-      text: 'text-emerald-600 dark:text-emerald-400',
-      border: 'border-emerald-100 dark:border-emerald-900/50',
-      iconBg: 'bg-emerald-100 dark:bg-emerald-900/60'
-    },
-    rose: {
-      bg: 'bg-rose-50 dark:bg-rose-950/40',
-      text: 'text-rose-600 dark:text-rose-400',
-      border: 'border-rose-100 dark:border-rose-900/50',
-      iconBg: 'bg-rose-100 dark:bg-rose-900/60'
-    },
-    amber: {
-      bg: 'bg-amber-50 dark:bg-amber-950/40',
-      text: 'text-amber-600 dark:text-amber-400',
-      border: 'border-amber-100 dark:border-amber-900/50',
-      iconBg: 'bg-amber-100 dark:bg-amber-900/60'
-    },
-    purple: {
-      bg: 'bg-purple-50 dark:bg-purple-950/40',
-      text: 'text-purple-600 dark:text-purple-400',
-      border: 'border-purple-100 dark:border-purple-900/50',
-      iconBg: 'bg-purple-100 dark:bg-purple-900/60'
-    }
+  const accentTextMap = {
+    indigo: 'text-indigo-600 dark:text-indigo-400',
+    emerald: 'text-emerald-600 dark:text-emerald-400',
+    rose: 'text-rose-600 dark:text-rose-400',
+    amber: 'text-amber-600 dark:text-amber-400',
+    purple: 'text-slate-700 dark:text-slate-300',
   };
 
-  const scheme = colorMap[color] || colorMap.indigo;
+  const iconAccent = accentTextMap[color] || accentTextMap.indigo;
+  const Tag = onClick ? 'button' : 'div';
 
   return (
-    <div 
+    <Tag
+      type={onClick ? 'button' : undefined}
       onClick={onClick}
-      className={`p-5 rounded-2xl border ${scheme.border} ${scheme.bg} backdrop-blur-sm transition-all duration-200 ${
-        onClick ? 'cursor-pointer hover:shadow-md hover:-translate-y-0.5' : ''
+      className={`w-full text-left p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm transition-all duration-150 ${
+        onClick ? 'cursor-pointer hover:border-slate-300 dark:hover:border-slate-700 hover:shadow-md active:scale-[0.99]' : ''
       }`}
     >
-      <div className="flex items-center justify-between">
-        <div>
-          <p className="text-xs font-medium text-slate-500 dark:text-slate-400 uppercase tracking-wider">
+      <div className="flex items-start justify-between gap-3">
+        <div className="min-w-0">
+          <p className="text-[11px] font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider truncate">
             {title}
           </p>
-          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1">
+          <h3 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mt-1.5 tabular-nums tracking-tight">
             {value}
           </h3>
           {subtitle && (
-            <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
+            <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 truncate">
               {subtitle}
             </p>
           )}
         </div>
         {Icon && (
-          <div className={`w-12 h-12 rounded-xl flex items-center justify-center ${scheme.iconBg} ${scheme.text}`}>
-            <Icon className="w-6 h-6" />
+          <div className={`w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800/80 flex items-center justify-center shrink-0 ${iconAccent}`}>
+            <Icon className="w-4 h-4" />
           </div>
         )}
       </div>
-    </div>
+    </Tag>
   );
 }

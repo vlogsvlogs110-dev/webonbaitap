@@ -67,7 +67,7 @@ export default function Navbar({
     return <Cloud className={className} />;
   };
 
-  // Close dropdowns when clicking outside
+  // Close dropdowns when clicking outside or pressing Escape
   useEffect(() => {
     function handleClickOutside(event) {
       if (subjectDropdownRef.current && !subjectDropdownRef.current.contains(event.target)) {
@@ -80,8 +80,20 @@ export default function Navbar({
         setIsUserMenuOpen(false);
       }
     }
+    function handleKeyDown(event) {
+      if (event.key === 'Escape') {
+        setIsSubjectDropdownOpen(false);
+        setIsMoreMenuOpen(false);
+        setIsUserMenuOpen(false);
+        setMobileMenuOpen(false);
+      }
+    }
     document.addEventListener('mousedown', handleClickOutside);
-    return () => document.removeEventListener('mousedown', handleClickOutside);
+    document.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('keydown', handleKeyDown);
+    };
   }, []);
 
   // Primary navigation items (always visible on desktop)
@@ -135,7 +147,7 @@ export default function Navbar({
 
   return (
     <header 
-      className="sticky top-0 z-40 w-full bg-white/90 dark:bg-slate-900/90 border-b border-slate-200/80 dark:border-slate-800/80 shadow-sm"
+      className="sticky top-0 z-40 w-full bg-white/85 dark:bg-slate-950/85 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80"
       style={{ transform: 'translateZ(0)' }}
     >
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
@@ -179,7 +191,9 @@ export default function Navbar({
                 <button
                   type="button"
                   onClick={() => setIsSubjectDropdownOpen(!isSubjectDropdownOpen)}
-                  className={`flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-bold transition-all border shadow-sm ${
+                  aria-expanded={isSubjectDropdownOpen}
+                  aria-haspopup="menu"
+                  className={`flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-bold transition-all border shadow-sm cursor-pointer ${
                     isDataMining
                       ? 'bg-amber-50 dark:bg-amber-950/60 border-amber-300 dark:border-amber-800 text-amber-800 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-900/60'
                       : isMaNguonMo
@@ -260,10 +274,14 @@ export default function Navbar({
               return (
                 <button
                   key={item.id}
+                  type="button"
                   onClick={() => handleNavClick(item.id)}
-                  className={`relative flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-xl text-xs xl:text-sm font-semibold transition-all shrink-0 ${
+                  aria-current={isActive ? 'page' : undefined}
+                  className={`relative flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-xl text-xs xl:text-sm font-semibold transition-all shrink-0 cursor-pointer ${
                     isActive
-                      ? isMaNguonMo
+                      ? isDataMining
+                        ? 'text-amber-800 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/70 shadow-sm border border-amber-200/70 dark:border-amber-800/60'
+                        : isMaNguonMo
                         ? 'text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/70 shadow-sm border border-emerald-200/60 dark:border-emerald-800/60'
                         : 'text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-950/70 shadow-sm border border-indigo-200/60 dark:border-indigo-800/60'
                       : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60'
@@ -272,7 +290,7 @@ export default function Navbar({
                   <Icon className="w-4 h-4 shrink-0" />
                   <span>{item.label}</span>
                   {item.badge && (
-                    <span className={`text-[10px] text-white font-bold px-1.5 py-0.2 rounded-full ${item.badgeColor} ml-0.5 animate-pop shrink-0`}>
+                    <span className={`text-[10px] text-white font-bold px-1.5 py-0.2 rounded-full ${item.badgeColor} ml-0.5 tabular-nums shrink-0`}>
                       {item.badge}
                     </span>
                   )}

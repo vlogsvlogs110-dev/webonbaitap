@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { 
   Bookmark, 
   CheckCircle2, 
@@ -36,6 +36,16 @@ export default function QuestionCard({
   userExamAnswer = null // for review mode
 }) {
   const [isImageZoomed, setIsImageZoomed] = useState(false);
+
+  useEffect(() => {
+    if (!isImageZoomed) return;
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') setIsImageZoomed(false);
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [isImageZoomed]);
+
   if (!question) return null;
 
   const letters = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H'];
@@ -49,7 +59,7 @@ export default function QuestionCard({
       <div className="px-5 sm:px-8 py-4 bg-slate-50/70 dark:bg-slate-800/40 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between gap-4">
         
         <div className="flex items-center gap-2 min-w-0 flex-wrap sm:flex-nowrap">
-          <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold tracking-wide uppercase bg-indigo-100 text-indigo-700 dark:bg-indigo-950/80 dark:text-indigo-300 shrink-0">
+          <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold tracking-wide uppercase bg-indigo-100 text-indigo-700 dark:bg-indigo-950/80 dark:text-indigo-300 shrink-0 tabular-nums">
             Câu {currentIndex + 1} / {totalQuestions}
           </span>
           <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold tracking-wide bg-amber-500/15 text-amber-800 dark:text-amber-300 border border-amber-400/30 shrink-0">
@@ -127,9 +137,11 @@ export default function QuestionCard({
         {/* Question Illustration Image (if available) */}
         {question.image && (
           <div className="my-4 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-slate-100/70 dark:bg-slate-950/70 p-3 sm:p-4 flex flex-col items-center">
-            <div 
+            <button
+              type="button"
               className="relative group cursor-zoom-in max-w-full overflow-hidden rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-2 sm:p-3 shadow-sm"
               onClick={() => setIsImageZoomed(true)}
+              aria-label="Phóng to hình ảnh minh họa câu hỏi"
               title="Click để phóng to ảnh xem rõ chi tiết"
             >
               <img 
@@ -137,14 +149,14 @@ export default function QuestionCard({
                 alt="Hình ảnh minh họa câu hỏi"
                 className="max-h-80 sm:max-h-96 w-auto max-w-full object-contain rounded-xl transition-transform duration-200 group-hover:scale-[1.01]"
               />
-              <div className="absolute bottom-2.5 right-2.5 px-3 py-1.5 rounded-xl bg-slate-900/80 text-white text-xs font-semibold flex items-center gap-1.5 backdrop-blur-md shadow-lg opacity-90 group-hover:opacity-100 transition-opacity">
+              <div className="absolute bottom-2.5 right-2.5 px-3 py-1.5 rounded-xl bg-slate-900/85 text-white text-xs font-semibold flex items-center gap-1.5 shadow-lg opacity-90 group-hover:opacity-100 transition-opacity">
                 <ZoomIn className="w-3.5 h-3.5 text-emerald-400" />
                 <span>Xem ảnh lớn</span>
               </div>
-            </div>
-            <p className="text-xs text-slate-500 dark:text-slate-400 mt-2.5 text-center flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block animate-pulse"></span>
-              Click trực tiếp vào ảnh để mở chế độ phóng to toàn màn hình
+            </button>
+            <p className="text-xs text-slate-600 dark:text-slate-400 mt-2.5 text-center flex items-center gap-1.5">
+              <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block"></span>
+              Click vào ảnh để phóng to toàn màn hình
             </p>
           </div>
         )}
@@ -166,8 +178,8 @@ export default function QuestionCard({
             const isTargetCorrect = optIndex === question.correctAnswer;
             
             // Determine styling based on mode
-            let cardStyle = "border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/40 hover:bg-indigo-50/50 dark:hover:bg-indigo-950/30 hover:border-indigo-300 dark:hover:border-indigo-700 text-slate-700 dark:text-slate-200";
-            let badgeStyle = "bg-white dark:bg-slate-700 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700";
+            let cardStyle = "border-slate-200 dark:border-slate-800 border-b-slate-300 dark:border-b-slate-700 bg-white dark:bg-slate-900/80 hover:bg-slate-50 dark:hover:bg-slate-800/70 hover:border-indigo-400 dark:hover:border-indigo-600 text-slate-800 dark:text-slate-100";
+            let badgeStyle = "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 font-mono";
             let iconElement = null;
 
             if (mode === 'practice') {
@@ -228,13 +240,14 @@ export default function QuestionCard({
             return (
               <button
                 key={optIndex}
+                type="button"
                 disabled={isClickDisabled}
                 onClick={() => onSelectOption && onSelectOption(optIndex)}
-                className={`w-full text-left p-4 sm:p-5 rounded-2xl border transition-all duration-200 flex items-start gap-3.5 group ${cardStyle} ${
-                  !isClickDisabled ? 'cursor-pointer active:scale-[0.99]' : ''
+                className={`w-full text-left p-4 sm:p-4.5 rounded-2xl border border-b-2 transition-all duration-150 flex items-start gap-3.5 group ${cardStyle} ${
+                  !isClickDisabled ? 'cursor-pointer active:translate-y-0.5' : ''
                 }`}
               >
-                <span className={`w-8 h-8 rounded-xl font-bold flex items-center justify-center text-sm border shrink-0 transition-colors shadow-sm ${badgeStyle}`}>
+                <span className={`w-8 h-8 rounded-lg font-bold flex items-center justify-center text-sm border shrink-0 transition-colors ${badgeStyle}`}>
                   {letter}
                 </span>
                 
@@ -254,14 +267,12 @@ export default function QuestionCard({
             
             {/* Mẹo nhớ siêu nhanh (Tip) */}
             {question.tip && (
-              <div className="p-4 sm:p-5 rounded-2xl bg-amber-50/90 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-900/60 shadow-sm">
-                <div className="flex items-center gap-2 text-amber-800 dark:text-amber-300 font-bold text-sm mb-1.5">
-                  <span className="p-1 rounded-lg bg-amber-200/80 dark:bg-amber-900/70 text-amber-800 dark:text-amber-200">
-                    <Lightbulb className="w-4 h-4 fill-current" />
-                  </span>
-                  <span>MẸO NHỚ SIÊU NHANH:</span>
+              <div className="p-4 sm:p-5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80 border-l-4 border-l-amber-500">
+                <div className="flex items-center gap-2 text-amber-700 dark:text-amber-400 font-bold text-xs uppercase tracking-wider mb-1.5">
+                  <Lightbulb className="w-4 h-4" />
+                  <span>Mẹo nhớ nhanh</span>
                 </div>
-                <p className="text-sm font-semibold text-amber-950 dark:text-amber-100 leading-relaxed pl-7">
+                <p className="text-sm font-medium text-slate-800 dark:text-slate-100 leading-relaxed">
                   {question.tip}
                 </p>
               </div>
@@ -269,14 +280,12 @@ export default function QuestionCard({
 
             {/* Lý do đúng & Phân tích chi tiết */}
             {question.explanation && (
-              <div className="p-4 sm:p-5 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900/50 shadow-sm">
-                <div className="flex items-center gap-2 text-emerald-800 dark:text-emerald-300 font-bold text-sm mb-1.5">
-                  <span className="p-1 rounded-lg bg-emerald-200/80 dark:bg-emerald-900/70 text-emerald-800 dark:text-emerald-200">
-                    <CheckCircle2 className="w-4 h-4" />
-                  </span>
-                  <span>VÌ SAO ĐÁP ÁN NÀY ĐÚNG?</span>
+              <div className="p-4 sm:p-5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80 border-l-4 border-l-emerald-500">
+                <div className="flex items-center gap-2 text-emerald-700 dark:text-emerald-400 font-bold text-xs uppercase tracking-wider mb-1.5">
+                  <CheckCircle2 className="w-4 h-4" />
+                  <span>Giải thích đáp án</span>
                 </div>
-                <p className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed pl-7">
+                <p className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
                   {question.explanation}
                 </p>
               </div>
@@ -337,6 +346,9 @@ export default function QuestionCard({
       {/* Image Lightbox Modal */}
       {isImageZoomed && question.image && (
         <div 
+          role="dialog"
+          aria-modal="true"
+          aria-label={`Hình ảnh câu ${question.id}`}
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 animate-pop"
           onClick={() => setIsImageZoomed(false)}
         >
