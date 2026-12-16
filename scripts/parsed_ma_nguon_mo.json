@@ -1,0 +1,4133 @@
+[
+  {
+    "id": 1,
+    "originalNum": 1,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 1,
+    "question": "Quan niệm nào sau đây sai về Copyleft:",
+    "image": null,
+    "options": [
+      "Được đưa ra dựa trên Copyright",
+      "Nghĩa vụ phân phối và cho phép truy xuất công khai các tác phẩm phái sinh",
+      "Người sở hữu quyền cấp quyền để: sử dụng, sữa đổi, phân phối lại",
+      "Cấm sao chép chỉnh sửa, phân phối"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 2,
+    "originalNum": 2,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 1,
+    "question": "Ký hiệu của Copyleft:",
+    "image": null,
+    "options": [
+      "Ký hiệu chữ C ngược trong vòng tròn",
+      "Ký hiệu chữ C trong vòng tròn",
+      "Ký hiệu bằng số",
+      "ký hiệu trong hình vuông"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 3,
+    "originalNum": 3,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 1,
+    "question": "Ký hiệu của Copyright:",
+    "image": null,
+    "options": [
+      "Ký hiệu chữ C ngược trong vòng tròn",
+      "Ký hiệu chữ C trong vòng tròn",
+      "Ký hiệu bằng số",
+      "ký hiệu trong hình vuông"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 4,
+    "originalNum": 4,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 1,
+    "question": "OpenOffice Writer tương đương với chức năng gì trong Micorsoft Office",
+    "image": null,
+    "options": [
+      "Word",
+      "PowerPoint",
+      "Excel",
+      "Outlook"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 5,
+    "originalNum": 5,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 1,
+    "question": "OpenOffice Impress tương đương với chức năng gì trong Micorsoft Office",
+    "image": null,
+    "options": [
+      "Word",
+      "PowerPoint",
+      "Excel",
+      "Outlook"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 6,
+    "originalNum": 6,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 2,
+    "question": "OpenOffice Calc tương đương với chức năng gì trong Micorsoft Office",
+    "image": null,
+    "options": [
+      "Word",
+      "PowerPoint",
+      "Excel",
+      "Access"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 7,
+    "originalNum": 7,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 2,
+    "question": "OpenOffice Draw tương đương với chức năng gì trong Micorsoft Office",
+    "image": null,
+    "options": [
+      "Word",
+      "PowerPoint",
+      "Excel",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 8,
+    "originalNum": 8,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 2,
+    "question": "OpenOffice Base tương đương với chức năng gì trong Micorsoft Office",
+    "image": null,
+    "options": [
+      "Word",
+      "PowerPoint",
+      "Excel",
+      "Access"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 9,
+    "originalNum": 9,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 2,
+    "question": "OpenOffice Math tương đương với chức năng gì trong Micorsoft Office",
+    "image": null,
+    "options": [
+      "Word",
+      "PowerPoint",
+      "Excel",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 10,
+    "originalNum": 10,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 2,
+    "question": "Phần mềm mail nào là mã nguồn mở",
+    "image": null,
+    "options": [
+      "Microsoft Exchange",
+      "Mail server MDaemon",
+      "Mail server Zimbra",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 11,
+    "originalNum": 11,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 2,
+    "question": "Phần mềm mail nào tính phí đắt nhất",
+    "image": null,
+    "options": [
+      "Microsoft Exchange",
+      "Mail server MDaemon",
+      "Mail server Zimbra",
+      "Miễn phí toàn bộ"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 12,
+    "originalNum": 12,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 3,
+    "question": "Mail User Agent (MUA) là gì",
+    "image": null,
+    "options": [
+      "Trình tương tác với người dùng, soạn thảo, gửi hoặc nhận e- mail",
+      "Chuyển e-mail từ người gửi đến Mail Server",
+      "Lưu các thư nhận được vào hệ thống, sử dụng chương trình mail client lấy các thư này về máy tính để đọc",
+      "Tạo tài khoản Mail"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 13,
+    "originalNum": 13,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 3,
+    "question": "Mail server đi, hoặc còn gọi là Giao thức truyền thư đơn giản viết tắt là gì",
+    "image": null,
+    "options": [
+      "MUA",
+      "IMAP",
+      "SMTP",
+      "SENT"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 14,
+    "originalNum": 14,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 3,
+    "question": "Thư mục hiển thị Localhost của Xampp",
+    "image": null,
+    "options": [
+      "www",
+      "htdocs",
+      "application",
+      "root"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 15,
+    "originalNum": 15,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 3,
+    "question": "Thư mục hiển thị Localhost của Appserv",
+    "image": null,
+    "options": [
+      "www",
+      "htdocs",
+      "application",
+      "root"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 16,
+    "originalNum": 16,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 3,
+    "question": "phpmyadmin để làm gì?",
+    "image": null,
+    "options": [
+      "Quản trị MySQL",
+      "Quản trị MSSQL",
+      "Quản trị Localhost",
+      "Quản trị Web Server"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 17,
+    "originalNum": 17,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 3,
+    "question": "Cổng mặc định cho dịch vụ web, cấu hình trên web server",
+    "image": null,
+    "options": [
+      "80",
+      "81",
+      "8080",
+      "Không cần dùng cổng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 18,
+    "originalNum": 18,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 4,
+    "question": "Mail server đến (hay mail server nhận) gồm có mấy giao thức chính",
+    "image": null,
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 19,
+    "originalNum": 19,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 4,
+    "question": "Giao thức chính của Mail server đến, chọn phương án đúng nhất",
+    "image": null,
+    "options": [
+      "POP3",
+      "IMAP",
+      "POP3, IMAP",
+      "RECEIVE"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 20,
+    "originalNum": 20,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 4,
+    "question": "Theo bạn có những Webserver nào sau đây không tồn tại?",
+    "image": null,
+    "options": [
+      "Apache",
+      "ISS của Microsoft",
+      "Sun Java System Web",
+      "không có đáp án đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 21,
+    "originalNum": 21,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 4,
+    "question": "Webserver ISS của Microsoft dành cho:",
+    "image": null,
+    "options": [
+      "*.asp; *.aspx,…",
+      "Php",
+      "jps",
+      "không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 22,
+    "originalNum": 22,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 4,
+    "question": "Webserver Apache dành cho:",
+    "image": null,
+    "options": [
+      "*.PHP,…",
+      "ASP",
+      "XML",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 23,
+    "originalNum": 23,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 4,
+    "question": "Webserver SUN Java dành cho:",
+    "image": null,
+    "options": [
+      "*.jps,…",
+      "php",
+      "asp",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 24,
+    "originalNum": 24,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 5,
+    "question": "Anh (chị) hãy cho biết hệ điều hành nào là hệ điều hành mã nguồn mở?",
+    "image": null,
+    "options": [
+      "Slackware",
+      "AIX",
+      "HP-UX",
+      "Solaris"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 25,
+    "originalNum": 25,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 5,
+    "question": "Anh (chị) hãy cho biết phần nhân (core) của hệ điều hành Linux gọi là gì?",
+    "image": null,
+    "options": [
+      "Shell",
+      "Script",
+      "Terminal",
+      "Kernel"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 26,
+    "originalNum": 26,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 5,
+    "question": "Câu nào sau đây là đúng",
+    "image": null,
+    "options": [
+      "Phần mềm mã nguồn mở không mang lại lợi nhuận",
+      "Phần mềm mã nguồn mở không cho phép phân phối lại",
+      "Phần mềm mã nguồn mở không có bản quyền",
+      "Phần mềm mã nguồn mở không có bảo hành"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 27,
+    "originalNum": 27,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 5,
+    "question": "Bạn hãy cho biết phần mềm văn phòng nào sau đây sử dụng giấy phép mã nguồn mở :",
+    "image": null,
+    "options": [
+      "Microsoft Office",
+      "Libre Office",
+      "Cả a và b",
+      "Không câu nào đúng"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 28,
+    "originalNum": 28,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 5,
+    "question": "Bạn hãy cho biết phần mềm nào sau đây sử dụng giấp phép BSD :",
+    "image": null,
+    "options": [
+      "Ubuntu",
+      "Window Xfree86",
+      "JavaFBP toolkit",
+      "Không câu nào đúng"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 29,
+    "originalNum": 29,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 6,
+    "question": "Phần mềm GIMP sử dụng giấy phép mã nguồn mở nào :",
+    "image": null,
+    "options": [
+      "GNU GPL License",
+      "Apache Public License",
+      "BSD License",
+      "Artistic License"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 30,
+    "originalNum": 30,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 6,
+    "question": "Phần mềm Mozilla Firefox sử dụng giấy phép mã nguồn mở nào :",
+    "image": null,
+    "options": [
+      "Mozilla Public License",
+      "BSD License",
+      "Artistic License",
+      "GPL License"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 31,
+    "originalNum": 31,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 6,
+    "question": "Phần mềm Apache Server sử dụng giấy phép nào sau đây :",
+    "image": null,
+    "options": [
+      "BSD License",
+      "Artistic License",
+      "GPL License",
+      "Apache License"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 32,
+    "originalNum": 32,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 6,
+    "question": "Nukeviet được viết bằng ngôn ngữ và sử dụng CSDL nào?",
+    "image": null,
+    "options": [
+      "PHP và MySQL",
+      "PHP và Access",
+      "PHP và DB4.0",
+      "PHP và O2"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 33,
+    "originalNum": 33,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 6,
+    "question": "Nukeviet sử dụng bộ giấy phép nào?",
+    "image": null,
+    "options": [
+      "GNU/GPL",
+      "GNU/GPC",
+      "GUI/GPL",
+      "GNU/GPLs"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 34,
+    "originalNum": 34,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 6,
+    "question": "Chọn phát biểu đúng?",
+    "image": null,
+    "options": [
+      "Joomla là mã nguồn mở và được cung cấp hoàn toàn miễn phí",
+      "Joomla là một công cụ lập trình web",
+      "Joomla được phát triển bởi Microsoft",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 35,
+    "originalNum": 35,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 7,
+    "question": "Quy trình triển khai hệ thống Moodle gồm có mấy bước",
+    "image": null,
+    "options": [
+      "2",
+      "3",
+      "4",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 36,
+    "originalNum": 36,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 7,
+    "question": "Bước 1 trong quy trình triển khai hệ thống Moodle thực hiện công viêc?",
+    "image": null,
+    "options": [
+      "Thuê tên miền, webhosting hoặc cài đặt hệ thống Moodle trên serer localhost",
+      "Cài đặt và cấu hình hệ thống Moodle Elearning",
+      "Tạo các tài khoản cho người dùng và phân quyền cho người dùng trong hệ thống",
+      "Hỗ trợ thường xuyên người dùng trong quá trình sử dụng hệ thống Moodle Elearning"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 37,
+    "originalNum": 37,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 7,
+    "question": "Theo thông tư số 20/2014/TT-BTTTT của Bộ Thông tin và Truyền thông danh sách các hệ điều hành nguồn mở được ưu tiên mua sắm, sử dụng trong cơ quan, tổ chức nhà nước là gì?",
+    "image": null,
+    "options": [
+      "Ubuntu, Fedora, OpenBSD, Debian",
+      "FreeBSD, Debian, Ubuntu, Inferno",
+      "OpenSUSE, Ubuntu, ChromeOS, Fedora",
+      "CentOS, Debian, Ubuntu, Fedora"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 38,
+    "originalNum": 38,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 7,
+    "question": "Theo thông tư số 20/2014/TT-BTTTT của Bộ Thông tin và Truyền thông danh sách các hệ quản trị nội dung Web nguồn mở được ưu tiên trong cơ quan, tổ chức nhà nước là gì?",
+    "image": null,
+    "options": [
+      "Joomla, Wordpress, Moodle",
+      "Drupal, Joomla, NukeViet",
+      "Wordpress, Joomla, Alfresco",
+      "Magento, Joomla, Opencart"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 39,
+    "originalNum": 39,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 7,
+    "question": "Theo thông tư số 20/2014/TT-BTTTT của Bộ Thông tin và Truyền thông danh sách các phần mềm trình duyệt Web nguồn mở được ưu tiên trong cơ quan, tổ chức nhà nước là gì?",
+    "image": null,
+    "options": [
+      "Mozilla Firefox, Opera",
+      "Google Chrome, Mozilla Firefox",
+      "Mozilla Firefox, Microsoft Edge",
+      "Mozilla Firefox, Chromium"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 40,
+    "originalNum": 40,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 8,
+    "question": "Bước 2 trong quy trình triển khai hệ thống Moodle thực hiện công việc?",
+    "image": null,
+    "options": [
+      "Thuê tên miền, webhosting hoặc cài đặt hệ thống Moodle trên serer localhost",
+      "Cài đặt và cấu hình hệ thống Moodle Elearning",
+      "Tạo các tài khoản cho người dùng và phân quyền cho người dùng trong hệ thống",
+      "Hỗ trợ thường xuyên người dùng trong quá trình sử dụng hệ thống Moodle Elearning"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 41,
+    "originalNum": 41,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 8,
+    "question": "Bước 3 trong quy trình triển khai hệ thống Moodle thực hiện công việc?",
+    "image": null,
+    "options": [
+      "Thuê tên miền, webhosting hoặc cài đặt hệ thống Moodle trên serer localhost",
+      "Cài đặt và cấu hình hệ thống Moodle Elearning",
+      "Tạo các tài khoản cho người dùng và phân quyền cho người dùng trong hệ thống",
+      "Hỗ trợ thường xuyên người dùng trong quá trình sử dụng hệ thống Moodle Elearning"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 42,
+    "originalNum": 42,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 8,
+    "question": "Bước 4 trong quy trình triển khai hệ thống Moodle thực hiện công việc?",
+    "image": null,
+    "options": [
+      "Thuê tên miền, webhosting hoặc cài đặt hệ thống Moodle trên serer localhost",
+      "Cài đặt và cấu hình hệ thống Moodle Elearning",
+      "Tạo các tài khoản cho người dùng và phân quyền cho người dùng trong hệ thống",
+      "Hỗ trợ thường xuyên người dùng trong quá trình sử dụng hệ thống Moodle Elearning"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 43,
+    "originalNum": 43,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 8,
+    "question": "Ưu điểm của Moodle Elearning là?",
+    "image": null,
+    "options": [
+      "Can thiệp vào code",
+      "Cộng đồng người sử dụng lớn, nên có thể giúp chúng ta vận hành, phát triển",
+      "Tương thích với nhiều công cụ tạo bài giảng, dễ quảng trị, cấu hình,..",
+      "Cả ‘aʼ, ‘bʼ, ‘cʼ đều đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 44,
+    "originalNum": 44,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 8,
+    "question": "Theo thông tư số 20/2014/TT-BTTTT của Bộ Thông tin và Truyền thông danh sách các hệ quản trị cơ sở dữ liệu nguồn mở được ưu tiên trong cơ quan, tổ chức nhà nước là gì?",
+    "image": null,
+    "options": [
+      "MariaDB, Oracle, MongoDB",
+      "PostgreSQL, MySQL, MariaDB",
+      "MongoDB, Hadoop, Foxpro",
+      "MySQL, Hadoop, Zimbra"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 45,
+    "originalNum": 45,
+    "part": "Phần 1: Tổng quan và Khái niệm Mã nguồn mở",
+    "page": 8,
+    "question": "Anh (chị) hãy cho biết hai hệ thống giấy phép tư liệu mở phổ biến là?",
+    "image": null,
+    "options": [
+      "Giấy phép của GNU và giấy phép của OSI",
+      "Giấy phép Open Document Format (ODF) và giấy phép Open Education Resource (OER)",
+      "Giấy phép Open Public Document (OPD) và giấy phép Open Licence Free (OLF)",
+      "Giấy phép Creative Commons và GNU General Free Document Licence"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 46,
+    "originalNum": 1,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 9,
+    "question": "Anh (chị) hãy cho biết phần có chức năng thực thi các lệnh (command) của hệ điều hành Linux gọi là gì?",
+    "image": null,
+    "options": [
+      "Shell",
+      "Script",
+      "Terminal",
+      "Kernel"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 47,
+    "originalNum": 2,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 9,
+    "question": "Chức năng phần mềm nào khác với những phần mềm còn lại?",
+    "image": null,
+    "options": [
+      "Microsoft Exchange",
+      "Mail server MDaemon",
+      "Mail server Zimbra",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 48,
+    "originalNum": 3,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 9,
+    "question": "Phần mềm nào không có chức năng chống Spam?",
+    "image": null,
+    "options": [
+      "Microsoft Exchange",
+      "Mail server MDaemon",
+      "Mail server Zimbra",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 49,
+    "originalNum": 4,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 9,
+    "question": "OpenOffice mã nguồn mở được phát triển bởi",
+    "image": null,
+    "options": [
+      "Sun Microsystems và cộng đổng mở",
+      "Microsoft và cộng đổng mở",
+      "Object Management Group",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 50,
+    "originalNum": 5,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 9,
+    "question": "Phần mềm nào gọi là Learning Management System – LMS?",
+    "image": null,
+    "options": [
+      "Opencart",
+      "WordPress",
+      "Moodle",
+      "Phpcoin"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 51,
+    "originalNum": 6,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 10,
+    "question": "Moodle (Modular Object-Oriented Dynamic Leanring Environment) được sáng lập năm?",
+    "image": null,
+    "options": [
+      "1998",
+      "1999",
+      "2000",
+      "2001"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 52,
+    "originalNum": 7,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 10,
+    "question": "CentOS Có nguồn gốc hoàn toàn từ bản phân phối nào?",
+    "image": null,
+    "options": [
+      "Red Hat",
+      "Ubuntu",
+      "Linux Mint",
+      "Debian"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 53,
+    "originalNum": 8,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 10,
+    "question": "Những phần mềm mã nguồn mở miễn phí nào sau đây giúp chạy các ứng dụng windows trên môi trường Ubuntu",
+    "image": null,
+    "options": [
+      "Wine và CrossOver",
+      "Wine door và Cedega",
+      "Wine và PlayOnlinux",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 54,
+    "originalNum": 9,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 10,
+    "question": "Đâu không phải là hệ điều hành mã nguồn mở?",
+    "image": null,
+    "options": [
+      "Red Hat",
+      "Fedora",
+      "Debian",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 55,
+    "originalNum": 10,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 10,
+    "question": "BIND là phần mềm mã nguồn mở gì?",
+    "image": null,
+    "options": [
+      "Máy chủ tên miền",
+      "Mail server",
+      "Website",
+      "Hệ điều hành"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 56,
+    "originalNum": 11,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 10,
+    "question": "Anh (chị) hãy cho biết phần để người dùng cài đặt ứng dụng của hệ điều hành Linux gọi là gì?",
+    "image": null,
+    "options": [
+      "Shell",
+      "Application",
+      "Terminal",
+      "Kernel"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 57,
+    "originalNum": 12,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 11,
+    "question": "Anh (chị) hãy cho biết định nghĩa phần cứng mở (Open Source Hardware Definition – OSHW) được tạo ra bởi ai?",
+    "image": null,
+    "options": [
+      "Simon Phipps và tổ chức sáng kiến nguồn mở Open Source Initiative",
+      "Linus Tovalds và tổ chức quốc tế về tiêu chuẩn hóa ISO cho phần cứng",
+      "Richard Stallman và quỹ phát triển phần mềm tự do FSF (Free Software Foundation)",
+      "Bruce Perens và các nhà phát triển Debian như Debian Free Software Guidelines"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 58,
+    "originalNum": 13,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 11,
+    "question": "Bạn hãy cho biết phần mềm nào sau đây sử dụng giấp phép GNU GPL:",
+    "image": null,
+    "options": [
+      "Ubuntu",
+      "Window Xfree86",
+      "JavaFBP toolkit",
+      "Không câu nào đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 59,
+    "originalNum": 14,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 11,
+    "question": "Anh (chị) hãy cho biết định dạng tài liệu mở ( OpenOffice ) dưới dạng mẫu tệp mặc định viết tắt là gì?",
+    "image": null,
+    "options": [
+      "ODS",
+      "ODT",
+      "ODF",
+      "DFD"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 60,
+    "originalNum": 15,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 11,
+    "question": "Anh (chị) hãy cho biết thỏa thuận cộng tác CLA (Contributor License Agreement) có đặc điểm là gì?",
+    "image": null,
+    "options": [
+      "Người đóng góp thực sự chuyển giao quyền sở hữu bản quyền đối với những đóng góp cho dự án.",
+      "Người đóng góp ban đầu giữ lại quyền sở hữu bản quyền đối với những đóng góp của họ",
+      "Người đóng góp cho phép các dự án phân phối các khoản đóng góp của họ theo bất kỳ giấy phép nào dự án muốn",
+      "Người đóng góp chỉ có quyền phân phối các khoản đóng góp mới theo giấy phép nguồn mở hiện tại của dự án"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 61,
+    "originalNum": 16,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 11,
+    "question": "Anh (chị) hãy cho biết theo định nghĩa phần cứng mở (Open-source Hardware) phát biểu nào là đúng?",
+    "image": null,
+    "options": [
+      "Nếu thiết kế phần cứng được cấp phép, nó yêu cầu phải có phần mềm nhúng hoặc cách khác để hoạt động đúng và thực hiện các chức năng.",
+      "Phần cứng mở cho phép mọi người tự do kiểm soát công nghệ của họ, chia sẻ kiến thức thông qua việc trao đổi thiết kế mở và phi thương mại",
+      "Phần cứng phải được phát hành cùng với tài liệu bao gồm các tệp thiết kế và phải cho phép sửa đổi và phân phối các tệp thiết kế",
+      "Phần cứng không được trang bị tài liệu kèm theo, tài liệu chỉ được công bố miễn phí qua mạng internet"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 62,
+    "originalNum": 17,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 12,
+    "question": "Anh (chị) hãy cho biết phần cứng mở (Open-source Hardware) có tài liệu thiết kế là gì?",
+    "image": null,
+    "options": [
+      "Là tài liệu theo định dạng tài liệu mở.",
+      "Là tài liệu thiết kế độc quyền được chia sẻ.",
+      "Là tài liệu thiết kế dạng hình ảnh hoặc CAD.",
+      "Là tài liệu thiết kế gốc được đóng dấu bản quyền."
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 63,
+    "originalNum": 18,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 12,
+    "question": "Chọn phát biểu đúng về Joomla",
+    "image": null,
+    "options": [
+      "Giúp tiết kiệm thời gian và công sức thiết kế Website",
+      "Tự ngồi lập trình lại từ đầu",
+      "Tự phát triển ngay từ đầu",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 64,
+    "originalNum": 19,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 12,
+    "question": "Trong các đối tượng sau, đối tượng nào không phục vụ Moodle Elearning",
+    "image": null,
+    "options": [
+      "Quản lý viên",
+      "Giảng viên",
+      "Sinh viên",
+      "Cả ‘aʼ, ‘bʼ, ‘cʼ đều sai"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 65,
+    "originalNum": 20,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 12,
+    "question": "Trong các đối tượng sau, đối tượng nào phục vụ Moodle Elearning?",
+    "image": null,
+    "options": [
+      "Quản lý viên",
+      "Giảng viên",
+      "Sinh viên",
+      "Cả ‘aʼ, ‘bʼ, ‘cʼ đều đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 66,
+    "originalNum": 21,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 12,
+    "question": "Moodle là một giải pháp học tập lý tưởng trên mạng cho?",
+    "image": null,
+    "options": [
+      "Các trường phổ thông",
+      "Các trường đại học, cao đẳng",
+      "Các tổ chức doanh nghiệp, bệnh viện",
+      "cả ‘aʼ, ‘bʼ, ‘cʼ đều đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 67,
+    "originalNum": 22,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 13,
+    "question": "Công cụ Moodle dùng chủ yếu trong site nào?",
+    "image": null,
+    "options": [
+      "Giáo dục",
+      "Tin tức",
+      "Thương mại điện tử",
+      "Thể thao, giải trí"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 68,
+    "originalNum": 23,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 13,
+    "question": "Moodle viết tắt của?",
+    "image": null,
+    "options": [
+      "Modular Object-Oriented Dynamic Learning Environment",
+      "Modular -Oriented Dynamic Learning Environment",
+      "Modular Object- Dynamic Learning Environment",
+      "Modular Object-Oriented Learning Environment"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 69,
+    "originalNum": 24,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 13,
+    "question": "Joomla có thể sử dụng vào những site?",
+    "image": null,
+    "options": [
+      "Blog cá nhân, tin tức, trường học",
+      "Thể thao, giải trí, mua sắm, thương mại điện tử",
+      "Danh bạ trực tuyến, mạng xã hội, mạng cộng đồng",
+      "cả ‘aʼ, ‘bʼ, ‘cʼ đều đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 70,
+    "originalNum": 25,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 13,
+    "question": "Joomla không thể sử dụng vào những site?",
+    "image": null,
+    "options": [
+      "Blog cá nhân, tin tức, trường học",
+      "Thể thao, giải trí, mua sắm, thương mại điện tử",
+      "Danh bạ trực tuyến, mạng xã hội, mạng cộng đồng",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 71,
+    "originalNum": 26,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 13,
+    "question": "Phần mềm mã nguồn mở nào dùng để xây dựng thương mại điện tử?",
+    "image": null,
+    "options": [
+      "Opencart",
+      "Joomla",
+      "Wordpress",
+      "Cả a, b, c đều đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 72,
+    "originalNum": 27,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 13,
+    "question": "Quá trình cài đặt mới, bộ nào không cần tạo cơ sở dữ liệu?",
+    "image": null,
+    "options": [
+      "Nukeviet",
+      "Wordpress",
+      "Joomla",
+      "Cả a, b, c đều cần database trong quá trình cài"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 73,
+    "originalNum": 28,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 14,
+    "question": "Để tạo môi trường Web trên localhost bạn chọn cách nào sau đây?",
+    "image": null,
+    "options": [
+      "Cài đặt IIS trong Window",
+      "Cài đặt SQL Server",
+      "Cài đặt MySQL",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 74,
+    "originalNum": 29,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 14,
+    "question": "Để tạo môi trường Web và CSDL trên Localhost bạn phải cài đặt?",
+    "image": null,
+    "options": [
+      "Cài đặt XamPP",
+      "Cài đặt XML",
+      "Cài đặt PHP",
+      "Cài đặt IIS"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 75,
+    "originalNum": 30,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 14,
+    "question": "Để tạo môi trường Web và CSDL trên Localhost bạn phải cài đặt?",
+    "image": null,
+    "options": [
+      "Appserv",
+      "IIS và SQL Server",
+      "Cả ‘aʼ, ‘bʼ đều đúng",
+      "Cả ‘aʼ, ‘bʼ đều sai"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 76,
+    "originalNum": 31,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 14,
+    "question": "Phát biểu nào sau đây không phải là phát biểu đúng",
+    "image": null,
+    "options": [
+      "Phần mềm mã nguồn mở là phần mềm tự do",
+      "Phần mềm mã nguồn mở là phần mềm miễn phí",
+      "Phần mềm mã nguồn mở cho phép người dùng được sửa mã nguồn",
+      "Phần mềm mã nguồn mở cho phép người dùng được tự do chia sẻ cho người khác"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 77,
+    "originalNum": 32,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 14,
+    "question": "Phần mềm tự do nguồn mở mục đích là ?",
+    "image": null,
+    "options": [
+      "Giải phóng những cản trở về tư duy tự do trong sáng tạo, phát triển, chia sẻ của phần mềm",
+      "Giải phóng những rào cản của sự phức tạp công nghệ bằng khả năng –tự dộng hóa",
+      "Liên kết nguồn tri thức vô tận trong xã hội, cạnh tranh bình đẳng và tự do trong sáng tạo",
+      "Tất cả các đáp án"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 78,
+    "originalNum": 33,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 15,
+    "question": "Phát biểu đúng về giấy phép dạng Copyleft?",
+    "image": null,
+    "options": [
+      "Một loại giấy phép mà hạn chế sự tự do để sử dụng, chỉnh sửa, mở rộng và phân phối lại các phiên bản mã nguồn",
+      "Là loại giấy phép được cấp phép cho tất cả các phần mềm miễn phí",
+      "BSD và MIT là giấy phép ở dạng này",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 79,
+    "originalNum": 34,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 15,
+    "question": "Loại giấy phép nào không phải là giấy phép nguồn mở ?",
+    "image": null,
+    "options": [
+      "New BSD License",
+      "MIT License",
+      "Eclipse Public License",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 80,
+    "originalNum": 35,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 15,
+    "question": "GNU General Public License tất cả các phiên bản là loại giấy phép gì?",
+    "image": null,
+    "options": [
+      "Copyright",
+      "Copyleft",
+      "Copyfree",
+      "Copyfull"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 81,
+    "originalNum": 36,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 15,
+    "question": "Trong Joomla, chức năng cho member gửi bài viết là",
+    "image": null,
+    "options": [
+      "Virtuemart",
+      "JoomFish",
+      "Free template",
+      "JA Submit"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 82,
+    "originalNum": 37,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 15,
+    "question": "Phần mềm nào không phải mã nguồn mở",
+    "image": null,
+    "options": [
+      "Drupal",
+      "Nukeviet",
+      "Photoshop",
+      "Debian"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 83,
+    "originalNum": 38,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 15,
+    "question": "Phần mềm nào không phải mã nguồn mở",
+    "image": null,
+    "options": [
+      "Drupal",
+      "MongoDB",
+      "Chef",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 84,
+    "originalNum": 39,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 16,
+    "question": "Dòng phiên bản Nukeviet 2.0 do những ai phát triển?",
+    "image": null,
+    "options": [
+      "Nguyễn Anh Tú cùng một số lưu học sinh Việt Nam tại Nga phát triển",
+      "Nguyễn Anh Tú cùng một số lưu học sinh Việt Nam tại Đức phát triển",
+      "Nguyễn Anh Tú cùng một số lưu học sinh Việt Nam tại Pháp phát triển",
+      "Nguyễn Anh Tú cùng một số lưu học sinh Việt Nam tại Nhật phát triển"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 85,
+    "originalNum": 40,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 16,
+    "question": "Akismet (wordpress plugin) chức năng làm gì?",
+    "image": null,
+    "options": [
+      "Chống spam",
+      "Quản lý link",
+      "Tăng tốc web",
+      "Quản lý quảng cáo"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 86,
+    "originalNum": 41,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 16,
+    "question": "Jetpack (wordpress plugin) có mấy chức năng?",
+    "image": null,
+    "options": [
+      "1",
+      "2",
+      "3",
+      "Nhiều hơn 3 chức năng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 87,
+    "originalNum": 42,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 16,
+    "question": "Plugin nào trong wordpress dùng bán hàng trực tuyến?",
+    "image": null,
+    "options": [
+      "WooCommerce",
+      "Jetpack",
+      "WP Optimize",
+      "Bloom"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 88,
+    "originalNum": 43,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 16,
+    "question": "Phát biểu đúng về module 123HOST LSCache trong Nukeviet?",
+    "image": null,
+    "options": [
+      "Chỉ dành riêng cho khách hàng sử dụng Hosting tại 123HOST",
+      "Dùng thoải mái ở tại các Hosting khác nhau",
+      "Tăng tốc gấp nhiều lần cho Website ở các Hosting khác nhau.",
+      "Tính phí khi tải về cài đặt"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 89,
+    "originalNum": 44,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 16,
+    "question": "Block Facebook Like Box của tác giả nào?",
+    "image": null,
+    "options": [
+      "binm8.4356",
+      "mynukeviet",
+      "vinades.,jsc",
+      "info.vndes"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 90,
+    "originalNum": 45,
+    "part": "Phần 2: Giấy phép, Hệ điều hành & Dịch vụ Mã nguồn mở",
+    "page": 17,
+    "question": "Phát biểu đúng Module (Nukeviet) - Hỗ trợ thiết bị di động",
+    "image": null,
+    "options": [
+      "Cho phép người dùng thay đổi giao diện tương thích (từ phiên bản 1.3 - do admin cấu hình)",
+      "Cho phép người dùng thay đổi giao diện tương thích (từ phiên bản 2.3 - do admin cấu hình)",
+      "Cho phép người dùng thay đổi giao diện tương thích (từ phiên bản 3.3 - do admin cấu hình)",
+      "Cho phép người dùng thay đổi giao diện tương thích (từ phiên bản 4.3 - do admin cấu hình)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 91,
+    "originalNum": 1,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 17,
+    "question": "Quan niệm nào sau đây sai về copyleft:",
+    "image": null,
+    "options": [
+      "Được đưa ra dựa trên copyright",
+      "Nghĩa vụ phân phối và cho phép truy xuất công khai các tác phẩm phái sinh",
+      "sử dụng, sữa đổi, phân phối lại",
+      "Tồn tại giấp phép copyleft cho cả phần mềm, âm nhạc và nghệ thuật"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 92,
+    "originalNum": 2,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 17,
+    "question": "Nếu bạn viết 1 chương trình áp dụng giấy phép GNU–GPL thì bạn cấn đính kèm những thông báo đi cùng phần mềm ở đâu:",
+    "image": null,
+    "options": [
+      "Một thông báo độc lập đi kèm",
+      "Đính kèm vào phần đầu của tập tin mã nguồn 'dưới dạng ghi chú'",
+      "Đính kèm vào phần cuối của tập tin mã nguồn 'dưới dạng ghi chú)'",
+      "Cả 3 phương pháp trên đều đúng"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 93,
+    "originalNum": 3,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 17,
+    "question": "Giấy phép BSD - Berkeley System Distribution Licenses được sử dụng lần đầu tiên cho phân mềm nào?",
+    "image": null,
+    "options": [
+      "Free BSD",
+      "BSD Unix",
+      "Net BSD",
+      "Unix"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 94,
+    "originalNum": 4,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 17,
+    "question": "Giấy phép mã nguồn mở là tập hợp các quy tắc đòi hỏi ai là người phải tuân theo:",
+    "image": null,
+    "options": [
+      "Người sáng chế ra phần mềm mã nguồn mở.",
+      "Nhà bảo hành phần mềm mã nguồn mở.",
+      "Người sử dụng phần mềm mã nguồn mở.",
+      "Cả 3"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 95,
+    "originalNum": 5,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 18,
+    "question": "Tổ chức OSI - Open Source Initiative là một tổ chức như thế nào?",
+    "image": null,
+    "options": [
+      "Là một tổ chức phi lợi nhuận mà mục đích của nó là thúc đẩy sự phát triển phần mềm nguồn mở. (2)",
+      "Hoạt động quan trọng nhất của tổ chức này là xem xét phê duyệt giấy phép mã nguồn mở. (3)",
+      "Câu (1) và (2)",
+      "Là một tổ chức phần mềm nguồn mở, trực tiếp phát triển các dự án phần mềm nguồn mở. (1)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 96,
+    "originalNum": 6,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 18,
+    "question": "Tổ chức FSF là tổ chức",
+    "image": null,
+    "options": [
+      "Phần mềm mã nguồn mở",
+      "Phần mềm tự do",
+      "Quỹ phần mềm nguồn mở",
+      "Phần mềm miễn phí"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 97,
+    "originalNum": 7,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 18,
+    "question": "phát biểu nào sau đây không phải là phát biểu đúng",
+    "image": null,
+    "options": [
+      "Phần mềm mã nguồn mở là phần mềm tự do",
+      "Phần mềm mã nguồn mở cho phép người dùng được sửa mã nguồn",
+      "Phần mềm mã nguồn mở là phần mềm miễn phí",
+      "Phần mềm mã nguồn mở cho phép người dùng được tự do chia sẻ cho người khác"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 98,
+    "originalNum": 8,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 18,
+    "question": "Câu nào sau đây không phải là ưu điểm của mã nguồn mở",
+    "image": null,
+    "options": [
+      "Phần mềm mã nguồn mở giúp cân bằng giá, chống độc quyền",
+      "Phần mềm mã nguồn mở không phải mất tiền mua",
+      "Phần mềm mã nguồn mở có độ ổn định cao",
+      "Phần mềm mã nguồn mở cung cấp kèm mã nguồn"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 99,
+    "originalNum": 9,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 18,
+    "question": "Câu nào sau đây là đúng",
+    "image": null,
+    "options": [
+      "Phần mềm mã nguồn mở không mang lại lợi nhuận",
+      "Phần mềm mã nguồn mở không cho phép phân phối lại",
+      "Phần mềm mã nguồn mở không có bản quyền",
+      "Phần mềm mã nguồn mở không có bảo hành"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 100,
+    "originalNum": 10,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 18,
+    "question": "Điều nào sau đây không đúng với các giấy phép mã nguồn mở",
+    "image": null,
+    "options": [
+      "Các loại giấy phép đều có cơ chế bảo vệ quyền của tác giả ban đầu",
+      "Các loại giấy phép đều yêu cầu không được thay đổi nội dung giấy phép",
+      "Có giấy phép yêu cầu phải sử dụng cùng loại giấy phép với sản phẩm phái sinh",
+      "Không giấy phép nào cấm người dùng sửa đổi chương trình"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 101,
+    "originalNum": 11,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 19,
+    "question": "Giấy phép GNU GPL phiên bản mới nhất là:",
+    "image": null,
+    "options": [
+      "1.0",
+      "2.0",
+      "3.0",
+      "4.0"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 102,
+    "originalNum": 12,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 19,
+    "question": "Bạn hãy cho biết phần mềm văn phòng nào sau đây sử dụng giấy phép mã nguồn mở:",
+    "image": null,
+    "options": [
+      "Microsoft Office",
+      "Libre Office",
+      "Cả a và b",
+      "Không câu nào đúng"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 103,
+    "originalNum": 13,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 19,
+    "question": "bạn hãy cho biết phần mềm nào sau đây sử dụng giấp phép GNU GPL:",
+    "image": null,
+    "options": [
+      "Ubuntu",
+      "Window Xfree86",
+      "JavaFBP toolkit",
+      "Không câu nào đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 104,
+    "originalNum": 14,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 19,
+    "question": "bạn hãy cho biết phần mềm nào sau đây sử dụng giấp phép BSD:",
+    "image": null,
+    "options": [
+      "Ubuntu",
+      "Window Xfree86",
+      "JavaFBP toolkit",
+      "Không câu nào đúng"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 105,
+    "originalNum": 15,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 19,
+    "question": "giấy phép nào không cấp phép một phần mềm/ thư viện mã nguồn đóng liên kết với một phần mềm/ thư viện mang giấy phép mở tương ứng.",
+    "image": null,
+    "options": [
+      "GNU General Public License",
+      "Apache Public License",
+      "BSD License",
+      "Artistic License"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 106,
+    "originalNum": 16,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 20,
+    "question": "Giấy phép nào có khả năng kết hợp một phần mềm với một phần mềm/ thư viện mang giấy phép mở tương ứng.",
+    "image": null,
+    "options": [
+      "Apache Public License",
+      "BSD License",
+      "MIT License",
+      "Cả 3 License"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 107,
+    "originalNum": 17,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 20,
+    "question": "Phần mềm GIMP sử dụng giấy phép mã nguồn mở nào:",
+    "image": null,
+    "options": [
+      "GNU GPL License",
+      "Apache Public License",
+      "BSD License",
+      "Artistic License"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 108,
+    "originalNum": 18,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 20,
+    "question": "Phần mềm Mozilla Firefox sử dụng giấy phép mã nguồn mở nào:",
+    "image": null,
+    "options": [
+      "Mozilla Public License",
+      "BSD License",
+      "Artistic License",
+      "GPL License"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 109,
+    "originalNum": 19,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 20,
+    "question": "Phần mềm Apache Server sử dụng giấy phép nào sau đây:",
+    "image": null,
+    "options": [
+      "BSD License",
+      "Artistic License",
+      "GPL License",
+      "Apache License"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 110,
+    "originalNum": 20,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 20,
+    "question": "Những phần mềm mã nguồn mở miễn phí nào sau đây giúp chạy các ứng dụng windows trên môi trường Ubuntu",
+    "image": null,
+    "options": [
+      "Wine và CrossOver.",
+      "Wine door và Cedega.",
+      "Wine và PlayOnlinux.",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 111,
+    "originalNum": 21,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 20,
+    "question": "Mã nguồn mở Nukeviet có mấy dòng phiên bản chính?",
+    "image": null,
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 112,
+    "originalNum": 22,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 21,
+    "question": "Trong các dòng phiên bản sau, dòng phiên bản chính nào của Nukeviet?",
+    "image": null,
+    "options": [
+      "1. Dòng 2.0 trở về trước",
+      "2. Dòng 3.0 trở về sau",
+      "3. Dòng 4.0",
+      "1 và 2 đúng"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 113,
+    "originalNum": 23,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 21,
+    "question": "Dòng phiên bản 2.0 do những ai phát triển?",
+    "image": null,
+    "options": [
+      "Nguyễn Anh Tú cùng một số lưu học sinh Việt Nam tại Nga phát triển",
+      "Nguyễn Anh Tú cùng một số lưu học sinh Việt Nam tại Đức phát triển",
+      "Nguyễn Anh Tú cùng một số lưu học sinh Việt Nam tại Pháp phát triển",
+      "Nguyễn Anh Tú cùng một số lưu học sinh Việt Nam tại Nhật phát triển"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 114,
+    "originalNum": 24,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 21,
+    "question": "Nukeviet được viết bằng ngôn ngữ và sử dụng CSDL nào?",
+    "image": null,
+    "options": [
+      "PHP và MySQL",
+      "PHP và Access",
+      "PHP và DB4.0",
+      "PHP và O2"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 115,
+    "originalNum": 25,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 21,
+    "question": "Nukeviet sử dụng bộ giấy phép nào?",
+    "image": null,
+    "options": [
+      "GNU/GPL",
+      "GNU/GPC",
+      "GUI/GPL",
+      "GNU/GPLs"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 116,
+    "originalNum": 26,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 21,
+    "question": "Chọn phát biểu đúng?",
+    "image": null,
+    "options": [
+      "Joomla là mã nguồn mở và được cung cấp hoàn toàn miễn phí",
+      "Joomla là một công cụ lập trình web",
+      "Joomla được phát triển bởi Microsoft",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 117,
+    "originalNum": 27,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 21,
+    "question": "Chọn phát biểu đúng?",
+    "image": null,
+    "options": [
+      "Joomla là nền tảng mã nguồn mở được xây dựng và đóng gói bởi những chuyên gia hàng đầu và những thành viên tích cực",
+      "Joomla là nền tảng mã nguồn mở được xây dựng và đóng gói bởi những chuyên gia hàng đầu",
+      "Joomla là nền tảng mã nguồn mở được xây dựng và đóng gói bởi những thành viên tích cực",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 118,
+    "originalNum": 28,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 22,
+    "question": "Chọn phát biểu đúng",
+    "image": null,
+    "options": [
+      "khi gặp khó khăn không có ai giúp đỡ",
+      "Khi gặp khó thì tự mình giải quyết",
+      "Không có đáp án đúng",
+      "Joomla có 1 cộng đồng phát triển cũng như sử dụng, điều đó có nghĩa là ngay khi gặp vấn đề khó khăn, rất nhiều người tình nguyện giúp đỡ bạn"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 119,
+    "originalNum": 29,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 22,
+    "question": "Chọn phát biểu đúng",
+    "image": null,
+    "options": [
+      "Joomla giúp tiết kiệm thời gian và công sức thiết kế Website",
+      "Tự ngồi lập trình lại từ đầu",
+      "Tự phát triển ngay từ đầu",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 120,
+    "originalNum": 30,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 22,
+    "question": "Joomla có thể sử dụng vào những site?",
+    "image": null,
+    "options": [
+      "Blog cá nhân, tin tức, trường học",
+      "Thể thao, giải trí, mua sắm, thương mại điện tử",
+      "Danh bạ trực tuyến, mạng xã hội, mạng cộng đồng",
+      "cả 'a', 'b', 'c' đều đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 121,
+    "originalNum": 31,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 22,
+    "question": "Joomla không thể sử dụng vào những site?",
+    "image": null,
+    "options": [
+      "a. Blog cá nhân, tin tức, trường học",
+      "b. Thể thao, giải trí, mua sắm, thương mại điện tử",
+      "c. Danh bạ trực tuyến, mạng xã hội, mạng cộng đồng",
+      "d. Không có đáp án đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 122,
+    "originalNum": 32,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 22,
+    "question": "Moodle viết tắt của?",
+    "image": null,
+    "options": [
+      "Modular Object-Oriented Dynamic Learning Environment",
+      "Modular -Oriented Dynamic Learning Environment",
+      "Modular Object- Dynamic Learning Environment",
+      "Modular Object-Oriented Learning Environment"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 123,
+    "originalNum": 33,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 23,
+    "question": "Công cụ Moodle dùng chủ yếu trong site nào?",
+    "image": null,
+    "options": [
+      "Giáo dục",
+      "Tin tức",
+      "Thương mại điện tử",
+      "Thể thao, giải trí"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 124,
+    "originalNum": 34,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 23,
+    "question": "Moodle là một giải pháp học tập lý tưởng trên mạng cho?",
+    "image": null,
+    "options": [
+      "Các trường phổ thông",
+      "Các trường đại học, cao đẳng",
+      "Các tổ chức doang nghiệp, bệnh viện",
+      "cả 'a', 'b', 'c' đều đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 125,
+    "originalNum": 35,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 23,
+    "question": "Bài giảng trong Moodle sử dụng chuẩn nào?",
+    "image": null,
+    "options": [
+      "SCORM",
+      "MCOM",
+      "Powerpoint",
+      "SCOM"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 126,
+    "originalNum": 36,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 23,
+    "question": "Cấu trúc của hệ thống Moodle elearning gồm mấy phần?",
+    "image": null,
+    "options": [
+      "5",
+      "4",
+      "3",
+      "2"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 127,
+    "originalNum": 37,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 23,
+    "question": "Trong các tính năng sau, tính năng nào là của Moodle?",
+    "image": null,
+    "options": [
+      "a. Tạo và quản lý khóa học",
+      "b. Đưa nội dung bài học tới học viên",
+      "c. Quản lý học viên",
+      "Cả 'a', 'b', 'c' đều đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 128,
+    "originalNum": 38,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 23,
+    "question": "Trong các tính năng sau, tính năng nào là của Moodle?",
+    "image": null,
+    "options": [
+      "đánh giá, thảo luận, bài học, kiểm tra, bài tập lớn,...",
+      "b. Quản lý tài nguyên",
+      "c. Tổ chức hội thảo",
+      "Cả 'a', 'b', 'c' đều đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 129,
+    "originalNum": 39,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 24,
+    "question": "Trong các tính năng sau, tính năng nào là của Moodle?",
+    "image": null,
+    "options": [
+      "a. Quản lý sự kiện",
+      "b. Báo cáo tiến trình học tập của học viên",
+      "c. Trợ giúp nội dung khóa học",
+      "Cả 'a', 'b', 'c' đều đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 130,
+    "originalNum": 40,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 24,
+    "question": "Trong các đối tượng sau, đối tượng nào phục vụ MoodleElearning?",
+    "image": null,
+    "options": [
+      "a. Quản lý viên",
+      "b. Giảng viên",
+      "c. Sinh viên",
+      "Cả 'a', 'b', 'c' đều đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 131,
+    "originalNum": 41,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 24,
+    "question": "Trong các đối tượng sau, đối tượng nào không phục vụ Moodle Elearning",
+    "image": null,
+    "options": [
+      "a. Quản lý viên",
+      "b. Giảng viên",
+      "c. Sinh viên",
+      "Cả 'a', 'b', 'c' đều sai"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 132,
+    "originalNum": 42,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 24,
+    "question": "Quy trình triển khai hệ thống Moodle gồm có mấy bước",
+    "image": null,
+    "options": [
+      "4",
+      "3",
+      "2",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 133,
+    "originalNum": 43,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 24,
+    "question": "Bước 1 trong quy trình triển khai hệ thống Moodle thực hiện công viêc?",
+    "image": null,
+    "options": [
+      "Thuê tên miền, webhosting hoặc cài đặt hệ thống Moodle trên serer localhost",
+      "Cài đặt và cấu hình hệ thống Moodle Elearning",
+      "Tạo các tài khoản cho người dùng và phân quyền cho người dùng trong hệ thống",
+      "Hỗ trợ thường xuyên người dùng trong quá trình sử dụng hệ thống Moodle Elearning"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 134,
+    "originalNum": 44,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 24,
+    "question": "Bước 2 trong quy trình triển khai hệ thống Moodle thực hiện công viêc?",
+    "image": null,
+    "options": [
+      "Thuê tên miền, webhosting hoặc cài đặt hệ thống Moodle trên serer localhost",
+      "Cài đặt và cấu hình hệ thống Moodle Elearning",
+      "Tạo các tài khoản cho người dùng và phân quyền cho người dùng trong hệ thống",
+      "Hỗ trợ thường xuyên người dùng trong quá trình sử dụng hệ thống Moodle Elearning"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 135,
+    "originalNum": 45,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 25,
+    "question": "Bước 3 trong quy trình triển khai hệ thống Moodle thực hiện công viêc?",
+    "image": null,
+    "options": [
+      "Thuê tên miền, webhosting hoặc cài đặt hệ thống Moodle trên serer localhost",
+      "Cài đặt và cấu hình hệ thống Moodle Elearning",
+      "Tạo các tài khoản cho người dùng và phân quyền cho người dùng trong hệ thống",
+      "Hỗ trợ thường xuyên người dùng trong quá trình sử dụng hệ thống Moodle Elearning"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 136,
+    "originalNum": 46,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 25,
+    "question": "Bước 4 trong quy trình triển khai hệ thống Moodle thực hiện công viêc?",
+    "image": null,
+    "options": [
+      "Thuê tên miền, webhosting hoặc cài đặt hệ thống Moodle trên serer localhost",
+      "Cài đặt và cấu hình hệ thống Moodle Elearning",
+      "Tạo các tài khoản cho người dùng và phân quyền cho người dùng trong hệ thống",
+      "Hỗ trợ thường xuyên người dùng trong quá trình sử dụng hệ thống Moodle Elearning"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 137,
+    "originalNum": 47,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 25,
+    "question": "Ưu điểm của Moodle Elearning là?",
+    "image": null,
+    "options": [
+      "a. Can thiệp vào code",
+      "b. Cộng đồng người sử dụng lớn, nên có thể giúp chúng ta vận hành, phát triển",
+      "c. Tương thích với nhiều công cụ tạo bài giảng, dễ quảng trị, cấu hình,..",
+      "Cả 'a', 'b', 'c' đều đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 138,
+    "originalNum": 48,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 25,
+    "question": "Để tạo môi trường Web trên localhost bạn chọn cách nào sau đây?",
+    "image": null,
+    "options": [
+      "Cài đặt IIS trong Window",
+      "Cài đặt SQL Server",
+      "Cài đặt MySQL",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 139,
+    "originalNum": 49,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 25,
+    "question": "Để tạo môi trường Web và CSDL trên Localhost bạn phải cài đặt?",
+    "image": null,
+    "options": [
+      "Cài đặt XamPP",
+      "Cài đặt XML",
+      "Cài đặt PHP",
+      "Cài đặt IIS"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 140,
+    "originalNum": 50,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 25,
+    "question": "Để tạo môi trường Web và CSDL trên Localhost bạn phải cài đặt?",
+    "image": null,
+    "options": [
+      "a. XamPP",
+      "b. IIS và SQL Server",
+      "Cả 'a', 'b' đều đúng",
+      "Cả 'a', 'b' đều sai"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 141,
+    "originalNum": 51,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 26,
+    "question": "Web Server là gì?",
+    "image": null,
+    "options": [
+      "Là máy tính mà trên đó cài đặt phần mềm phục vụ Web",
+      "Là máy tính cài đặt các phầm mềm ứng dùng",
+      "Là máy tính mà trên đó cài đặt Office",
+      "là máy tính trên đó cài đặt phần mềm"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 142,
+    "originalNum": 52,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 26,
+    "question": "Theo bạn có những Webserver nào sau đây không tồn tại?",
+    "image": null,
+    "options": [
+      "a. Apache",
+      "b. ISS của Microsoft",
+      "c. Sun Java System Web",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 143,
+    "originalNum": 53,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 26,
+    "question": "Webserver ISS của Microsoft dành cho:",
+    "image": null,
+    "options": [
+      "asp; .aspx,...",
+      "Php",
+      "jps",
+      "không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 144,
+    "originalNum": 54,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 26,
+    "question": "Webserver Apache dành cho:",
+    "image": null,
+    "options": [
+      "PHP,...",
+      "ASP",
+      "XML",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 145,
+    "originalNum": 55,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 26,
+    "question": "Webserver SUN Java dành cho0:",
+    "image": null,
+    "options": [
+      "jps,...",
+      "php",
+      "asp",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 146,
+    "originalNum": 56,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 27,
+    "question": "Nhìn vào hình 01, để truy cập vào bảng điều khiển bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_01.png",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 147,
+    "originalNum": 57,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 27,
+    "question": "Nhìn vào hình 01, để truy cập vào thư mục gốc XAMPP bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_01.png",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 148,
+    "originalNum": 58,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 28,
+    "question": "Nhìn vào hình 01, để vô hiệu hóa Hypertext Transfer Protocol Secure bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_01.png",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 149,
+    "originalNum": 59,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 29,
+    "question": "Nhìn vào hình 01,để vô hiệu hóa máy chủ bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_01.png",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 150,
+    "originalNum": 60,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 30,
+    "question": "Nhìn vào hình 01, để cho phép sử dụng địa chỉ ipv4 bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_01.png",
+    "options": [
+      "1",
+      "5",
+      "6",
+      "7"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 151,
+    "originalNum": 61,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 31,
+    "question": "Nhìn vào hình 01, biết để vô hiệu hóa modperl bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_01.png",
+    "options": [
+      "4",
+      "7",
+      "6",
+      "2"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 152,
+    "originalNum": 62,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 32,
+    "question": "Nhìn bào hình 01, để vô hiệu hóa môi trường web bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_01.png",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "7"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 153,
+    "originalNum": 63,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 33,
+    "question": "Nhìn vào hình 01, để thoát khỏi cửa sổ cài đặt bạn chọn",
+    "image": "/images/ma-nguon-mo/hinh_01.png",
+    "options": [
+      "x",
+      "exit",
+      "cmd",
+      "không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 154,
+    "originalNum": 64,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 34,
+    "question": "Nhìn vào hình 02, để tạo môi trường Web và CSDL bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_02.png",
+    "options": [
+      "3",
+      "8",
+      "9 và 10",
+      "1 và 2"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 155,
+    "originalNum": 65,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 35,
+    "question": "Nhìn vào hình 02, để kiểm tra lại các cổng trong công cụ XAMPP bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_02.png",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 156,
+    "originalNum": 66,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 35,
+    "question": "Nhìn vào hình 02, để làm tươi lại các cổng trong công cụ XAMPP bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_02.png",
+    "options": [
+      "8",
+      "5",
+      "7",
+      "6"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 157,
+    "originalNum": 67,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 36,
+    "question": "Nhìn vào hình 02, để xem hướng cẫn cấu hình công cụ XAMPP bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_02.png",
+    "options": [
+      "9",
+      "7",
+      "8",
+      "10"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 158,
+    "originalNum": 68,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 37,
+    "question": "Nhìn vào hình 02, để thoát khỏi công cụ sau khi thiết lập trong XAMPP bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_02.png",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 159,
+    "originalNum": 69,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 37,
+    "question": "Nhìn vào hình 02, để quay trở lại môi trường DOS trong XAMPP bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_02.png",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 160,
+    "originalNum": 70,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 38,
+    "question": "Nhìn vào hình 02, phiên bản XAMPP là?",
+    "image": "/images/ma-nguon-mo/hinh_02.png",
+    "options": [
+      "1.7.2.x",
+      "1.7.2",
+      "1.7.7",
+      "1.7.8"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 161,
+    "originalNum": 71,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 39,
+    "question": "Nhìn vào hình 02, phiên bản XAMPP là?",
+    "image": "/images/ma-nguon-mo/hinh_02.png",
+    "options": [
+      "1.7.7",
+      "1.7.2",
+      "1.7.8",
+      "1.7.2.x"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 162,
+    "originalNum": 72,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 39,
+    "question": "Nhìn vào hình 02, bạn hãy cho biết XAMPP được lưu trữ tại?",
+    "image": "/images/ma-nguon-mo/hinh_02.png",
+    "options": [
+      "ổ E",
+      "Không có đáp án đúng",
+      "ổ C",
+      "ổ D"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 163,
+    "originalNum": 73,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 40,
+    "question": "Nhìn vào hình 03, để backup được 1 CSDL, sau thao tác chọn CSDL cần Backup bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_03.png",
+    "options": [
+      "10",
+      "9",
+      "7",
+      "8"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 164,
+    "originalNum": 74,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 41,
+    "question": "Nhìn vào hình 03, để khôi phục được 1 CSDL, sau thao tác chọn CSDL cần khôi phục bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_03.png",
+    "options": [
+      "12",
+      "13",
+      "10",
+      "11"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 165,
+    "originalNum": 75,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 41,
+    "question": "Nhìn vào hình 03, để kiểm tra trong hệ thống có bao nhiêu CSDL bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_03.png",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 166,
+    "originalNum": 76,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 42,
+    "question": "Nhìn vào hình 03, để tạo ra một câu truy vấn trong CSDL bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_03.png",
+    "options": [
+      "5",
+      "2",
+      "4",
+      "3"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 167,
+    "originalNum": 77,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 42,
+    "question": "Nhìn vào hình 03, để xem trạng thái của CSDL bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_03.png",
+    "options": [
+      "5",
+      "6",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 168,
+    "originalNum": 78,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 42,
+    "question": "Nhìn vào hình 03, để chọn gói ngôn ngữ bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_03.png",
+    "options": [
+      "12",
+      "14",
+      "1",
+      "11"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 169,
+    "originalNum": 79,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 43,
+    "question": "Để tạo ra một Database bạn chọn thao tác nào sau sau khi mở trình duyệt Web?",
+    "image": null,
+    "options": [
+      "localhost/phpMyadmin gõ tên CSDL vào mục 'Create database'",
+      "Không có đáp án đúng",
+      "localhost/phpMyadmin gõ tên CSDL vào mục 'Create new database'",
+      "localhost/phpMyadmin gõ tên CSDL vào mục 'Create new databas'"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 170,
+    "originalNum": 80,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 43,
+    "question": "Nhìn vào hình 05, để xem trang thông tin cá nhân bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_05.png",
+    "options": [
+      "3",
+      "4",
+      "1",
+      "2"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 171,
+    "originalNum": 81,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 44,
+    "question": "Nhìn vào hình 05, để xem các trang của hệ thống bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_05.png",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 172,
+    "originalNum": 82,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 45,
+    "question": "Nhìn vào hình 05, để xem thông tin cá nhân của tài khoản bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_05.png",
+    "options": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 173,
+    "originalNum": 83,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 46,
+    "question": "Nhìn vào hình 05, để lập thẻ đánh dấu một trang bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_05.png",
+    "options": [
+      "4",
+      "2",
+      "1",
+      "3"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 174,
+    "originalNum": 84,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 47,
+    "question": "Nhìn vào hình 05, bạn hãy cho biết để thêm một khối bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_05.png",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 175,
+    "originalNum": 85,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 48,
+    "question": "Nhìn vào hình 05, bạn hãy cho biết click vào đâu để xem được các thông tin Tài khoản, thêm, sửa, xóa tài khoản?",
+    "image": "/images/ma-nguon-mo/hinh_05.png",
+    "options": [
+      "11",
+      "9",
+      "12",
+      "10"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 176,
+    "originalNum": 86,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 49,
+    "question": "Nhìn vào hình 05, bạn hãy cho biết click vào đâu để có thể thêm được các khóa học, sửa khóa học, xóa khóa học?",
+    "image": "/images/ma-nguon-mo/hinh_05.png",
+    "options": [
+      "13",
+      "11",
+      "10",
+      "12"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 177,
+    "originalNum": 87,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 50,
+    "question": "Nhìn vào hình 05, bạn hãy cho biết click vào đâu để có thể xem điểm số của các học viên?",
+    "image": "/images/ma-nguon-mo/hinh_05.png",
+    "options": [
+      "11",
+      "14",
+      "13",
+      "12"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 178,
+    "originalNum": 88,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 51,
+    "question": "Nhìn vào hình 05, bạn hãy cho biết click vào đâu để thiết lập lại múi giờ?",
+    "image": "/images/ma-nguon-mo/hinh_05.png",
+    "options": [
+      "15",
+      "13",
+      "14",
+      "12"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 179,
+    "originalNum": 89,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 52,
+    "question": "Nhìn vào hình 05, bạn hãy cho biết click vào đâu để thiết lập lại ngôn ngữ cho website?",
+    "image": "/images/ma-nguon-mo/hinh_05.png",
+    "options": [
+      "15",
+      "13",
+      "16",
+      "14"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 180,
+    "originalNum": 90,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 53,
+    "question": "Nhìn vào hình 05, bạn hãy cho biết click vào đâu để thiết lập các chính sách bảo mật cho Web?",
+    "image": "/images/ma-nguon-mo/hinh_05.png",
+    "options": [
+      "20",
+      "17",
+      "18",
+      "19"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 181,
+    "originalNum": 91,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 54,
+    "question": "Nhìn vào hình 05, bạn hãy cho biết click vào đâu để thiết lập hình thức trình bày của web",
+    "image": "/images/ma-nguon-mo/hinh_05.png",
+    "options": [
+      "17",
+      "16",
+      "19",
+      "18"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 182,
+    "originalNum": 92,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 55,
+    "question": "Nhìn vào hình 05, bạn hãy cho biết click vào đâu để xem đường dẫn hệ thống, thư điện tử, quản lý phiên làm việc",
+    "image": "/images/ma-nguon-mo/hinh_05.png",
+    "options": [
+      "17",
+      "15",
+      "18",
+      "16"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 183,
+    "originalNum": 93,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 56,
+    "question": "Nhìn vào hình 05, hãy cho biết click vào đâu để xem các lời bình, nhật ký lưu, thống kê,...",
+    "image": "/images/ma-nguon-mo/hinh_05.png",
+    "options": [
+      "18",
+      "19",
+      "16",
+      "17"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 184,
+    "originalNum": 94,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 57,
+    "question": "Nhìn vào hình 06, bạn hãy cho biết trước khi thêm 1 khóa học mới bạn phải chọn chủ đề 'mục' cho khóa học đó. Bạn phải click chọn?",
+    "image": "/images/ma-nguon-mo/hinh_06.png",
+    "options": [
+      "3",
+      "1",
+      "4",
+      "2"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 185,
+    "originalNum": 95,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 58,
+    "question": "Nhìn vào hình 06, bạn hãy cho biết để ghi thông tin mã số của khóa học bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_06.png",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 186,
+    "originalNum": 96,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 59,
+    "question": "Nhìn vào hình 06, bạn hãy cho biết để đưa thông tin tóm tắt về khóa học bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_06.png",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "4"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 187,
+    "originalNum": 97,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 60,
+    "question": "Nhìn vào hình 06, bạn hãy cho biết để định dạng bài giảng theo chuẩn SCOM bạn click chọn?",
+    "image": "/images/ma-nguon-mo/hinh_06.png",
+    "options": [
+      "5",
+      "4",
+      "7",
+      "6"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 188,
+    "originalNum": 98,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 61,
+    "question": "Nhìn vào hình 06, bạn hãy cho biết để thiết lập dung lượng của 1 file khi upload lên hệ thống bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_06.png",
+    "options": [
+      "11",
+      "13",
+      "10",
+      "12"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 189,
+    "originalNum": 99,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 62,
+    "question": "Nhìn vào hình 06, bạn hãy cho biết để thiết lập chế độ xem báo cáo hoạt động, bạn click chọn?",
+    "image": "/images/ma-nguon-mo/hinh_06.png",
+    "options": [
+      "14",
+      "10",
+      "12",
+      "13"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 190,
+    "originalNum": 100,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 63,
+    "question": "Nhìn vào hình 06, bạn hãy cho biết để thiết lập ngày bắt đầu khóa học bạn chọn?",
+    "image": "/images/ma-nguon-mo/hinh_06.png",
+    "options": [
+      "6",
+      "8",
+      "5",
+      "7"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 191,
+    "originalNum": 101,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 64,
+    "question": "Những phát biểu nào đúng về dự án nguồn mở?",
+    "image": null,
+    "options": [
+      "Bất kỳ ai cũng có thể tải về toàn bộ các tài liệu(2)",
+      "Bất kỳ ai cũng có thể cùng cộng tác đóng góp(3)",
+      "Bất kỳ ai cũng có thể làm tài liệu cho dự án(4)",
+      "Đáp án (3) và (4)",
+      "Tất cả các đáp án",
+      "Bất kỳ ai cũng có thể tải về toàn bộ kho mã nguồn(1)"
+    ],
+    "correctAnswer": 4
+  },
+  {
+    "id": 192,
+    "originalNum": 102,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 64,
+    "question": "Những phát biểu nào sai về dự án mã nguồn mở?",
+    "image": null,
+    "options": [
+      "Bất kỳ ai cũng có thể tải về toàn bộ kho mã nguồn(1)",
+      "Bất kỳ ai cũng có thể tải về toàn bộ các tài liệu(2)",
+      "Tất cả tài liệu dự án phải có giấy phép CC-BY hoặc CC-BY-SA(3)",
+      "Tất cả những người tham gia vào dự án có thể trở thành người đóng góp (4)",
+      "Bất kỳ ai cũng có quyền cá nhân hóa mã nguồn được chia sẻ (5)"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 193,
+    "originalNum": 103,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 65,
+    "question": "Phần mềm tự do nguồn mở mục đích là?",
+    "image": null,
+    "options": [
+      "Giải phóng những cản trở về tư duy tự do trong sáng tạo, phát triển, chia sẻ của phần mềm",
+      "Giải phóng những rào cản của sự phức tạp công nghệ bằng khả năng –tự dộng hóa",
+      "Liên kết nguồn tri thức vô tận trong xã hội, cạnh tranh bình đẳng và tự do trong sáng tạo",
+      "Tất cả các đáp án"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 194,
+    "originalNum": 104,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 65,
+    "question": "Giấy phép dạng Copyleft nghĩa là gì?",
+    "image": null,
+    "options": [
+      "Một loại giấy phép mà hạn chế sự tự do để sử dụng, chỉnh sửa, mở rộng và phân phối lại các phiên bản mã nguồn",
+      "Là loại giấy phép được cấp phép cho tất cả các phần mềm miễn phí",
+      "BSD và MIT là giấy phép ở dạng này",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 195,
+    "originalNum": 105,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 65,
+    "question": "Trong các dự án nguồn mở, Contributor (người đóng góp) là thành viên như thế nào?",
+    "image": null,
+    "options": [
+      "Thành viên đã viết mã nguồn và được chấp nhận đặt trong dự án, tuy nhiên không có quyền truy cập trực tiếp vào mã nguồn của dự án",
+      "Thành viên có quyền truy cập trực tiếp vào mã nguồn của dự án, thường xuyên viết mã nguồn cho các chức năng cũng như sửa các bug cho dự án",
+      "Thành viên thực hiện việc xét duyệt các bản đóng góp vào dự án, thăng cấp hoặc giám cấp thành viên và quản lý tổng thể cả dự án",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 196,
+    "originalNum": 106,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 65,
+    "question": "Trong các dự án nguồn mở, Commiter (người đề xuất) là thành viên như thế nào?",
+    "image": null,
+    "options": [
+      "Thành viên đã viết mã nguồn và được chấp nhận đặt trong dự án, tuy nhiên không có quyền truy cập trực tiếp vào mã nguồn của dự án",
+      "Thành viên có quyền truy cập trực tiếp vào mã nguồn của dự án, thường xuyên viết mã nguồn cho các chức năng cũng như sửa các bug cho dự án",
+      "Thành viên thực hiện việc xét duyệt các bản đóng góp vào dự án, thăng cấp hoặc giám cấp thành viên và quản lý tổng thể cả dự án",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 197,
+    "originalNum": 107,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 65,
+    "question": "Trong các dự án nguồn mở, Reviewer là thành viên như thế nào?",
+    "image": null,
+    "options": [
+      "Thành viên đã viết mã nguồn và được chấp nhận đặt trong dự án, tuy nhiên không có quyền truy cập trực tiếp vào mã nguồn của dự án",
+      "Thành viên có quyền truy cập trực tiếp vào mã nguồn của dự án, thường xuyên viết mã nguồn cho các chức năng cũng như sửa các bug cho dự án",
+      "Thành viên thực hiện việc xét duyệt các bản đóng góp vào dự án, thăng cấp hoặc giám cấp thành viên và quản lý tổng thể cả dự án",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 198,
+    "originalNum": 108,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 66,
+    "question": "Phần mềm tự do tham chiếu tới 4 quyền tự do cho người sử dụng phần mềm, quyền tự do số 0 là gì?",
+    "image": null,
+    "options": [
+      "Tự do chạy chương trình phần mềm vì bất kỳ mục đích nào",
+      "Tự do nghiên cứu cách mà chương trình phần mềm làm việc, áp dụng nó vào cho các nhu cầu của bạn. Việc truy cập vào mã nguồn là điều kiện tiên quyết để làm được việc này",
+      "Tự do phân phối các bản sao, sao cho bạn có thể giúp được người hàng xóm của bạn",
+      "Tự do cải tiến chương trình phần mềm, và tung ra những cải tiến của bạn (và các phiên bản đã được sửa đổi nói chung) cho mọi người, sao cho toàn bộ cộng đồng được hưởng lợi. Việc truy cập vào mã nguồn là điều kiện tiên quyết để làm được việc này"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 199,
+    "originalNum": 109,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 66,
+    "question": "Phần mềm tự do tham chiếu tới 4 quyền tự do cho người sử dụng phần mềm, quyền tự do số 1 là gì?",
+    "image": null,
+    "options": [
+      "Tự do chạy chương trình phần mềm vì bất kỳ mục đích nào",
+      "Tự do nghiên cứu cách mà chương trình phần mềm làm việc, áp dụng nó vào cho các nhu cầu của bạn. Việc truy cập vào mã nguồn là điều kiện tiên quyết để làm được việc này",
+      "Tự do phân phối các bản sao, sao cho bạn có thể giúp được người hàng xóm của bạn",
+      "Tự do cải tiến chương trình phần mềm, và tung ra những cải tiến của bạn (và các phiên bản đã được sửa đổi nói chung) cho mọi người, sao cho toàn bộ cộng đồng được hưởng lợi. Việc truy cập vào mã nguồn là điều kiện tiên quyết để làm được việc này"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 200,
+    "originalNum": 110,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 66,
+    "question": "Phần mềm tự do tham chiếu tới 4 quyền tự do cho người sử dụng phần mềm, quyền tự do số 2 là gì?",
+    "image": null,
+    "options": [
+      "Tự do chạy chương trình phần mềm vì bất kỳ mục đích nào",
+      "Tự do nghiên cứu cách mà chương trình phần mềm làm việc, áp dụng nó vào cho các nhu cầu của bạn. Việc truy cập vào mã nguồn là điều kiện tiên quyết để làm được việc này",
+      "Tự do phân phối các bản sao, sao cho bạn có thể giúp được người hàng xóm của bạn",
+      "Tự do cải tiến chương trình phần mềm, và tung ra những cải tiến của bạn (và các phiên bản đã được sửa đổi nói chung) cho mọi người, sao cho toàn bộ cộng đồng được hưởng lợi. Việc truy cập vào mã nguồn là điều kiện tiên quyết để làm được việc này"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 201,
+    "originalNum": 111,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 67,
+    "question": "Phần mềm tự do tham chiếu tới 4 quyền tự do cho người sử dụng phần mềm, quyền tự do số 3 là gì?",
+    "image": null,
+    "options": [
+      "Tự do chạy chương trình phần mềm vì bất kỳ mục đích nào",
+      "Tự do nghiên cứu cách mà chương trình phần mềm làm việc, áp dụng nó vào cho các nhu cầu của bạn. Việc truy cập vào mã nguồn là điều kiện tiên quyết để làm được việc này",
+      "Tự do phân phối các bản sao, sao cho bạn có thể giúp được người hàng xóm của bạn",
+      "Tự do cải tiến chương trình phần mềm, và tung ra những cải tiến của bạn (và các phiên bản đã được sửa đổi nói chung) cho mọi người, sao cho toàn bộ cộng đồng được hưởng lợi. Việc truy cập vào mã nguồn là điều kiện tiên quyết để làm được việc này"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 202,
+    "originalNum": 112,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 67,
+    "question": "Tính tương thích của 2 loại giấy phép mã nguồn mở nghĩa là?",
+    "image": null,
+    "options": [
+      "Bạn có thể tạo ra mã nguồn mà nó xuất xứ từ cả 2 loại giấy phép",
+      "Hai loại giấy phép sử dụng giống y hệt nhau",
+      "Là hai loại giấy phép cùng được cấp phép bởi OSI",
+      "Việc đưa mã nguồn theo giấy phép này đòi hỏi bạn phải thay đổi những điều khoản của giấy phép kia",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 203,
+    "originalNum": 113,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 67,
+    "question": "Phần mềm nguồn mở là gì?",
+    "image": null,
+    "options": [
+      "Là phần mềm sử dụng giấy phép được cấp phép bởi OSI",
+      "Là phần mềm chia sẻ tự do và mã nguồn là sẵn có",
+      "Là phần mềm sử dụng giấy phép được cấp phép bởi GNU",
+      "Là phần mềm sử dụng giấy phép được cấp phép bởi FSF"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 204,
+    "originalNum": 114,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 67,
+    "question": "Phần mềm tự do là gì?",
+    "image": null,
+    "options": [
+      "Là phần mềm sử dụng giấy phép được cấp phép bởi OSI",
+      "Là phần mềm chia sẻ tự do và mã nguồn là sẵn có",
+      "Là phần mềm sử dụng giấy phép được cấp phép bởi GNU",
+      "Là phần mềm sử dụng giấy phép được cấp phép bởi FSF"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 205,
+    "originalNum": 115,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 67,
+    "question": "Phần mềm miễn phí (freeware) là gì?",
+    "image": null,
+    "options": [
+      "Là một loại phần mềm tự do",
+      "Là một loại phần mềm nguồn mở",
+      "Là phần mềm tự do và cũng là phần mềm nguồn mở",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 206,
+    "originalNum": 116,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 68,
+    "question": "Phần mềm nguồn mở là gì?",
+    "image": null,
+    "options": [
+      "Là một loại phần mềm tự do và mã nguồn có sẵn",
+      "Là phần mềm không có chi phí về tài chính",
+      "Là phần mềm vừa được gọi là tự do và được chứng thực là nguồn mở",
+      "Là phần mềm đáp ứng tiêu chí của một loại giấy phép mở",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 4
+  },
+  {
+    "id": 207,
+    "originalNum": 117,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 68,
+    "question": "Phần mềm tự do là gì?",
+    "image": null,
+    "options": [
+      "Giống như phần mềm nguồn mở nhưng mã nguồn không được chia sẻ",
+      "Là loại phần mềm sử dụng tự do, không mất chi phí",
+      "Là loại phần mềm tập trung vào vài dạng quyền tự do liên quan tới giấy phép phần mềm",
+      "Là loại phần mềm sử dụng giấy phép GNU",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 4
+  },
+  {
+    "id": 208,
+    "originalNum": 118,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 68,
+    "question": "Những thành viên nào đóng góp nhiều nhất trong một dự án nguồn mở?",
+    "image": null,
+    "options": [
+      "Là những lập trình viên phần mềm",
+      "Là những người đóng góp",
+      "Là những người đề xuất",
+      "Là những thành viên mới",
+      "Là tất cả những người tham gia",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 5
+  },
+  {
+    "id": 209,
+    "originalNum": 119,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 68,
+    "question": "Những người mới tham gia vào dự án nguồn mở có thể tham gia vào các công việc nào?",
+    "image": null,
+    "options": [
+      "Giúp những người sử dụng mới, đưa ra các ý kiến phản hồi...",
+      "Thực thi những đề xuất mới, tham gia thảo luận trong diễn đàn...",
+      "Viết và cập nhật phần mềm, sửa code trong kho code của dự án...",
+      "Đề cử mình để trở thành người đóng góp cho dự án,...",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 210,
+    "originalNum": 120,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 68,
+    "question": "Giấy phép GNU GPLv2 là loại giấy phép gì?",
+    "image": null,
+    "options": [
+      "Giấy phép được phê chuẩn là mở",
+      "Giấy phép được phê chuẩn là tự do",
+      "Giấy phép riêng của tổ chức GNU",
+      "Giấy phép dạng Copyleft"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 211,
+    "originalNum": 121,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 69,
+    "question": "Việc ra quyết định trong các dự án nguồn mở theo thứ tự như thế nào?",
+    "image": null,
+    "options": [
+      "Đề xuất, thảo luận, biểu quyết, quyết định",
+      "Thảo luận, đề xuất, biểu quyết, quyết định",
+      "Đề xuất, quyết định, thảo luận, biểu quyết",
+      "Đề xuất, quyết định, thảo luận, rà soát lại"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 212,
+    "originalNum": 122,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 69,
+    "question": "Hai hệ thống giấy phép tư liệu mở phổ biến là?",
+    "image": null,
+    "options": [
+      "Giấy phép Creative Commons và GNU General Free Document Licence",
+      "Giấy phép của GNU và giấy phép của OSI",
+      "Giấy phép Open Document Format (ODF) và giấy phép Open Education Resource (OER)",
+      "Giấy phép Open Public Document (OPD) và giấy phép Open Licence Free (OLF)"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 213,
+    "originalNum": 123,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 69,
+    "question": "Khi giấy phép Creative Commons ghi là CC-BY nghĩa là gì?",
+    "image": null,
+    "options": [
+      "Ghi công – Bắt buộc",
+      "Ghi công – Phi thương mại",
+      "Ghi công – Chia sẻ tương tự",
+      "Ghi công – Không có phái sinh",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 214,
+    "originalNum": 124,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 69,
+    "question": "Khi giấy phép Creative Commons ghi là CC-BY-NC nghĩa là gì?",
+    "image": null,
+    "options": [
+      "Ghi công – Bắt buộc",
+      "Ghi công – Phi thương mại",
+      "Ghi công – Chia sẻ tương tự",
+      "Ghi công – Không có phái sinh"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 215,
+    "originalNum": 125,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 69,
+    "question": "Khi giấy phép Creative Commons ghi là CC-BY-SA nghĩa là gì?",
+    "image": null,
+    "options": [
+      "Ghi công – Bắt buộc",
+      "Ghi công – Phi thương mại",
+      "Ghi công – Chia sẻ tương tự",
+      "Ghi công – Không có phái sinh"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 216,
+    "originalNum": 126,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 69,
+    "question": "Khi giấy phép Creative Commons ghi là CC-BY-ND nghĩa là gì?",
+    "image": null,
+    "options": [
+      "Ghi công – Bắt buộc",
+      "Ghi công – Phi thương mại",
+      "Ghi công – Chia sẻ tương tự",
+      "Ghi công – Không có phái sinh"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 217,
+    "originalNum": 127,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 70,
+    "question": "Khi giấy phép Creative Commons ghi là CC-BY-NC-SA nghĩa là gì?",
+    "image": null,
+    "options": [
+      "Ghi công – Bắt buộc – Chia sẻ tương tự",
+      "Ghi công – Phi thương mại – Chia sẻ tương tự",
+      "Ghi công – Chia sẻ tương tự – Phi thương mại",
+      "Ghi công – Không có phái sinh – Chia sẻ tương tự"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 218,
+    "originalNum": 128,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 70,
+    "question": "Khi giấy phép Creative Commons ghi là CC-BY-NC-ND nghĩa là gì?",
+    "image": null,
+    "options": [
+      "Ghi công – Bắt buộc – Chia sẻ tương tự",
+      "Ghi công – Phi thương mại – Chia sẻ tương tự",
+      "Ghi công – Chia sẻ tương tự – Phi thương mại",
+      "Ghi công – Không có phái sinh – Chia sẻ tương tự",
+      "Ghi công – Phi thương mại – Không có phái sinh"
+    ],
+    "correctAnswer": 4
+  },
+  {
+    "id": 219,
+    "originalNum": 129,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 70,
+    "question": "Khi giấy phép Creative Commons ghi là Public Domain (No Right Reserved) nghĩa là gì?",
+    "image": null,
+    "options": [
+      "Miền công cộng",
+      "Giữ lại một số quyền",
+      "Giữ lại tất cả các quyền",
+      "ở mức độ tự do, tin cậy"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 220,
+    "originalNum": 130,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 70,
+    "question": "Khi giấy phép Creative Commons ghi là Some Right Reserved nghĩa là gì?",
+    "image": null,
+    "options": [
+      "Miền công cộng",
+      "Giữ lại một số quyền",
+      "Giữ lại tất cả các quyền",
+      "ở mức độ tự do, tin cậy"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 221,
+    "originalNum": 131,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 70,
+    "question": "Khi giấy phép Creative Commons ghi là All Right Reserved nghĩa là gì?",
+    "image": null,
+    "options": [
+      "Miền công cộng",
+      "Giữ lại một số quyền",
+      "Giữ lại tất cả các quyền",
+      "ở mức độ tự do, tin cậy"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 222,
+    "originalNum": 132,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 71,
+    "question": "Giấy phép GNU Gerneral Free Document Licence phiên bản nào có khả năng chuyển tiếp sang giấy phép CC-BY-SA 3.0?",
+    "image": null,
+    "options": [
+      "GNU Gerneral Free Document Licence 1.1",
+      "GNU Gerneral Free Document Licence 1.2",
+      "GNU Gerneral Free Document Licence 1.3",
+      "GNU Gerneral Free Document Licence 1.4",
+      "Tất cả các phiên bản của giấy phép GFDLC"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 223,
+    "originalNum": 133,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 71,
+    "question": "Các khái niệm về phần mềm nguồn mở phải tuân thủ theo bao nhiêu tiêu chí?",
+    "image": null,
+    "options": [
+      "10",
+      "12",
+      "8",
+      "4"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 224,
+    "originalNum": 134,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 71,
+    "question": "Phần mềm mã nguồn mở là?",
+    "image": null,
+    "options": [
+      "Hoàn toàn tôn trọng bản quyền và sở hữu trí tuệ",
+      "Không tôn trọng bản quyển, chia sẻ miễn phí",
+      "Tôn trọng quyền sở hữu của cộng đồng hơn là sở hữu cá nhân",
+      "Quyền sở hữu nắm trong tay của cộng đồng nguồn mở",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 225,
+    "originalNum": 135,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 71,
+    "question": "Cộng đồng là gì?",
+    "image": null,
+    "options": [
+      "Là các nhóm cá nhân chia sẻ những lợi ích chung",
+      "Là những người có khả năng tương tác với nhau",
+      "Là những người có nhiều đóng góp cho một dự án",
+      "Là một nhóm các lập trình viên và người sử dụng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 226,
+    "originalNum": 136,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 71,
+    "question": "Một giấy phép được coi là copyfree khi nào?",
+    "image": null,
+    "options": [
+      "Nó phải phù hợp với 'Copyfree Standard Definition'",
+      "Nó không phải là một giấy phép dạng Copyleft",
+      "Nó không đặt bất kỳ hạn chế về việc sửa đổi và phân phối",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 227,
+    "originalNum": 137,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 71,
+    "question": "Các điều kiện để một giấy phép dạng copyfree là?",
+    "image": null,
+    "options": [
+      "Miễn phí sử dụng",
+      "Phân phối miễn phí",
+      "Sửa đổi miễn phí nguồn và dẫn xuất",
+      "Miễn phí kết hợp",
+      "Phổ cập ứng dụng",
+      "Tất cả các đáp án"
+    ],
+    "correctAnswer": 5
+  },
+  {
+    "id": 228,
+    "originalNum": 138,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 72,
+    "question": "Đặc trưng chính xác định phần mềm nguồn mở là gì?",
+    "image": null,
+    "options": [
+      "Là tự do",
+      "Là miễn phí",
+      "Là mã nguồn",
+      "Là giấy phép",
+      "Đáp án khác"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 229,
+    "originalNum": 139,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 72,
+    "question": "Nhận định nào là đúng về phần mềm nguồn mở?",
+    "image": null,
+    "options": [
+      "Phần mềm nguồn mở thực tế là giống hệt như phần mềm tự do",
+      "Phần mềm nguồn mở và phần mềm tự do có điểm giống và khác nhau",
+      "Phần mềm nguồn mở là chia sẻ miễn phí và không được kiếm tiền từ nó",
+      "Phần mềm nguồn mở là sự tự do, nó có thể coi là phần mềm miễn phí"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 230,
+    "originalNum": 140,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 72,
+    "question": "Trong 4 quyền tự do của phần mềm tự do, nếu không được phép truy cập vào mã nguồn thì quyền tự do nào không thực hiện được",
+    "image": null,
+    "options": [
+      "Số 0 và số 1",
+      "Số 1 và số 2",
+      "Số 1 và số 3",
+      "Số 0 và số 3",
+      "Số 2 và số 3"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 231,
+    "originalNum": 141,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 72,
+    "question": "Bước thực hiện nào không có trong thủ tục đệ trình một yêu cầu cấp giấy phép nguồn mở?",
+    "image": null,
+    "options": [
+      "Đọc định nghĩa nguồn mở và đảm bảo rằng giấy phép của bạn phù hợp",
+      "Xác định dạng đệ trình (để rút lui, để chấp thuận phiên bản giấy phép đã có, để phê chuẩn)",
+      "Đảm bảo đơn vị có tư cách phù hợp để đệ trình một yêu cầu như vậy",
+      "Đăng ký để được cấp giấy phép đánh giá (nếu bạn chưa có sẵn)",
+      "Đệ trình một yêu cầu chính thức để xét duyệt giấy phép",
+      "Gửi thư điện tử yêu cầu (bao gồm thủ tục cần thiết)",
+      "Cộng đồng xét duyệt trên danh sách thư điện tử ít nhất 30 ngày"
+    ],
+    "correctAnswer": 6
+  },
+  {
+    "id": 232,
+    "originalNum": 142,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 73,
+    "question": "Quá trình xét duyệt giấy phép nguồn mở nhằm mục đích gì?",
+    "image": null,
+    "options": [
+      "Đảm bảo các giấy phép được phê duyệt tuân thủ định nghĩa nguồn mở",
+      "Xác định chủng loại giấy phép",
+      "Không khuyến khích các giấy phép hư danh và trùng lặp",
+      "Đảm bảo việc xét duyệt tỉ mỉ, minh bạch và đủ thời gian (60 ngày)",
+      "Tất cả các đáp án"
+    ],
+    "correctAnswer": 4
+  },
+  {
+    "id": 233,
+    "originalNum": 143,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 73,
+    "question": "Với mục đích xin cấp giấy phép mới hoàn toàn, bạn sẽ xác định dạng đệ trình nào?",
+    "image": null,
+    "options": [
+      "Để phê chuẩn",
+      "Để rút lui",
+      "Để nâng cấp",
+      "Để cho một chủng loại mới",
+      "Để chấp thuận phiên bản giấy phép",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 234,
+    "originalNum": 144,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 73,
+    "question": "Trong các dự án nguồn mở, việc báo cáo các lỗi (về mã nguồn) và sửa chữa thực hiện thông qua đâu?",
+    "image": null,
+    "options": [
+      "Bản vá",
+      "Phiên bản mới",
+      "Mô đun mới",
+      "Người đề xuất",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 235,
+    "originalNum": 145,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 73,
+    "question": "Bước thực hiện nào không có trong thủ tục đệ trình một yêu cầu cấp giấy phép nguồn mở?",
+    "image": null,
+    "options": [
+      "Đọc định nghĩa nguồn mở và đảm bảo rằng giấy phép của bạn phù hợp",
+      "Xác định dạng đệ trình (để rút lui, để chấp thuận phiên bản giấy phép đã có, để phê chuẩn)",
+      "Đệ trình một yêu cầu chính thức để xét duyệt giấy phép",
+      "Gửi thư điện tử yêu cầu (bao gồm thủ tục cần thiết)",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 4
+  },
+  {
+    "id": 236,
+    "originalNum": 146,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 73,
+    "question": "Bước thực hiện nào không có trong thủ tục đệ trình một yêu cầu cấp giấy phép nguồn mở?",
+    "image": null,
+    "options": [
+      "Xác định dạng đệ trình (để rút lui, để chấp thuận phiên bản giấy phép đã có, để phê chuẩn)",
+      "Đảm bảo đơn vị có tư cách phù hợp để đệ trình một yêu cầu như vậy",
+      "Đệ trình một yêu cầu chính thức để xét duyệt giấy phép",
+      "Gửi thư điện tử yêu cầu (bao gồm thủ tục cần thiết)",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 4
+  },
+  {
+    "id": 237,
+    "originalNum": 147,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 74,
+    "question": "Bước thực hiện nào không có trong thủ tục đệ trình một yêu cầu cấp giấy phép nguồn mở?",
+    "image": null,
+    "options": [
+      "Đọc định nghĩa nguồn mở và đảm bảo rằng giấy phép của bạn phù hợp",
+      "Đảm bảo đơn vị có tư cách phù hợp để đệ trình một yêu cầu như vậy",
+      "Đăng ký để được cấp giấy phép đánh giá (nếu bạn chưa có sẵn)",
+      "Cộng đồng xét duyệt trên danh sách thư điện tử ít nhất 30 ngày",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 238,
+    "originalNum": 148,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 74,
+    "question": "Bước thực hiện nào có trong thủ tục đệ trình một yêu cầu cấp giấy phép nguồn mở?",
+    "image": null,
+    "options": [
+      "Đọc định nghĩa nguồn mở và đảm bảo rằng giấy phép của bạn phù hợp (i)",
+      "Cộng đồng xét duyệt trên danh sách thư điện tử ít nhất 30 ngày (ii)",
+      "Bước thực hiện i",
+      "Bước thực hiện ii",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 239,
+    "originalNum": 149,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 74,
+    "question": "Thời gian phê duyệt giấy phép nguồn mở là bao nhiêu ngày",
+    "image": null,
+    "options": [
+      "ít nhất 30 ngày",
+      "ít nhất 60 ngày",
+      "ít nhất 20 ngày",
+      "ít nhất 40 ngày"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 240,
+    "originalNum": 150,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 74,
+    "question": "Trong các giấy phép nguồn mở, giấy phép không sử dụng lại được nghĩa là?",
+    "image": null,
+    "options": [
+      "Chỉ tác giả của chúng dùng được còn người khác thì không sử dụng lại được",
+      "Giấy phép nằm trong chủng loại giấy phép hư danh và đặc biệt với tác giả",
+      "Giấy phép bỏ đi không dùng bởi có những phiên bản mới hơn của chúng",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 241,
+    "originalNum": 151,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 74,
+    "question": "Trong các giấy phép nguồn mở, giấy phép chưa được xếp loại nghĩa là?",
+    "image": null,
+    "options": [
+      "Giấy phép hiện đang tìm kiếm sự chấp nhận",
+      "Giấy phép mà mã nguồn sẵn có nhưng không do OSI cấp",
+      "Giấy phép mà mã nguồn sẵn có và không phải là phần mềm tự do",
+      "Giấy phép cấm sử dụng và phân phối vì mục đích thương mại",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 4
+  },
+  {
+    "id": 242,
+    "originalNum": 152,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 75,
+    "question": "Loại giấy phép nào không phải là giấy phép nguồn mở?",
+    "image": null,
+    "options": [
+      "Apache License 2.0",
+      "New BSD License",
+      "MIT License",
+      "Eclipse Public License",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 4
+  },
+  {
+    "id": 243,
+    "originalNum": 153,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 75,
+    "question": "Loại giấy phép nào không phải là giấy phép nguồn mở?",
+    "image": null,
+    "options": [
+      "Mozilla Public License 1.1",
+      "NASA Open Source Agreement 1.3",
+      "W3C License",
+      "Xamp Public License",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 244,
+    "originalNum": 154,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 75,
+    "question": "Loại giấy phép nào không phải là giấy phép nguồn mở?",
+    "image": null,
+    "options": [
+      "GNU Open Software License",
+      "Simplified BSD License",
+      "MIT License",
+      "W3C License",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 245,
+    "originalNum": 155,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 75,
+    "question": "GNU General Public License tất cả các phiên bản là loại giấy phép gì?",
+    "image": null,
+    "options": [
+      "Copyright",
+      "Copyleft",
+      "Copyfree",
+      "Copyfull"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 246,
+    "originalNum": 156,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 75,
+    "question": "Phát biểu nào sau đây là đúng về phần mềm nguồn mở?",
+    "image": null,
+    "options": [
+      "Là một loại phần mềm tự do",
+      "Là một loại phần mềm miễn phí",
+      "Là không tôn trọng bản quyền",
+      "Là không thể cài đặt bình thường",
+      "Là được phép chia sẻ mã nguồn với hàng xóm",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 4
+  },
+  {
+    "id": 247,
+    "originalNum": 157,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 76,
+    "question": "Trong dự án nguồn mở, thành viên có nhiều đóng góp cho dự án và được phép truy cập trực tiếp vào mã nguồn là?",
+    "image": null,
+    "options": [
+      "Commiter",
+      "Contributor",
+      "Reviewer",
+      "Code leader"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 248,
+    "originalNum": 158,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 76,
+    "question": "Trong dự án nguồn mở, thành viên có nhiều đóng góp cho dự án và không được phép truy cập trực tiếp vào mã nguồn là?",
+    "image": null,
+    "options": [
+      "Là Commiter",
+      "Là Committee",
+      "Là Commuter",
+      "Là Commentator",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 4
+  },
+  {
+    "id": 249,
+    "originalNum": 159,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 76,
+    "question": "Giấy phép tư liệu mở chỉ có các loại giấy phép là?",
+    "image": null,
+    "options": [
+      "Creative Common và GNU General Free Document License",
+      "Apache License và GNU General Public License",
+      "BSD License và MIT License",
+      "Không có đáp án"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 250,
+    "originalNum": 160,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 76,
+    "question": "Trong các dự án nguồn mở, tài liệu điều hành của dự án đóng vai trò như thế nào?",
+    "image": null,
+    "options": [
+      "Một tài liệu điều hành rõ ràng và minh bạch là phần chính của bất kỳ dự án phát triển mở nào",
+      "Nó xác định các quy tắc tham gia trong cộng đồng và mô tả mức độ ảnh hưởng của thành viên với dự án",
+      "Nó cho phép các thành viên quyết định mức độ tham gia của họ với cộng đồng đó",
+      "Tất cả các đáp án"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 251,
+    "originalNum": 161,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 76,
+    "question": "Hai mô hình điều hành phổ biến trong các dự án nguồn mở là gì?",
+    "image": null,
+    "options": [
+      "Nhà độc tài nhân từ (1)",
+      "Chế độ người tài lãnh đạo (2)",
+      "Kiểm soát tập trung như nhà thờ lớn (3)",
+      "Kiểm soát phi tập trung như cái chợ (4)",
+      "Kiểm soát tập trung như hội đồng (5)",
+      "Đáp án (1) và (2)",
+      "Đáp án (3) và (4)",
+      "Đáp án (4) và (5)"
+    ],
+    "correctAnswer": 5
+  },
+  {
+    "id": 252,
+    "originalNum": 162,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 77,
+    "question": "Các mô hình điều hành phổ biến của các dự án phần mềm tự do là gì?",
+    "image": null,
+    "options": [
+      "Nhà độc tài nhân từ (1)",
+      "Chế độ người tài lãnh đạo (2)",
+      "Kiểm soát tập trung như nhà thờ lớn (3)",
+      "Kiểm soát phi tập trung như cái chợ (4)",
+      "Kiểm soát tập trung như hội đồng (5)",
+      "Đáp án (1) và (2)",
+      "Đáp án (3), (4) và (5)",
+      "Đáp án (4) và (5)"
+    ],
+    "correctAnswer": 6
+  },
+  {
+    "id": 253,
+    "originalNum": 163,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 77,
+    "question": "Trong các dự án nguồn mở, mô hình nhà độc tài nhân từ là?",
+    "image": null,
+    "options": [
+      "Do một cá nhân lãnh đạo",
+      "Do một ban lãnh đạo dự án",
+      "Do tất cả các thành viên tham gia quyết định",
+      "Do một tổ chức lãnh đạo"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 254,
+    "originalNum": 164,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 77,
+    "question": "Với các dự án nguồn mở, mô hình điều hành 'nhà độc tàinhân từ', quyết định cuối cùng thuộc về ai?",
+    "image": null,
+    "options": [
+      "Người lãnh đạo dự án",
+      "Người đề xuất",
+      "Người đóng góp",
+      "Người sử dụng",
+      "Ban quản lý dự án"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 255,
+    "originalNum": 165,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 77,
+    "question": "Với các dự án nguồn mở, mô hình điều hành 'chế độ người tài lãnh đạo', quyết định cuối cùng thuộc về ai?",
+    "image": null,
+    "options": [
+      "Người lãnh đạo dự án",
+      "Người đề xuất",
+      "Người đóng góp",
+      "Người sử dụng",
+      "Ban quản lý dự án"
+    ],
+    "correctAnswer": 4
+  },
+  {
+    "id": 256,
+    "originalNum": 166,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 78,
+    "question": "Trong các dự án nguồn mở, ai có thể trở thành người đóng góp (contributor) cho dự án?",
+    "image": null,
+    "options": [
+      "Có thể là bất kỳ ai",
+      "Người được người đóng góp khác giới thiệu",
+      "Người được người đề xuất khác giới thiệu",
+      "Người được chỉ định"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 257,
+    "originalNum": 167,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 78,
+    "question": "Với các dự án nguồn mở, các vai trò nào không có trong mô hình điều hành 'nhà độc tài nhân từ'",
+    "image": null,
+    "options": [
+      "Người đề xuất (Commiter)",
+      "Người đóng góp (Contributor)",
+      "Lãnh đạo dự án (Project lead)",
+      "Chủ tịch ban quản lý dự án"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 258,
+    "originalNum": 168,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 78,
+    "question": "Với các dự án nguồn mở, các vai trò nào không có trong mô hình điều hành 'chế độ người tài lãnh đạo'",
+    "image": null,
+    "options": [
+      "Người đề xuất (Commiter)",
+      "Người đóng góp (Contributor)",
+      "Lãnh đạo dự án (Project lead)",
+      "Chủ tịch ban quản lý dự án"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 259,
+    "originalNum": 169,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 78,
+    "question": "Trong các dự án nguồn mở, sự 'đồng thuận lười' sẽ có hiệu lực khi nào?",
+    "image": null,
+    "options": [
+      "ít nhất 72 giờ đồng hồ khi giả thiết rằng không có sự phản đối",
+      "ít nhất 24 giờ đồng hồ khi giả thiết rằng không có sự phản đối",
+      "ít nhất 48 giờ đồng hồ khi giả thiết rằng không có sự phản đối",
+      "ít nhất 36 giờ đồng hồ khi giả thiết rằng không có sự phản đối"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 260,
+    "originalNum": 170,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 78,
+    "question": "Khi khởi xướng dự án nguồn mở, tài liệu điều hành phiên bản đầu tiên cần phải?",
+    "image": null,
+    "options": [
+      "Chi tiết hóa đầy đủ khung công việc và đưa ra các quan điểm (1)",
+      "Phải tính tới mọi kịch bản có thể trong tương lai (2)",
+      "Đưa ra một mô hình đơn giản có khả năng quản lý được (3)",
+      "Ngắn gọn, súc tích, truy cập được và dễ dàng tham chiếu tới (4)",
+      "Đáp án (1) và (2)",
+      "Đáp án (3) và (4)"
+    ],
+    "correctAnswer": 5
+  },
+  {
+    "id": 261,
+    "originalNum": 171,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 79,
+    "question": "Các công cụ cốt lõi mà tất cả các dự án nguồn mở nên bắt đầu là?",
+    "image": null,
+    "options": [
+      "Website của dự án (1)",
+      "Danh sách thư của những người lập trình (2)",
+      "Kiểm soát phiên bản (3)",
+      "Trình theo dõi các vấn đề (4)",
+      "Trình tự động cập nhật các bản vá (5)",
+      "Các trang wiki, diễn đàn (6)",
+      "Đáp án (1), (2), (3), (4)",
+      "Đáp án (1), (2), (4), (5), (6)"
+    ],
+    "correctAnswer": 6
+  },
+  {
+    "id": 262,
+    "originalNum": 172,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 79,
+    "question": "VirtualHost_default là cổng nào?",
+    "image": null,
+    "options": [
+      "441",
+      "443",
+      "442",
+      "444"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 263,
+    "originalNum": 173,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 79,
+    "question": "Đường dẫn admin của Wordpress",
+    "image": null,
+    "options": [
+      "wp-admin",
+      "admin",
+      "administrator",
+      "Không có đáp án đúng"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 264,
+    "originalNum": 174,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 79,
+    "question": "Nuke Viet eGovernment: Cổng thông tin dành cho các cơ quan nhà nước ra mắt vào năm bao nhiêu",
+    "image": null,
+    "options": [
+      "2017",
+      "2018",
+      "2019",
+      "2020"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 265,
+    "originalNum": 175,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 79,
+    "question": "Plugin nào sau đây trong worpdress thường dùng làm trang liên hệ?",
+    "image": null,
+    "options": [
+      "Wordfence Security",
+      "Google Analytics Dashboard for WP (GADWP)",
+      "Contact Form 7",
+      "Imagify Image Optimizer"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 266,
+    "originalNum": 176,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 80,
+    "question": "Joomla template là gì?",
+    "image": null,
+    "options": [
+      "Là một gói bao gồm các file PHP, HTML, CSS, JS (Javascript)... và các hình, ảnh, biểu tượng, video, flash kèm theo tạo nên giao diện",
+      "Là một dạng tiện ích mở rộng của Joomla, cung cấp các chức năng được kích hoạt bởi các sự kiện",
+      "Là thành phần mở rộng của Joomla, là các đơn vị chức năng chính của Joomla, chúng có thể được coi là các ứng dụng nhỏ...",
+      "Là một trong các thành phần mở rộng của Joomla, nó là một ứng dụng nhỏ (thường chỉ có vài file và phần lập trình cũng không nhiều) được sử dụng chủ yếu để lấy dữ liệu và hiển thị thông tin"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 267,
+    "originalNum": 177,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 80,
+    "question": "Chỉnh bảng mã khi tạo csdl loại nào hợp lý để nhận tiếng việt (cài nukeviet)?",
+    "image": null,
+    "options": [
+      "utf8mb4_0900_ai_ci",
+      "utf8_unicode_ci",
+      "cp1250_bin",
+      "ascii_general_ci"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 268,
+    "originalNum": 178,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 80,
+    "question": "File đổi cổng 80 trong Xampp",
+    "image": null,
+    "options": [
+      "httpd-xampp.conf",
+      "httpd-ssl.conf",
+      "httpd.conf",
+      "PHP.ini"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 269,
+    "originalNum": 179,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 80,
+    "question": "Module trong joomla là gì?",
+    "image": null,
+    "options": [
+      "Là thành phần mở rộng của Joomla, là các đơn vị chức năng chính của Joomla, chúng có thể được coi là các ứng dụng nhỏ...",
+      "Là một dạng tiện ích mở rộng của Joomla, cung cấp các chức năng được kích hoạt bởi các sự kiện",
+      "Là một gói bao gồm các file PHP, HTML, CSS, JS (Javascript)... và các hình, ảnh, biểu tượng, video, flash kèm theo tạo nên giao diện",
+      "Là một trong các thành phần mở rộng của Joomla, nó là một ứng dụng nhỏ (thường chỉ có vài file và phần lập trình cũng không nhiều) được sử dụng chủ yếu để lấy dữ liệu và hiển thị thông tin"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "id": 270,
+    "originalNum": 180,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 81,
+    "question": "Chọn đáp án đúng nhất, chỉnh bảng mã khi tạo cơ sở dữ liệu nhận tiếng việt (cài nukeviet )?",
+    "image": null,
+    "options": [
+      "utf8_unicode_ci",
+      "Cả a và b",
+      "utf8mb4_0900_ai_ci",
+      "utf8_general_ci"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 271,
+    "originalNum": 181,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 81,
+    "question": "File không thể dùng để đổi bất cứ cổng nào của xampp",
+    "image": null,
+    "options": [
+      "httpd.conf",
+      "httpd-ssl.conf",
+      "mv.ini",
+      "httpd-xampp.conf"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 272,
+    "originalNum": 182,
+    "part": "Phần 3: Quản trị Web Server, XAMPP, phpMyAdmin & Moodle",
+    "page": 81,
+    "question": "Cài nukeviet kết quả báo không tương thích dòng: php hỗ trợ thư viện xử lý hình ảnh gd? Ta chỉnh dòng lệnh nào?",
+    "image": null,
+    "options": [
+      "extension=graphd",
+      "extension=sockets",
+      "extension=gd",
+      "extension=gmp EduQuiz - Nền tảng thi trắc nghiệm online tốt nhất"
+    ],
+    "correctAnswer": 2
+  }
+]

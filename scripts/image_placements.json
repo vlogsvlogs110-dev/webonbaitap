@@ -1,0 +1,812 @@
+[
+  {
+    "page": 2,
+    "imgName": "img_p1_1",
+    "x": 28.5,
+    "y": 484.5,
+    "w": 555.7,
+    "h": 186,
+    "visibleYTop": 670.5,
+    "visibleYBottom": 484.5
+  },
+  {
+    "page": 8,
+    "imgName": "img_p7_1",
+    "x": 28.5,
+    "y": 345.8,
+    "w": 555.7,
+    "h": 312.7,
+    "visibleYTop": 658.5,
+    "visibleYBottom": 345.8
+  },
+  {
+    "page": 9,
+    "imgName": "img_p8_1",
+    "x": 28.5,
+    "y": 450.8,
+    "w": 555.7,
+    "h": 312.7,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 450.8
+  },
+  {
+    "page": 12,
+    "imgName": "img_p11_1",
+    "x": 28.5,
+    "y": 382.5,
+    "w": 555.7,
+    "h": 381,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 382.5
+  },
+  {
+    "page": 13,
+    "imgName": "img_p12_1",
+    "x": 28.5,
+    "y": 382.5,
+    "w": 555.7,
+    "h": 381,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 382.5
+  },
+  {
+    "page": 14,
+    "imgName": "img_p13_1",
+    "x": 28.5,
+    "y": 382.5,
+    "w": 555.7,
+    "h": 381,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 382.5
+  },
+  {
+    "page": 19,
+    "imgName": "img_p18_1",
+    "x": 28.5,
+    "y": 150,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 150
+  },
+  {
+    "page": 20,
+    "imgName": "img_p19_1",
+    "x": 28.5,
+    "y": 129,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 742.5,
+    "visibleYBottom": 129
+  },
+  {
+    "page": 22,
+    "imgName": "img_p21_1",
+    "x": 28.5,
+    "y": 150,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 150
+  },
+  {
+    "page": 24,
+    "imgName": "img_p23_1",
+    "x": 28.5,
+    "y": 150,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 150
+  },
+  {
+    "page": 25,
+    "imgName": "img_p24_1",
+    "x": 28.5,
+    "y": 93,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 706.5,
+    "visibleYBottom": 93
+  },
+  {
+    "page": 26,
+    "imgName": "img_p25_1",
+    "x": 28.5,
+    "y": 69,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 682.5,
+    "visibleYBottom": 69
+  },
+  {
+    "page": 27,
+    "imgName": "img_p26_1",
+    "x": 28.5,
+    "y": 45,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 658.5,
+    "visibleYBottom": 45
+  },
+  {
+    "page": 29,
+    "imgName": "img_p28_1",
+    "x": 28.5,
+    "y": 150,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 150
+  },
+  {
+    "page": 30,
+    "imgName": "img_p29_1",
+    "x": 28.5,
+    "y": 129,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 742.5,
+    "visibleYBottom": 129
+  },
+  {
+    "page": 31,
+    "imgName": "img_p30_1",
+    "x": 28.5,
+    "y": 93,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 706.5,
+    "visibleYBottom": 93
+  },
+  {
+    "page": 32,
+    "imgName": "img_p31_1",
+    "x": 28.5,
+    "y": 48,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 661.5,
+    "visibleYBottom": 48
+  },
+  {
+    "page": 34,
+    "imgName": "img_p33_1",
+    "x": 28.5,
+    "y": 150,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 150
+  },
+  {
+    "page": 35,
+    "imgName": "img_p34_1",
+    "x": 28.5,
+    "y": 93,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 706.5,
+    "visibleYBottom": 93
+  },
+  {
+    "page": 37,
+    "imgName": "img_p36_1",
+    "x": 28.5,
+    "y": 150,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 150
+  },
+  {
+    "page": 38,
+    "imgName": "img_p37_1",
+    "x": 28.5,
+    "y": 111,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 724.5,
+    "visibleYBottom": 111
+  },
+  {
+    "page": 39,
+    "imgName": "img_p38_1",
+    "x": 28.5,
+    "y": 48,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 661.5,
+    "visibleYBottom": 48
+  },
+  {
+    "page": 41,
+    "imgName": "img_p40_1",
+    "x": 28.5,
+    "y": 150,
+    "w": 555.7,
+    "h": 613.5,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 150
+  },
+  {
+    "page": 48,
+    "imgName": "img_p47_1",
+    "x": 28.5,
+    "y": 274.5,
+    "w": 555.7,
+    "h": 489,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 274.5
+  },
+  {
+    "page": 49,
+    "imgName": "img_p48_1",
+    "x": 28.5,
+    "y": 274.5,
+    "w": 555.7,
+    "h": 489,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 274.5
+  },
+  {
+    "page": 50,
+    "imgName": "img_p49_1",
+    "x": 28.5,
+    "y": 259.5,
+    "w": 555.8,
+    "h": 504,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 259.5
+  },
+  {
+    "page": 51,
+    "imgName": "img_p50_1",
+    "x": 28.5,
+    "y": 253.5,
+    "w": 555.7,
+    "h": 510,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 253.5
+  },
+  {
+    "page": 52,
+    "imgName": "img_p51_1",
+    "x": 28.5,
+    "y": 253.5,
+    "w": 555.7,
+    "h": 510,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 253.5
+  },
+  {
+    "page": 53,
+    "imgName": "img_p52_1",
+    "x": 28.5,
+    "y": 253.5,
+    "w": 555.7,
+    "h": 510,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 253.5
+  },
+  {
+    "page": 54,
+    "imgName": "img_p53_1",
+    "x": 28.5,
+    "y": 253.5,
+    "w": 555.7,
+    "h": 510,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 253.5
+  },
+  {
+    "page": 55,
+    "imgName": "img_p54_1",
+    "x": 28.5,
+    "y": 253.5,
+    "w": 555.7,
+    "h": 510,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 253.5
+  },
+  {
+    "page": 56,
+    "imgName": "img_p55_1",
+    "x": 28.5,
+    "y": 253.5,
+    "w": 555.7,
+    "h": 510,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 253.5
+  },
+  {
+    "page": 57,
+    "imgName": "img_p56_1",
+    "x": 28.5,
+    "y": 370.5,
+    "w": 555.7,
+    "h": 393,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 370.5
+  },
+  {
+    "page": 58,
+    "imgName": "img_p57_1",
+    "x": 28.5,
+    "y": 446.3,
+    "w": 555.7,
+    "h": 317.2,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 446.3
+  },
+  {
+    "page": 59,
+    "imgName": "img_p58_1",
+    "x": 28.5,
+    "y": 446.3,
+    "w": 555.7,
+    "h": 317.2,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 446.3
+  },
+  {
+    "page": 60,
+    "imgName": "img_p59_1",
+    "x": 28.5,
+    "y": 446.3,
+    "w": 555.7,
+    "h": 317.2,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 446.3
+  },
+  {
+    "page": 61,
+    "imgName": "img_p60_1",
+    "x": 28.5,
+    "y": 446.3,
+    "w": 555.7,
+    "h": 317.2,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 446.3
+  },
+  {
+    "page": 62,
+    "imgName": "img_p61_1",
+    "x": 28.5,
+    "y": 446.3,
+    "w": 555.7,
+    "h": 317.2,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 446.3
+  },
+  {
+    "page": 63,
+    "imgName": "img_p62_1",
+    "x": 28.5,
+    "y": 446.3,
+    "w": 555.7,
+    "h": 317.2,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 446.3
+  },
+  {
+    "page": 64,
+    "imgName": "img_p63_1",
+    "x": 28.5,
+    "y": 253.5,
+    "w": 555.7,
+    "h": 510,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 253.5
+  },
+  {
+    "page": 65,
+    "imgName": "img_p64_1",
+    "x": 28.5,
+    "y": 253.5,
+    "w": 555.7,
+    "h": 510,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 253.5
+  },
+  {
+    "page": 66,
+    "imgName": "img_p65_1",
+    "x": 28.5,
+    "y": 253.5,
+    "w": 555.7,
+    "h": 510,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 253.5
+  },
+  {
+    "page": 67,
+    "imgName": "img_p66_1",
+    "x": 28.5,
+    "y": 253.5,
+    "w": 555.7,
+    "h": 510,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 253.5
+  },
+  {
+    "page": 68,
+    "imgName": "img_p67_1",
+    "x": 28.5,
+    "y": 253.5,
+    "w": 555.7,
+    "h": 510,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 253.5
+  },
+  {
+    "page": 70,
+    "imgName": "img_p69_1",
+    "x": 28.5,
+    "y": 114,
+    "w": 555.7,
+    "h": 253.5,
+    "visibleYTop": 367.5,
+    "visibleYBottom": 114
+  },
+  {
+    "page": 71,
+    "imgName": "img_p70_1",
+    "x": 28.5,
+    "y": 87,
+    "w": 555.7,
+    "h": 358.5,
+    "visibleYTop": 445.5,
+    "visibleYBottom": 87
+  },
+  {
+    "page": 73,
+    "imgName": "img_p72_1",
+    "x": 28.5,
+    "y": 370.5,
+    "w": 555.7,
+    "h": 393,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 370.5
+  },
+  {
+    "page": 74,
+    "imgName": "img_p73_1",
+    "x": 28.5,
+    "y": 370.5,
+    "w": 555.7,
+    "h": 393,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 370.5
+  },
+  {
+    "page": 75,
+    "imgName": "img_p74_1",
+    "x": 28.5,
+    "y": 462,
+    "w": 524.2,
+    "h": 301.5,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 462
+  },
+  {
+    "page": 76,
+    "imgName": "img_p75_1",
+    "x": 28.5,
+    "y": 462,
+    "w": 524.2,
+    "h": 301.5,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 462
+  },
+  {
+    "page": 77,
+    "imgName": "img_p76_1",
+    "x": 28.5,
+    "y": 462,
+    "w": 524.2,
+    "h": 301.5,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 462
+  },
+  {
+    "page": 77,
+    "imgName": "img_p76_2",
+    "x": 28.5,
+    "y": 31.5,
+    "w": 524.2,
+    "h": 301.5,
+    "visibleYTop": 333,
+    "visibleYBottom": 31.5
+  },
+  {
+    "page": 78,
+    "imgName": "img_p77_1",
+    "x": 28.5,
+    "y": 318,
+    "w": 524.2,
+    "h": 301.5,
+    "visibleYTop": 619.5,
+    "visibleYBottom": 318
+  },
+  {
+    "page": 79,
+    "imgName": "img_p78_1",
+    "x": 28.5,
+    "y": 462,
+    "w": 524.2,
+    "h": 301.5,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 462
+  },
+  {
+    "page": 80,
+    "imgName": "img_p79_1",
+    "x": 28.5,
+    "y": 450.8,
+    "w": 555.7,
+    "h": 312.7,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 450.8
+  },
+  {
+    "page": 81,
+    "imgName": "img_p80_1",
+    "x": 28.5,
+    "y": 279.8,
+    "w": 513.7,
+    "h": 483.7,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 279.8
+  },
+  {
+    "page": 82,
+    "imgName": "img_p81_1",
+    "x": 28.5,
+    "y": 279.8,
+    "w": 513.7,
+    "h": 483.7,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 279.8
+  },
+  {
+    "page": 83,
+    "imgName": "img_p82_1",
+    "x": 28.5,
+    "y": 279.8,
+    "w": 513.7,
+    "h": 483.7,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 279.8
+  },
+  {
+    "page": 84,
+    "imgName": "img_p83_1",
+    "x": 28.5,
+    "y": 279.8,
+    "w": 513.7,
+    "h": 483.7,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 279.8
+  },
+  {
+    "page": 85,
+    "imgName": "img_p84_1",
+    "x": 28.5,
+    "y": 279.8,
+    "w": 513.7,
+    "h": 483.7,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 279.8
+  },
+  {
+    "page": 86,
+    "imgName": "img_p85_1",
+    "x": 28.5,
+    "y": 279.8,
+    "w": 513.7,
+    "h": 483.7,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 279.8
+  },
+  {
+    "page": 87,
+    "imgName": "img_p86_1",
+    "x": 28.5,
+    "y": 279.8,
+    "w": 513.7,
+    "h": 483.7,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 279.8
+  },
+  {
+    "page": 88,
+    "imgName": "img_p87_1",
+    "x": 28.5,
+    "y": 279.8,
+    "w": 513.7,
+    "h": 483.7,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 279.8
+  },
+  {
+    "page": 91,
+    "imgName": "img_p90_1",
+    "x": 28.5,
+    "y": 157.5,
+    "w": 399,
+    "h": 441,
+    "visibleYTop": 598.5,
+    "visibleYBottom": 157.5
+  },
+  {
+    "page": 92,
+    "imgName": "img_p91_1",
+    "x": 28.5,
+    "y": 218.3,
+    "w": 394.5,
+    "h": 440.2,
+    "visibleYTop": 658.5,
+    "visibleYBottom": 218.3
+  },
+  {
+    "page": 96,
+    "imgName": "img_p95_1",
+    "x": 28.5,
+    "y": 321,
+    "w": 395.2,
+    "h": 442.5,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 321
+  },
+  {
+    "page": 97,
+    "imgName": "img_p96_1",
+    "x": 28.5,
+    "y": 322.5,
+    "w": 397.5,
+    "h": 441,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 322.5
+  },
+  {
+    "page": 98,
+    "imgName": "img_p97_1",
+    "x": 28.5,
+    "y": 322.5,
+    "w": 396,
+    "h": 441,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 322.5
+  },
+  {
+    "page": 99,
+    "imgName": "img_p98_1",
+    "x": 28.5,
+    "y": 323.3,
+    "w": 391.5,
+    "h": 440.2,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 323.3
+  },
+  {
+    "page": 100,
+    "imgName": "img_p99_1",
+    "x": 28.5,
+    "y": 323.3,
+    "w": 391.5,
+    "h": 440.2,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 323.3
+  },
+  {
+    "page": 101,
+    "imgName": "img_p100_1",
+    "x": 28.5,
+    "y": 323.3,
+    "w": 392.2,
+    "h": 440.2,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 323.3
+  },
+  {
+    "page": 102,
+    "imgName": "img_p101_1",
+    "x": 28.5,
+    "y": 321.8,
+    "w": 391.5,
+    "h": 441.7,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 321.8
+  },
+  {
+    "page": 103,
+    "imgName": "img_p102_1",
+    "x": 28.5,
+    "y": 323.3,
+    "w": 390,
+    "h": 440.2,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 323.3
+  },
+  {
+    "page": 104,
+    "imgName": "img_p103_1",
+    "x": 28.5,
+    "y": 279.8,
+    "w": 396.7,
+    "h": 441.7,
+    "visibleYTop": 721.5,
+    "visibleYBottom": 279.8
+  },
+  {
+    "page": 105,
+    "imgName": "img_p104_1",
+    "x": 28.5,
+    "y": 288,
+    "w": 391.5,
+    "h": 436.5,
+    "visibleYTop": 724.5,
+    "visibleYBottom": 288
+  },
+  {
+    "page": 106,
+    "imgName": "img_p105_1",
+    "x": 28.5,
+    "y": 282.8,
+    "w": 391.5,
+    "h": 441.7,
+    "visibleYTop": 724.5,
+    "visibleYBottom": 282.8
+  },
+  {
+    "page": 107,
+    "imgName": "img_p106_1",
+    "x": 28.5,
+    "y": 323.3,
+    "w": 393.7,
+    "h": 440.2,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 323.3
+  },
+  {
+    "page": 108,
+    "imgName": "img_p107_1",
+    "x": 28.5,
+    "y": 324.8,
+    "w": 396,
+    "h": 438.7,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 324.8
+  },
+  {
+    "page": 109,
+    "imgName": "img_p108_1",
+    "x": 28.5,
+    "y": 324,
+    "w": 392.2,
+    "h": 439.5,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 324
+  },
+  {
+    "page": 116,
+    "imgName": "img_p115_1",
+    "x": 28.5,
+    "y": 370.5,
+    "w": 555.8,
+    "h": 393,
+    "visibleYTop": 763.5,
+    "visibleYBottom": 370.5
+  },
+  {
+    "page": 120,
+    "imgName": "img_p119_1",
+    "x": 28.5,
+    "y": 440.3,
+    "w": 22.5,
+    "h": 22.5,
+    "visibleYTop": 462.8,
+    "visibleYBottom": 440.3
+  }
+]

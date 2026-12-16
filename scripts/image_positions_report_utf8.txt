@@ -1,0 +1,1059 @@
+﻿
+=== Page 2 | Img: p2_img_p1_1_2170x725.png | Dim: 2170x725 | Y: 1281.25 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] C├óu 5 (Mß╗Öt ─æ├íp ├ín)
+  [Y=732] C├óu 5: C├íc th├┤ng tin cß╗ºa kh├ích h├áng ─æ├ú c├│ trong hß╗ç thß╗æng kh├ích h├áng cß╗ºa mß╗Öt ng├ón h├áng. Nay
+  [Y=714] ng├ón h├áng mß╗ƒ rß╗Öng th├¬m mß╗Öt sß╗æ loß║íi h├¼nh kinh doanh kh├íc, phß║ºn mß╗ƒ rß╗Öng n├áy ─æ├ú ─æ╞░ß╗úc t├¡nh ─æß║┐n
+  [Y=696] trong hß╗ç thß╗æng c┼⌐ v├¼ vß║¡y c├íc th├┤ng tin cß╗ºa kh├ích h├áng trong hß╗ç thß╗æng ─æ╞░ß╗úc cß║¡p nhß║¡t tß╗▒ ─æß╗Öng
+  [Y=678] sang hß╗ç thß╗æng mß╗¢i. T├¼nh huß╗æng tr├¬n l├ám dß╗» liß╗çu trong hß╗ç thß╗æng ng├ón h├áng?
+  [Y=468] A. (1) Nhß║Ñt qu├ín.
+  [Y=447] B. (2) Kh├┤ng bß╗ï d╞░ thß╗½a.
+  [Y=426] C. (3) Kh├┤ng phß║úi cß║¡p nhß║¡t c├íc th├┤ng tin mß╗¢i cß╗ºa kh├ích h├áng trong hß╗ç thß╗æng mß╗¢i.
+  [Y=405] *D. (1) v├á (2).
+  [Y=381] C├óu 6 (Mß╗Öt ─æ├íp ├ín)
+  [Y=363] C├óu 6: ╞»u ─æiß╗âm cß╗ºa c├ích l╞░u trß╗» dß╗» liß╗çu trong CSDL l├á:
+  [Y=342] *A. Giß║úm thiß╗âu sß╗▒ tr├╣ng lß║╖p th├┤ng tin ─æß║┐n mß╗⌐c thß║Ñp nhß║Ñt, do ─æ├│ ─æß║úm bß║úo t├¡nh nhß║Ñt qu├ín, t├¡nh to├án
+  [Y=324] vß║╣n cß╗ºa dß╗» liß╗çu.
+  [Y=306] B. Chia sß║╗ th├┤ng tin cho mß╗Öt nh├│m ng╞░ß╗¥i d├╣ng nhß║Ñt ─æß╗ïnh, tiß║┐t kiß╗çm t├ái nguy├¬n, dß╗» liß╗çu ─æ╞░ß╗úc truy
+  [Y=288] xuß║Ñt theo mß╗Öt c├ích chung.
+  [Y=267] C. Khß║ú n─âng bß║úo vß╗ç th├┤ng tin chß╗ë d├╣ng cho ß╗⌐ng dß╗Ñng quß║ún l├╜ CSDL.
+  [Y=246] D. Tß║Ñt cß║ú c├íc ├╜ tr├¬n.
+  [Y=219] C├óu 7 (Mß╗Öt ─æ├íp ├ín)
+  [Y=201] C├óu 7: C├íc mß╗⌐c cß╗ºa mß╗Öt hß╗ç c╞í sß╗ƒ dß╗» liß╗çu l├á:
+  [Y=180] *A. Mß╗⌐c vß║¡t l├╜, mß╗⌐c quan niß╗çm, mß╗⌐c khung nh├¼n.
+  [Y=162] B. Mß╗⌐c vß║¡t l├╜, mß╗⌐c logic, mß╗⌐c ng╞░ß╗¥i d├╣ng.
+  [Y=141] C. Mß╗⌐c logic mß╗⌐c quan niß╗çm v├á mß╗⌐c khung nh├¼n.
+  [Y=120] D. Mß╗⌐c vß║¡t l├╜, mß╗⌐c khung nh├¼n v├á mß╗⌐c ng╞░ß╗¥i d├╣ng.
+  [Y=93] C├óu 8 (Mß╗Öt ─æ├íp ├ín)
+  [Y=75] C├óu 8: Mß╗⌐c khung nh├¼n trong kiß║┐n tr├║c c╞í sß╗ƒ dß╗» liß╗çu l├á mß╗⌐c c├│ ─æß║╖c ─æiß╗âm:
+  [Y=54] *A. L├á lß╗¢p cß╗ºa nhß╗»ng ng╞░ß╗¥i sß╗¡ dß╗Ñng, mß╗⌐c ngo├ái l├á kh├íc nhau vß╗¢i mß╗ùi ng╞░ß╗¥i sß╗¡ dß╗Ñng.
+  [Y=36] B. M├┤ tß║ú nhß╗»ng dß╗» liß╗çu n├áo ─æ╞░ß╗úc l╞░u trß╗» trong CSDL v├á mß╗æi quan hß╗ç giß╗»a ch├║ng.
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 2/120
+
+=== Page 8 | Img: p8_img_p7_1_1044x588.png | Dim: 1044x588 | Y: 1859.375 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] *B. C├│ thß╗â kß║┐ thß╗½a code v├á dß╗» liß╗çu tß╗½ lß╗¢p c┼⌐ sang lß╗¢p mß╗¢i.
+  [Y=732] C. C├│ thß╗â kß║┐ thß╗½a ph╞░╞íng thß╗⌐c tß╗½ lß╗¢p c┼⌐ sang lß╗¢p mß╗¢i.
+  [Y=711] D. C├│ thß╗â kß║┐ thß╗½a dß╗» liß╗çu tß╗½ lß╗¢p c┼⌐ sang lß╗¢p mß╗¢i.
+  [Y=684] C├óu 35 (Mß╗Öt ─æ├íp ├ín)
+  [Y=666] C├óu 35: Vß╗¢i phiß║┐u giao h├áng tr├¬n. Lß╗¢p H├áng gß╗ôm nhß╗»ng thuß╗Öc t├¡nh n├áo?
+  [Y=329] *A. HANG(m├ú_h├áng, t├¬n_h├áng, ─æ╞ín_vß╗ï, ─æ╞ín_gi├í, sß╗æ_l╞░ß╗úng).
+  [Y=311] B. HANG(m├ú_h├áng, t├¬n_h├áng, ─æ╞ín_vß╗ï).
+  [Y=290] C. HANG(m├ú_h├áng, t├¬n_h├áng, ─æ╞ín_vß╗ï, ─æ╞ín_gi├í, sß╗æ_l╞░ß╗úng, th├ánh_tiß╗ün).
+  [Y=269] D. Kh├┤ng c├│ ─æ├íp ├ín ─æ├║ng.
+  [Y=242] C├óu 36 (Mß╗Öt ─æ├íp ├ín)
+  [Y=224] C├óu 36: Vß╗¢i phiß║┐u giao h├áng tr├¬n. Lß╗¢p Phiß║┐u_giao_h├áng gß╗ôm c├íc thuß╗Öc t├¡nh:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 8/120
+
+=== Page 9 | Img: p9_img_p8_1_1044x588.png | Dim: 1044x588 | Y: 1421.875 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=434] *A. Kh├┤ng c├│ ─æ├íp ├ín ─æ├║ng.
+  [Y=416] B. Sß╗æ_phiß║┐u, t├¬n_kh├ích, t├¬n_h├áng, Sß╗æ_l╞░ß╗úng, ─æ╞ín_gi├í.
+  [Y=395] C. Sß╗æ_phiß║┐u, t├¬n_kh├ích, t├¬n_h├áng, Sß╗æ_l╞░ß╗úng, ─æ╞ín_gi├í, th├ánh_tiß╗ün.
+  [Y=374] D. Sß╗æ_phiß║┐u, t├¬n_kh├ích, t├¬n_h├áng, Sß╗æ_l╞░ß╗úng, ─æ╞ín_gi├í, ─æß╗ïa_chß╗ë_kh├ích, th├ánh_tiß╗ün.
+  [Y=347] C├óu 37 (Mß╗Öt ─æ├íp ├ín)
+  [Y=329] C├óu 37: Nß║┐u lß╗¢p C├óy_─ân_quß║ú v├á lß╗¢p C├óy_b├│ng_m├ít gß╗Öp th├ánh mß╗Öt lß╗¢p mß╗¢i lß║Ñy t├¬n l├á C├óy. Lß╗¢p C├óy
+  [Y=311] c├│ ─æß║ºy ─æß╗º c├íc t├¡nh chß║Ñt c┼⌐ng nh╞░ thuß╗Öc t├¡nh cß╗ºa 2 lß╗¢p tr├¬n. Lß╗¢p C├óy ─æ├ú sß╗¡ dß╗Ñng t├¡nh chß║Ñt:
+  [Y=290] *A. Tß╗òng qu├ít ho├í.
+  [Y=272] B. Chuy├¬n biß╗çt h├│a.
+  [Y=251] C. Kß║┐ thß╗½a v├á tß╗òng qu├ít ho├í.
+  [Y=230] D. Kß║┐ thß╗½a v├á chuy├¬n biß╗çt h├│a
+  [Y=209] E. Kh├┤ng c├│ ─æ├íp ├ín ─æ├║ng
+  [Y=182] C├óu 38 (Mß╗Öt ─æ├íp ├ín)
+  [Y=164] C├óu 38: Nß║┐u lß╗¢p C├óy ─æ╞░ß╗úc tß║ío th├ánh tß╗½ c├íc ph╞░╞íng thß╗⌐c cß╗ºa lß╗¢p c├óy_─ân_quß║ú v├á lß╗¢p
+  [Y=146] C├óy_b├│ng_m├ít th├¼ Lß╗¢p C├óy ─æ├ú sß╗¡ dß╗Ñng t├¡nh chß║Ñt cß╗ºa h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng l├á:
+  [Y=125] *A. Kß║┐ thß╗½a.
+  [Y=107] B. Tß╗òng qu├ít ho├í.
+  [Y=86] C. N├óng cß║Ñp.
+  [Y=65] D. ─Éa h├¼nh.
+  [Y=38] C├óu 39 (Mß╗Öt ─æ├íp ├ín)
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 9/120
+
+=== Page 12 | Img: p12_img_p11_1_1515x1038.png | Dim: 1515x1038 | Y: 1706.25 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=366] *A. Relation.
+  [Y=348] B. Tuple.
+  [Y=327] C. Column.
+  [Y=306] D. Store Procedure.
+  [Y=279] C├óu 49 (Mß╗Öt ─æ├íp ├ín)
+  [Y=261] C├óu 49: So s├ính sß╗▒ t╞░╞íng ß╗⌐ng m├┤ h├¼nh dß╗» liß╗çu quan hß╗ç vß╗¢i m├┤ h├¼nh h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=243] ObjectInstance t╞░╞íng ─æ╞░╞íng vß╗¢i:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 12/120
+
+=== Page 13 | Img: p13_img_p12_1_1515x1038.png | Dim: 1515x1038 | Y: 1706.25 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=366] A. Relation.
+  [Y=345] *B. Tuple.
+  [Y=327] C. Column.
+  [Y=306] D. Store Procedure.
+  [Y=279] C├óu 50 (Mß╗Öt ─æ├íp ├ín)
+  [Y=261] C├óu 50: So s├ính sß╗▒ t╞░╞íng ß╗⌐ng m├┤ h├¼nh dß╗» liß╗çu quan hß╗ç vß╗¢i m├┤ h├¼nh h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng Attributes
+  [Y=243] t╞░╞íng ─æ╞░╞íng vß╗¢i:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 13/120
+
+=== Page 14 | Img: p14_img_p13_1_1515x1038.png | Dim: 1515x1038 | Y: 1706.25 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=366] A. Relation.
+  [Y=345] B. Tuple.
+  [Y=324] *C. Column.
+  [Y=306] D. Store Procedure.
+  [Y=279] C├óu 51 (Mß╗Öt ─æ├íp ├ín)
+  [Y=261] C├óu 51: C├│ hai h╞░ß╗¢ng ph├ít triß╗ân th├ánh CSDL h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng ─æ├│ l├á:
+  [Y=240] *A. Mß╗ƒ rß╗Öng ng├┤n ngß╗» lß║¡p tr├¼nh sang CSDL h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng v├á mß╗ƒ rß╗Öng m├┤ h├¼nh quan hß╗ç sang
+  [Y=222] CSDL h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng.
+  [Y=204] B. Mß╗ƒ rß╗Öng ng├┤n ngß╗» lß║¡p tr├¼nh sang CSDL h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng v├á mß╗ƒ rß╗Öng m├┤ h├¼nh mß║íng sang CSDL
+  [Y=186] h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng.
+  [Y=165] C. Mß╗ƒ rß╗Öng ng├┤n ngß╗» lß║¡p tr├¼nh sang CSDL h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng v├á mß╗ƒ rß╗Öng m├┤ h├¼nh kiß║┐n tr├║c dß╗» liß╗çu
+  [Y=147] sang CSDL h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng.
+  [Y=126] D. Kh├┤ng c├│ ph╞░╞íng ├ín ─æ├║ng.
+  [Y=99] C├óu 52 (Mß╗Öt ─æ├íp ├ín)
+  [Y=81] C├óu 52: Gemtone l├á mß╗Öt OODB ─æ╞░ß╗úc mß╗ƒ rß╗Öng theo h╞░ß╗¢ng ph├ít triß╗ân:
+  [Y=60] *A. Ng├┤n ngß╗» lß║¡p tr├¼nh.
+  [Y=42] B. M├┤ h├¼nh quan hß╗ç.
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 14/120
+
+=== Page 19 | Img: p19_img_p18_1_976x1078.png | Dim: 976x1078 | Y: 2675 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=134] A. 2.
+  [Y=113] B. 3.
+  [Y=92] *C. 1.
+  [Y=74] D. 4.
+  [Y=47] C├óu 72 (Mß╗Öt ─æ├íp ├ín)
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 19/120
+
+=== Page 20 | Img: p20_img_p19_1_976x1078.png | Dim: 976x1078 | Y: 2762.5 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] C├óu 72: Trong m├┤ h├¼nh ER tr├¬n. Thuß╗Öc t├¡nh n├áo l├á phß╗⌐c hß╗úp:
+  [Y=113] A. Gi├ím s├ít.
+  [Y=92] B. L├ám viß╗çc cho.
+  [Y=71] C. ─Éß╗ïa ─æiß╗âm.
+  [Y=50] *D. Hß╗ì t├¬n.
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 20/120
+
+=== Page 22 | Img: p22_img_p21_1_976x1078.png | Dim: 976x1078 | Y: 2675 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=134] A. Nh├ón Vi├¬n, ─É╞ín Vß╗ï, Con, Dß╗▒ ├ín, Quß║ún L├╜, L├ám viß╗çc cho, Kiß╗âm.
+  [Y=113] B. Quß║ún l├╜, Nh├ón vi├¬n, ─É╞ín vß╗ï, Con, Dß╗▒ ├ín.
+  [Y=92] *C. Nh├ón vi├¬n, ─É╞ín vß╗ï, Con, Dß╗▒ ├ín.
+  [Y=74] D. Tß║Ñt cß║ú ─æß╗üu sai.
+  [Y=47] C├óu 77 (Mß╗Öt ─æ├íp ├ín)
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 22/120
+
+=== Page 24 | Img: p24_img_p23_1_976x1078.png | Dim: 976x1078 | Y: 2675 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=134] *A. Quß║ún l├╜.
+  [Y=116] B. L├ám viß╗çc.
+  [Y=95] C. Kiß╗âm.
+  [Y=74] D. C├│.
+  [Y=47] C├óu 79 (Mß╗Öt ─æ├íp ├ín)
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 24/120
+
+=== Page 25 | Img: p25_img_p24_1_976x1078.png | Dim: 976x1078 | Y: 2912.5 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] C├óu 79: H├¼nh tr├¬n, khi chuyß╗ân ─æß╗òi tß╗½ m├┤ h├¼nh ER sang m├┤ h├¼nh quan hß╗ç, c├íc mß╗æi quan hß╗ç n├áo sß║╜
+  [Y=732] ─æ╞░ß╗úc chuyß╗ân ─æß╗òi bß║▒ng c├ích lß║Ñy kho├í ch├¡nh cß╗ºa quan hß╗ç n├áy ─æ╞░a v├áo quan hß╗ç kia l├ám kho├í li├¬n
+  [Y=714] kß║┐t?
+  [Y=77] A. L├ám viß╗çc cho.
+  [Y=56] B. Gi├ím s├ít.
+  [Y=35] C. Kiß╗âm.
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 25/120
+
+=== Page 26 | Img: p26_img_p25_1_976x1078.png | Dim: 976x1078 | Y: 3012.5 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] *D. Tß║Ñt cß║ú c├íc ph╞░╞íng ├ín tr├¬n.
+  [Y=726] C├óu 80 (Mß╗Öt ─æ├íp ├ín)
+  [Y=708] C├óu 80: Chuyß╗ân ─æß╗òi tß╗½ m├┤ h├¼nh ER sang m├┤ h├¼nh quan hß╗ç h├úy cho biß║┐t c├íc mß╗æi quan hß╗ç n├áo trong
+  [Y=690] l╞░ß╗úc ─æß╗ô ER tr├¬n sß║╜ ─æ╞░ß╗úc chuyß╗ân ─æß╗òi th├ánh mß╗Öt quan hß╗ç mß╗¢i:
+  [Y=53] *A. L├ám viß╗çc.
+  [Y=35] B. L├ám viß╗çc cho.
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 26/120
+
+=== Page 27 | Img: p27_img_p26_1_976x1078.png | Dim: 976x1078 | Y: 3112.5 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] C. Kiß╗âm.
+  [Y=729] D. Tß║Ñt cß║ú c├íc ph╞░╞íng ├ín tr├¬n.
+  [Y=702] C├óu 81 (Mß╗Öt ─æ├íp ├ín)
+  [Y=684] C├óu 81: Chuyß╗ân ─æß╗òi tß╗½ m├┤ h├¼nh ER sang m├┤ h├¼nh quan hß╗ç h├úy cho biß║┐t c├íc mß╗æi quan hß╗ç n├áo trong
+  [Y=666] l╞░ß╗úc ─æß╗ô ER tr├¬n sß║╜ ─æ╞░ß╗úc chuyß╗ân ─æß╗òi th├ánh mß╗Öt quan hß╗ç mß╗¢i:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 27/120
+
+=== Page 29 | Img: p29_img_p28_1_976x1078.png | Dim: 976x1078 | Y: 2675 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=134] *A. ─Éß╗ïa ─æiß╗âm.
+  [Y=116] B. Hß╗ì t├¬n.
+  [Y=95] C. Con.
+  [Y=74] D. Giß╗¢i t├¡nh.
+  [Y=47] C├óu 83 (Mß╗Öt ─æ├íp ├ín)
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 29/120
+
+=== Page 30 | Img: p30_img_p29_1_976x1078.png | Dim: 976x1078 | Y: 2762.5 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] C├óu 83: Trong l╞░ß╗úc ─æß╗ô ER C├┤ng Ty tr├¬n cho biß║┐t thuß╗Öc t├¡nh n├áo l├á thuß╗Öc t├¡nh phß╗⌐c?
+  [Y=113] A. ─Éß╗ïa ─æiß╗âm.
+  [Y=92] *B. Hß╗ì t├¬n.
+  [Y=74] C. Con.
+  [Y=53] D. Giß╗¢i t├¡nh.
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 30/120
+
+=== Page 31 | Img: p31_img_p30_1_976x1078.png | Dim: 976x1078 | Y: 2912.5 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] C├óu 84 (Mß╗Öt ─æ├íp ├ín)
+  [Y=732] C├óu 84: Trong l╞░ß╗úc ─æß╗ô ER C├┤ng Ty tr├¬n cho biß║┐t quan hß╗ç n├áo l├á quan hß╗ç tham gia v├áo 3 mß╗æi li├¬n
+  [Y=714] kß║┐t trß╗ƒ l├¬n?
+  [Y=77] A. Con.
+  [Y=56] *B. Nh├ón vi├¬n.
+  [Y=38] C. Dß╗▒ ├ín.
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 31/120
+
+=== Page 32 | Img: p32_img_p31_1_976x1078.png | Dim: 976x1078 | Y: 3100 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] D. ─É╞ín vß╗ï.
+  [Y=723] C├óu 85 (Mß╗Öt ─æ├íp ├ín)
+  [Y=705] C├óu 85: Khi chuyß╗ân ─æß╗òi tß╗½ m├┤ h├¼nh ER sang m├┤ h├¼nh quan hß╗ç tß║íi b╞░ß╗¢c thß╗⌐ nhß║Ñt ta ─æ╞░ß╗úc quan hß╗ç
+  [Y=687] Nh├ón vi├¬n (M├ú sß╗æ, Hß╗ì ─æß╗çm, T├¬n, Ng├áy sinh, Giß╗¢i t├¡nh, L╞░╞íng, ─Éß╗ïa chß╗ë). Nß║┐u thß╗▒c hiß╗çn tiß║┐p b╞░ß╗¢c thß╗⌐
+  [Y=669] hai ta ─æ╞░ß╗úc quan hß╗ç Nh├ón vi├¬n gß╗ôm c├íc thuß╗Öc t├¡nh sau:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 32/120
+
+=== Page 34 | Img: p34_img_p33_1_976x1078.png | Dim: 976x1078 | Y: 2675 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=134] *A. Kh├┤ng c├│ g├¼ thay ─æß╗òi.
+  [Y=116] B. Nh├ón vi├¬n (M├ú sß╗æ, Hß╗ì ─æß╗çm, T├¬n, Ng├áy sinh, Giß╗¢i t├¡nh, L╞░╞íng, ─Éß╗ïa chß╗ë, Ng╞░ß╗¥i gi├ím s├ít).
+  [Y=95] C. Nh├ón vi├¬n (M├ú sß╗æ, Hß╗ì ─æß╗çm, T├¬n, Ng├áy sinh, Giß╗¢i t├¡nh, L╞░╞íng, ─Éß╗ïa chß╗ë, Ng╞░ß╗¥i quß║ún l├╜).
+  [Y=74] D. Tß║Ñt cß║ú ─æß╗üu sai.
+  [Y=47] C├óu 87 (Mß╗Öt ─æ├íp ├ín)
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 34/120
+
+=== Page 35 | Img: p35_img_p34_1_976x1078.png | Dim: 976x1078 | Y: 2912.5 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] C├óu 87: Khi chuyß╗ân ─æß╗òi tß╗½ m├┤ h├¼nh ER sang m├┤ h├¼nh quan hß╗ç. ─Éß╗â chuyß╗ân ─æß╗òi mß╗æi quan hß╗ç l├ám viß╗çc
+  [Y=732] cho ─æß╗æi vß╗¢i quan hß╗ç Nh├ón vi├¬n (M├ú sß╗æ, Hß╗ì ─æß╗çm, T├¬n, Ng├áy sinh, Giß╗¢i t├¡nh, L╞░╞íng, ─Éß╗ïa chß╗ë, Ng╞░ß╗¥i
+  [Y=714] gi├ím s├ít). Ta ─æ╞░ß╗úc quan hß╗ç Nh├ón vi├¬n mß╗¢i gß╗ôm thuß╗Öc t├¡nh:
+  [Y=77] A. Kh├┤ng c├│ g├¼ thay ─æß╗òi.
+  [Y=56] *B. Nh├ón vi├¬n (M├ú sß╗æ, Hß╗ì ─æß╗çm, T├¬n, Ng├áy sinh, Giß╗¢i t├¡nh, L╞░╞íng, ─Éß╗ïa chß╗ë, Ng╞░ß╗¥i gi├ím s├ít, M├ú ─æ╞ín
+  [Y=38] vß╗ï).
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 35/120
+
+=== Page 37 | Img: p37_img_p36_1_976x1078.png | Dim: 976x1078 | Y: 2675 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=134] A. Kh├┤ng c├│ g├¼ thay ─æß╗òi.
+  [Y=113] *B. Dß╗▒ ├ín (M├ú sß╗æ, T├¬n, ─Éß╗ïa ─æiß╗âm, M├ú ─æ╞ín vß╗ï).
+  [Y=95] C. Dß╗▒ ├ín (M├ú sß╗æ, T├¬n, ─Éß╗ïa ─æiß╗âm, M├ú ─æ╞ín vß╗ï, M├ú nh├ón vi├¬n).
+  [Y=74] D. Tß║Ñt cß║ú ─æß╗üu sai.
+  [Y=47] C├óu 89 (Mß╗Öt ─æ├íp ├ín)
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 37/120
+
+=== Page 38 | Img: p38_img_p37_1_976x1078.png | Dim: 976x1078 | Y: 2837.5 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] C├óu 89: Khi chuyß╗ân ─æß╗òi tß╗½ m├┤ h├¼nh ER sang m├┤ h├¼nh quan hß╗ç. ─Éß╗â chuyß╗ân ─æß╗òi mß╗æi quan hß╗ç Ki├¬m
+  [Y=732] ─æß╗æi vß╗¢i quan hß╗ç ─É╞ín vß╗ï (M├ú sß╗æ, T├¬n, ─Éß╗ïa ─æiß╗âm) ta ─æ╞░ß╗úc quan hß╗ç ─É╞ín vß╗ï mß╗¢i gß╗ôm c├íc thuß╗Öc t├¡nh sau:
+  [Y=95] A. Kh├┤ng c├│ g├¼ thay ─æß╗òi.
+  [Y=74] *B. ─É╞ín vß╗ï (M├ú sß╗æ, T├¬n, ─Éß╗ïa ─æiß╗âm, M├ú dß╗▒ ├ín).
+  [Y=56] C. ─É╞ín vß╗ï (M├ú sß╗æ, T├¬n, ─Éß╗ïa ─æiß╗âm, M├ú dß╗▒ ├ín, M├ú nh├ón vi├¬n).
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 38/120
+
+=== Page 39 | Img: p39_img_p38_1_976x1078.png | Dim: 976x1078 | Y: 3100 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] D. Tß║Ñt cß║ú ─æß╗üu sai.
+  [Y=723] C├óu 90 (Mß╗Öt ─æ├íp ├ín)
+  [Y=705] C├óu 90: Khi chuyß╗ân ─æß╗òi tß╗½ m├┤ h├¼nh ER sang m├┤ h├¼nh quan hß╗ç tß║íi b╞░ß╗¢c thß╗⌐ hai ta ─æ╞░ß╗úc quan hß╗ç ─É╞ín
+  [Y=687] vß╗ï (M├ú sß╗æ, T├¬n, ─Éß╗ïa ─æiß╗âm). Nß║┐u thß╗▒c hiß╗çn tiß║┐p b╞░ß╗¢c thß╗⌐ ba ta ─æ╞░ß╗úc quan hß╗ç ─É╞ín vß╗ï gß╗ôm c├íc thuß╗Öc
+  [Y=669] t├¡nh sau:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 39/120
+
+=== Page 41 | Img: p41_img_p40_1_976x1078.png | Dim: 976x1078 | Y: 2675 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=134] *A. Kh├┤ng c├│ g├¼ thay ─æß╗òi.
+  [Y=116] B. ─É╞ín vß╗ï (M├ú sß╗æ, T├¬n, ─Éß╗ïa ─æiß╗âm).
+  [Y=95] C. ─É╞ín vß╗ï (M├ú sß╗æ, T├¬n, ─Éß╗ïa ─æiß╗âm, M├ú dß╗▒ ├ín, M├ú nh├ón vi├¬n).
+  [Y=74] D. Tß║Ñt cß║ú ─æß╗üu sai.
+  [Y=47] C├óu 92 (Mß╗Öt ─æ├íp ├ín)
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 41/120
+
+=== Page 48 | Img: p48_img_p47_1_1337x1176.png | Dim: 1337x1176 | Y: 2156.25 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=258] *A. Quy tß║»c sß╗æ 1.
+  [Y=240] B. Quy tß║»c sß╗æ 2.
+  [Y=219] C. Quy tß║»c sß╗æ 3.
+  [Y=198] D. Quy tß║»c sß╗æ 4.
+  [Y=171] C├óu 18 (Mß╗Öt ─æ├íp ├ín)
+  [Y=153] C├óu 118: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n sau khi ├íp dß╗Ñng quy tß║»c chuyß╗ân ─æß╗òi m├┤ h├¼nh ER sang m├┤ h├¼nh h╞░ß╗¢ng
+  [Y=135] ─æß╗æi t╞░ß╗úng ta sß║╜ ─æ╞░ß╗úc kß║┐t quß║ú:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 48/120
+
+=== Page 49 | Img: p49_img_p48_1_1337x1176.png | Dim: 1337x1176 | Y: 2156.25 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=258] *A. Tß║íi lß╗¢p Nh├ón vi├¬n sß║╜ c├│ th├¬m thuß╗Öc t├¡nh inherits: Nguoi.
+  [Y=240] B. Kh├┤ng c├│ g├¼ thay ─æß╗òi ß╗ƒ l╞░ß╗úc ─æß╗ô hai lß╗¢p.
+  [Y=219] C. Tß║íi lß╗¢p Nguoi c├│ th├¬m thuß╗Öc t├¡nh inherits: Nh├ón vi├¬n.
+  [Y=198] D. Tß║íi lß╗¢p Nh├ón vi├¬n sß║╜ c├│ th├¬m thuß╗Öc t├¡nh inherits: Nguoi v├á tß║íi lß╗¢p Nguoi c├│ th├¬m thuß╗Öc t├¡nh
+  [Y=180] inherits: Nh├ón vi├¬n.
+  [Y=153] C├óu 19 (Mß╗Öt ─æ├íp ├ín)
+  [Y=135] C├óu 119: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n sau khi ├íp dß╗Ñng quy tß║»c sß╗æ mß║Ñy ─æß╗â chuyß╗ân mß╗æi quan hß╗ç quanly sang
+  [Y=117] m├┤ h├¼nh h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 49/120
+
+=== Page 50 | Img: p50_img_p49_1_1317x1194.png | Dim: 1317x1194 | Y: 2218.75 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=243] A. Quy tß║»c sß╗æ 1.
+  [Y=222] *B. Quy tß║»c sß╗æ 2.
+  [Y=204] C. Quy tß║»c sß╗æ 3.
+  [Y=183] D. Quy tß║»c sß╗æ 4.
+  [Y=156] C├óu 20 (Mß╗Öt ─æ├íp ├ín)
+  [Y=138] C├óu 120: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n sau khi ├íp dß╗Ñng quy tß║»c chuyß╗ân ─æß╗òi m├┤ h├¼nh ER sang m├┤ h├¼nh
+  [Y=120] h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng ta sß║╜ ─æ╞░ß╗úc kß║┐t quß║ú:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 50/120
+
+=== Page 51 | Img: p51_img_p50_1_1309x1201.png | Dim: 1309x1201 | Y: 2243.75 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=237] A. Tß║íi lß╗¢p Tr╞░ß╗ƒng khoa sß║╜ c├│ th├¬m thuß╗Öc t├¡nh quanly: Khoa.
+  [Y=216] B. Kh├┤ng c├│ g├¼ thay ─æß╗òi ß╗ƒ l╞░ß╗úc ─æß╗ô hai lß╗¢p.
+  [Y=195] C. Tß║íi lß╗¢p Khoa c├│ th├¬m thuß╗Öc t├¡nh quanly: Truongkhoa.
+  [Y=174] *D. Tß║íi lß╗¢p Tr╞░ß╗ƒng khoa c├│ th├¬m thuß╗Öc t├¡nh quanly: Khoa v├á tß║íi lß╗¢p Khoa c├│ th├¬m thuß╗Öc t├¡nh
+  [Y=156] quanly: Truongkhoa.
+  [Y=132] C├óu 21 (Mß╗Öt ─æ├íp ├ín)
+  [Y=114] C├óu 121: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n sau khi ├íp dß╗Ñng quy tß║»c sß╗æ mß║Ñy ─æß╗â chuyß╗ân mß╗æi quan hß╗ç quanly sang
+  [Y=96] m├┤ h├¼nh h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 51/120
+
+=== Page 52 | Img: p52_img_p51_1_1309x1201.png | Dim: 1309x1201 | Y: 2243.75 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=237] A. Quy tß║»c sß╗æ 1.
+  [Y=216] *B. Quy tß║»c sß╗æ 2.
+  [Y=198] C. Quy tß║»c sß╗æ 3.
+  [Y=177] D. Quy tß║»c sß╗æ 4.
+  [Y=150] C├óu 22 (Mß╗Öt ─æ├íp ├ín)
+  [Y=132] C├óu 122: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n sau khi ├íp dß╗Ñng quy tß║»c chuyß╗ân ─æß╗òi m├┤ h├¼nh ER sang m├┤ h├¼nh
+  [Y=114] h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng ta sß║╜ ─æ╞░ß╗úc kß║┐t quß║ú:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 52/120
+
+=== Page 53 | Img: p53_img_p52_1_1309x1201.png | Dim: 1309x1201 | Y: 2243.75 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=237] A. Tß║íi lß╗¢p Gi├ío vi├¬n sß║╜ c├│ th├¬m thuß╗Öc t├¡nh Thuoc: Khoa.
+  [Y=216] B. Tß║íi lß╗¢p Gi├ío vi├¬n sß║╜ c├│ th├¬m thuß╗Öc t├¡nh Thuoc: set(Khoa) v├á tß║íi lß╗¢p Khoa c├│ th├¬m thuß╗Öc t├¡nh
+  [Y=198] Thuoc: set(Giaovien).
+  [Y=177] C. Tß║íi lß╗¢p Khoa c├│ th├¬m thuß╗Öc t├¡nh Thuoc: set(Giaovien).
+  [Y=156] *D. Tß║íi lß╗¢p Gi├ío vi├¬n sß║╜ c├│ th├¬m thuß╗Öc t├¡nh Thuoc: Khoa v├á tß║íi lß╗¢p Khoa c├│ th├¬m thuß╗Öc t├¡nh
+  [Y=138] Thuoc: set(Giaovien).
+  [Y=114] C├óu 23 (Mß╗Öt ─æ├íp ├ín)
+  [Y=96] C├óu 123: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n sau khi ├íp dß╗Ñng quy tß║»c chuyß╗ân ─æß╗òi m├┤ h├¼nh ER sang m├┤ h├¼nh
+  [Y=78] h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng ta sß║╜ ─æ╞░ß╗úc kß║┐t quß║ú:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 53/120
+
+=== Page 54 | Img: p54_img_p53_1_1309x1201.png | Dim: 1309x1201 | Y: 2243.75 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=237] A. Tß║íi lß╗¢p Gi├ío vi├¬n sß║╜ c├│ th├¬m thuß╗Öc t├¡nh Thuoc: set(Khoa).
+  [Y=216] B. Tß║íi lß╗¢p Gi├ío vi├¬n sß║╜ c├│ th├¬m thuß╗Öc t├¡nh Thuoc: set(Khoa) v├á tß║íi lß╗¢p Khoa c├│ th├¬m thuß╗Öc t├¡nh
+  [Y=198] Thuoc: set(Giaovien).
+  [Y=177] C. Tß║íi lß╗¢p Khoa c├│ th├¬m thuß╗Öc t├¡nh Thuoc: set(Giaovien).
+  [Y=156] D. Tß║íi lß╗¢p Gi├ío vi├¬n sß║╜ c├│ th├¬m thuß╗Öc t├¡nh Thuoc: Khoa v├á tß║íi lß╗¢p Khoa c├│ th├¬m thuß╗Öc t├¡nh Thuoc:
+  [Y=138] (Giaovien).
+  [Y=117] *E. Kh├┤ng c├│ ph╞░╞íng ├ín ─æ├║ng.
+  [Y=93] C├óu 24 (Mß╗Öt ─æ├íp ├ín)
+  [Y=75] C├óu 124: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n sau khi ├íp dß╗Ñng quy tß║»c sß╗æ mß║Ñy ─æß╗â chuyß╗ân mß╗æi quan hß╗ç quanly
+  [Y=57] sang m├┤ h├¼nh h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 54/120
+
+=== Page 55 | Img: p55_img_p54_1_1309x1201.png | Dim: 1309x1201 | Y: 2243.75 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=237] A. Quy tß║»c sß╗æ 1.
+  [Y=216] *B. Quy tß║»c sß╗æ 2.
+  [Y=198] C. Quy tß║»c sß╗æ 3.
+  [Y=177] D. Quy tß║»c sß╗æ 4.
+  [Y=150] C├óu 25 (Mß╗Öt ─æ├íp ├ín)
+  [Y=132] C├óu 125: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n sau khi ├íp dß╗Ñng quy tß║»c chuyß╗ân ─æß╗òi m├┤ h├¼nh ER sang m├┤ h├¼nh h╞░ß╗¢ng
+  [Y=114] ─æß╗æi t╞░ß╗úng ta sß║╜ ─æ╞░ß╗úc kß║┐t quß║ú:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 55/120
+
+=== Page 56 | Img: p56_img_p55_1_1309x1201.png | Dim: 1309x1201 | Y: 2243.75 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=237] A. Tß║íi lß╗¢p Gi├ío vi├¬n sß║╜ c├│ th├¬m thuß╗Öc t├¡nh Giang: set(Mon).
+  [Y=216] *B. Tß║íi lß╗¢p Gi├ío vi├¬n sß║╜ c├│ th├¬m thuß╗Öc t├¡nh Giang: set(Mon) v├á tß║íi lß╗¢p Mon c├│ th├¬m thuß╗Öc t├¡nh
+  [Y=198] Giang: Set(Giaovien).
+  [Y=180] C. Tß║íi lß╗¢p Mon c├│ th├¬m thuß╗Öc t├¡nh Giang: set(Giaovien).
+  [Y=159] D. Tß║íi lß╗¢p Gi├ío vi├¬n sß║╜ c├│ th├¬m thuß╗Öc t├¡nh Thuoc: Khoa v├á tß║íi lß╗¢p Khoa c├│ th├¬m thuß╗Öc t├¡nh Thuoc:
+  [Y=141] (Giaovien).
+  [Y=120] E. Kh├┤ng c├│ ph╞░╞íng ├ín ─æ├║ng.
+  [Y=93] C├óu 26 (Mß╗Öt ─æ├íp ├ín)
+  [Y=75] C├óu 126: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n sau khi ├íp dß╗Ñng quy tß║»c sß╗æ mß║Ñy ─æß╗â chuyß╗ân mß╗æi quan hß╗ç phß║ún xß║í
+  [Y=57] sang m├┤ h├¼nh h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 56/120
+
+=== Page 57 | Img: p57_img_p56_1_1222x864.png | Dim: 1222x864 | Y: 1756.25 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=354] A. Quy tß║»c sß╗æ 1.
+  [Y=333] B. Quy tß║»c sß╗æ 2.
+  [Y=312] *C. Quy tß║»c sß╗æ 3.
+  [Y=294] D. Quy tß║»c sß╗æ 4.
+  [Y=267] C├óu 27 (Mß╗Öt ─æ├íp ├ín)
+  [Y=249] C├óu 127: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n sau khi ├íp dß╗Ñng quy tß║»c chuyß╗ân ─æß╗òi m├┤ h├¼nh ER sang m├┤ h├¼nh h╞░ß╗¢ng
+  [Y=231] ─æß╗æi t╞░ß╗úng ta sß║╜ ─æ╞░ß╗úc kß║┐t quß║ú:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 57/120
+
+=== Page 58 | Img: p58_img_p57_1_1659x948.png | Dim: 1659x948 | Y: 1440.625 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=430] A. Tß║íi lß╗¢p Gi├ío vi├¬n sß║╜ c├│ th├¬m thuß╗Öc t├¡nh Giang1: set(Gvien_Khoa).
+  [Y=409] B. Tß║íi lß╗¢p Gi├ío vi├¬n sß║╜ c├│ th├¬m thuß╗Öc t├¡nh Giang1: set(Gvien_Khoa) v├á tß║íi lß╗¢p Khoa c├│ th├¬m thuß╗Öc
+  [Y=391] t├¡nh Giang2: Set(Gvien_Khoa).
+  [Y=370] C. Tß║íi lß╗¢p Khoa c├│ th├¬m thuß╗Öc t├¡nh Giang2: set(Gvien_Khoa).
+  [Y=349] *D. Tß║íi lß╗¢p Gi├ío vi├¬n sß║╜ c├│ th├¬m thuß╗Öc t├¡nh Giang1: set(Gvien_Khoa) v├á tß║íi lß╗¢p Khoa c├│ th├¬m thuß╗Öc
+  [Y=331] t├¡nh Giang2: Set(Gvien_Khoa). V├á lß╗¢p Gvien_Khoa sß║╜ c├│ thuß╗Öc t├¡nh l├á (ID_gvien_khoa: AllID,
+  [Y=313] Giang1: Giaovien, Giang2: Khoa, tongsotiet: integer).
+  [Y=295] E. Kh├┤ng c├│ ph╞░╞íng ├ín ─æ├║ng.
+  [Y=268] C├óu 28 (Mß╗Öt ─æ├íp ├ín)
+  [Y=250] C├óu 128: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n sau khi ├íp dß╗Ñng quy tß║»c sß╗æ mß║Ñy ─æß╗â chuyß╗ân mß╗æi quan hß╗ç Giß║úng sang
+  [Y=232] m├┤ h├¼nh h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 58/120
+
+=== Page 59 | Img: p59_img_p58_1_1659x948.png | Dim: 1659x948 | Y: 1440.625 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=430] A. Quy tß║»c sß╗æ 1.
+  [Y=409] B. Quy tß║»c sß╗æ 2.
+  [Y=388] C. Quy tß║»c sß╗æ 3.
+  [Y=367] *D. Quy tß║»c sß╗æ 4.
+  [Y=343] C├óu 29 (Mß╗Öt ─æ├íp ├ín)
+  [Y=325] C├óu 129: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n, t├¬n c├íc thß╗▒c thß╗â c├│ trong l╞░ß╗úc ─æß╗ô l├á:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 59/120
+
+=== Page 60 | Img: p60_img_p59_1_1659x948.png | Dim: 1659x948 | Y: 1440.625 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=430] A. Giaovien, Giang, Khoa.
+  [Y=409] *B. Giaovien, Khoa.
+  [Y=391] C. Giaovien, Khoa, Tongsotiet, Giang.
+  [Y=370] D. Kh├┤ng c├│ ph╞░╞íng ├ín n├áo ─æ├║ng.
+  [Y=343] C├óu 30 (Mß╗Öt ─æ├íp ├ín)
+  [Y=325] C├óu 130: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n, Tongsotiet ─æ╞░ß╗úc gß╗ìi l├á:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 60/120
+
+=== Page 61 | Img: p61_img_p60_1_1659x948.png | Dim: 1659x948 | Y: 1440.625 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=430] *A. Thuß╗Öc t├¡nh cß╗ºa li├¬n kß║┐t Giang.
+  [Y=412] B. Thuß╗Öc t├¡nh cß╗ºa kiß╗âu thß╗▒c thß╗â Khoa v├á Gi├ío vi├¬n.
+  [Y=391] C. Thuß╗Öc t├¡nh kh├┤ng thß╗â sß╗¡ dß╗Ñng.
+  [Y=370] D. Kh├┤ng c├│ ph╞░╞íng ├ín n├áo ─æ├║ng.
+  [Y=343] C├óu 31 (Mß╗Öt ─æ├íp ├ín)
+  [Y=325] C├óu 131: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n, sau khi chuyß╗ân ─æß╗òi tß╗½ m├┤ h├¼nh ER sang m├┤ h├¼nh quan hß╗ç ta sß║╜ ─æ╞░ß╗úc
+  [Y=307] nhß╗»ng quan hß╗ç n├áo:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 61/120
+
+=== Page 62 | Img: p62_img_p61_1_1659x948.png | Dim: 1659x948 | Y: 1440.625 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=430] *A. Quan hß╗ç: Gi├ío vi├¬n, Khoa, Gvien_Khoa (sinh ra do li├¬n kß║┐t Giang).
+  [Y=412] B. Quan hß╗ç: Gi├ío vi├¬n, Khoa.
+  [Y=391] C. Kh├┤ng thß╗â chuyß╗ân ─æß╗òi m├┤ h├¼nh sang m├┤ h├¼nh quan hß╗ç.
+  [Y=370] D. Kh├┤ng c├│ ph╞░╞íng ├ín n├áo ─æ├║ng.
+  [Y=343] C├óu 32 (Mß╗Öt ─æ├íp ├ín)
+  [Y=325] C├óu 132: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n, ─æß╗â chuyß╗ân ─æß╗òi li├¬n kß║┐t Giß║úng sang m├┤ h├¼nh quan hß╗ç ta phß║úi thß╗▒c
+  [Y=307] hiß╗çn b╞░ß╗¢c chuyß╗ân ─æß╗òi thß╗⌐:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 62/120
+
+=== Page 63 | Img: p63_img_p62_1_1659x948.png | Dim: 1659x948 | Y: 1440.625 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=430] A. 3.
+  [Y=409] B. 4.
+  [Y=388] *C. 5.
+  [Y=370] D. 6.
+  [Y=343] C├óu 33 (Mß╗Öt ─æ├íp ├ín)
+  [Y=325] C├óu 133: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n, ─æß╗â chuyß╗ân ─æß╗òi li├¬n kß║┐t Thuß╗Öc sang m├┤ h├¼nh quan hß╗ç ta phß║úi thß╗▒c
+  [Y=307] hiß╗çn b╞░ß╗¢c chuyß╗ân ─æß╗òi thß╗⌐:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 63/120
+
+=== Page 64 | Img: p64_img_p63_1_1309x1201.png | Dim: 1309x1201 | Y: 2243.75 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=237] A. 3.
+  [Y=216] *B. 4.
+  [Y=198] C. 5.
+  [Y=177] D. 6.
+  [Y=150] C├óu 34 (Mß╗Öt ─æ├íp ├ín)
+  [Y=132] C├óu 134: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n, chuyß╗ân ─æß╗òi l╞░ß╗úc ─æß╗ô sang m├┤ h├¼nh quan hß╗ç ta ─æ╞░ß╗úc c├íc quan hß╗ç:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 64/120
+
+=== Page 65 | Img: p65_img_p64_1_1309x1201.png | Dim: 1309x1201 | Y: 2243.75 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=237] *A. Gi├ío vi├¬n, Gi├ío vi├¬n_thuß╗Öc_Khoa, Khoa.
+  [Y=219] B. Khoa, Gi├ío vi├¬n.
+  [Y=198] C. Khoa.
+  [Y=177] D. Gi├ío vi├¬n.
+  [Y=150] C├óu 35 (Mß╗Öt ─æ├íp ├ín)
+  [Y=132] C├óu 135: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n, chuyß╗ân ─æß╗òi l╞░ß╗úc ─æß╗ô sang m├┤ h├¼nh quan hß╗ç ta ─æ╞░ß╗úc c├íc thuß╗Öc t├¡nh
+  [Y=114] cß╗ºa quan hß╗ç nh╞░ sau:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 65/120
+
+=== Page 66 | Img: p66_img_p65_1_1309x1201.png | Dim: 1309x1201 | Y: 2243.75 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=237] *A. Gi├ío vi├¬n(id_gv, hodem, ten, tuoi, id_k); Khoa(id_k, tenkhoa, sodienthoai).
+  [Y=219] B. Gi├ío vi├¬n(id_gv, hoten, tuoi); Khoa(id_k, tenkhoa, sodienthoai).
+  [Y=198] C. G├ío vi├¬n(id_gv, hoten, tuoi); Khoa(id_k, tenkhoa, sodienthoai, id_gv).
+  [Y=177] D. Kh├┤ng c├│ ph╞░╞íng ├ín ─æ├║ng.
+  [Y=150] C├óu 36 (Mß╗Öt ─æ├íp ├ín)
+  [Y=132] C├óu 136: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n, chuyß╗ân ─æß╗òi l╞░ß╗úc ─æß╗ô sang m├┤ h├¼nh quan hß╗ç ta ─æ╞░ß╗úc c├íc thuß╗Öc t├¡nh
+  [Y=114] cß╗ºa quan hß╗ç nh╞░ sau:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 66/120
+
+=== Page 67 | Img: p67_img_p66_1_1309x1201.png | Dim: 1309x1201 | Y: 2243.75 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=237] *A. Truongkhoa(id_tk, hodem, ten, tuoi); Khoa(id_k, tenkhoa, sodienthoai, id_tk).
+  [Y=219] B. Truongkhoa(id_tk, hoten, tuoi, id_khoa); Khoa(id_k, tenkhoa, sodienthoai, id_tk).
+  [Y=198] C. Truongkhoa(id_tk, hodem, ten, tuoi); Quanly(id_tk, id_khoa); Khoa(id_k, tenkhoa, sodienthoai,
+  [Y=180] id_tk).
+  [Y=159] D. Truongkhoa(id_tk, hodem, ten, tuoi, id_khoa), Khoa(id_k, tenkhoa, sodienthoai).
+  [Y=132] C├óu 37 (Mß╗Öt ─æ├íp ├ín)
+  [Y=114] C├óu 137: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n, chuyß╗ân ─æß╗òi l╞░ß╗úc ─æß╗ô sang m├┤ h├¼nh quan hß╗ç ta ├íp dß╗Ñng b╞░ß╗¢c chuyß╗ân
+  [Y=96] ─æß╗òi thß╗⌐:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 67/120
+
+=== Page 68 | Img: p68_img_p67_1_1309x1201.png | Dim: 1309x1201 | Y: 2243.75 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=237] *A. 3.
+  [Y=219] B. 4.
+  [Y=198] C. 5.
+  [Y=177] D. 7.
+  [Y=150] C├óu 38 (Mß╗Öt ─æ├íp ├ín)
+  [Y=132] C├óu 138: Hß║ít nh├ón cß╗ºa m├┤ h├¼nh h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng l├á:
+  [Y=111] *A. Lß╗¢p.
+  [Y=93] B. Quan hß╗ç.
+  [Y=72] C. Thß╗▒c thß╗â.
+  [Y=51] D. Li├¬n kß║┐t.
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 68/120
+
+=== Page 70 | Img: p70_img_p69_1_948x432.png | Dim: 948x432 | Y: 2825 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] A. Set;
+  [Y=729] B. List;
+  [Y=708] C. Bag;
+  [Y=687] *D. Tuple;
+  [Y=663] C├óu 45 (Mß╗Öt ─æ├íp ├ín)
+  [Y=645] C├óu 145: Trong m├┤ h├¼nh h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng, ─æß╗â khai b├ío thuß╗Öc t├¡nh bß║▒ng cß║Ñp ta khai b├ío nh╞░ sau:
+  [Y=624] A. Bß║▒ng cß║Ñp: Tuple;
+  [Y=603] *B. Bß║▒ng cß║Ñp: Set;
+  [Y=585] C. Bß║▒ng cß║Ñp: List;
+  [Y=564] D. Bß║▒ng cß║Ñp: Bag;
+  [Y=537] C├óu 46 (Mß╗Öt ─æ├íp ├ín)
+  [Y=519] C├óu 146: Trong m├┤ h├¼nh h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng, gß╗ìi C1 l├á si├¬u lß╗¢p (superclass) cß╗ºa lß╗¢p C2 c├│ ngh─⌐a l├á:
+  [Y=498] *A. C1 l├á cha cß╗ºa lß╗¢p C2;
+  [Y=480] B. C1 l├á con cß╗ºa lß╗¢p C2;
+  [Y=459] C. C1 l├á anh em cß╗ºa lß╗¢p C2;
+  [Y=438] D. Tß║Ñt cß║ú ─æß╗üu sai;
+  [Y=411] C├óu 47 (Mß╗Öt ─æ├íp ├ín)
+  [Y=393] C├óu 147: Trong l╞░ß╗úc ─æß╗ô CSDL h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng, ─æß╗â m├┤ tß║ú quan hß╗ç kß║┐ thß╗½a (sß╗▒ ph├ón cß║Ñp lß╗¢p) ta sß╗¡
+  [Y=375] dß╗Ñng:
+  [Y=98] *A. Cung n├⌐t d├áy dß║íng m┼⌐i t├¬n;
+  [Y=80] B. Cung n├⌐t mß╗Ång dß║íng m┼⌐i t├¬n;
+  [Y=59] C. Cung n├⌐t d├áy;
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 70/120
+
+=== Page 71 | Img: p71_img_p70_1_1561x1008.png | Dim: 1561x1008 | Y: 2937.5 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] D. Cung n├⌐t mß╗Ång;
+  [Y=723] C├óu 48 (Mß╗Öt ─æ├íp ├ín)
+  [Y=705] C├óu 148: Trong l╞░ß╗úc ─æß╗ô CSDL h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng, ─æß╗â m├┤ tß║ú mß╗ùi quan hß╗ç giß╗»a c├íc lß╗¢p bß║▒ng:
+  [Y=684] A. Cung n├⌐t d├áy dß║íng m┼⌐i t├¬n;
+  [Y=663] *B. Cung n├⌐t mß╗Ång dß║íng m┼⌐i t├¬n;
+  [Y=645] C. Cung n├⌐t d├áy;
+  [Y=624] D. Cung n├⌐t mß╗Ång;
+  [Y=597] C├óu 49 (Mß╗Öt ─æ├íp ├ín)
+  [Y=579] C├óu 149: Trong l╞░ß╗úc ─æß╗ô CSDL h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng, kiß╗âu phß║ím vi ─æ╞░ß╗úc bß║úo vß╗ç ─æ├ính dß║Ñu bß║▒ng dß║Ñu:
+  [Y=558] A. Dß║Ñu +.
+  [Y=537] *B. Dß║Ñu #.
+  [Y=519] C. Dß║Ñu -.
+  [Y=498] D. Dß║Ñu ~.
+  [Y=471] C├óu 50 (Mß╗Öt ─æ├íp ├ín)
+  [Y=453] C├óu 150: H├úy cho biß║┐t, h├¼nh vß║╜ tr├¬n m├┤ phß╗Ång cho:
+  [Y=71] *A. Kß║┐ thß╗½a bß╗Öi.
+  [Y=53] B. Kß║┐ thß╗½a ─æ╞ín.
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 71/120
+
+=== Page 73 | Img: p73_img_p72_1_1222x864.png | Dim: 1222x864 | Y: 1756.25 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=354] *A. id: allID, Hoten: String, Tuoi: Integer, Con: Set(Nguoi), Cha, Me: Nguoi.
+  [Y=336] B. id: allID, Hoten: String, Tuoi: Integer, Cha, Me: Nguoi.
+  [Y=315] C. id: allID, Hoten: String, Tuoi: Integer, Con: Set(Nguoi).
+  [Y=294] D. id: allID, Hoten: String, Tuoi: Integer.
+  [Y=267] C├óu 54 (Mß╗Öt ─æ├íp ├ín)
+  [Y=249] C├óu 154: Cho l╞░ß╗úc ─æß╗ô ER nh╞░ tr├¬n, sau khi thß╗▒c hiß╗çn chuyß╗ân ─æß╗òi sang m├┤ h├¼nh quan hß╗ç ta sß║╜ ─æ╞░ß╗úc
+  [Y=231] quan hß╗ç Ng╞░ß╗¥i:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 73/120
+
+=== Page 74 | Img: p74_img_p73_1_1222x864.png | Dim: 1222x864 | Y: 1756.25 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=354] *A. Nguoi(id, hoten, tuoi, id_cha, id_me).
+  [Y=336] B. Nguoi(id, hoten, tuoi, id_cha, id_me, id_con).
+  [Y=315] C. Nguoi(id, hoten, tuoi, id_cha).
+  [Y=294] D. Nguoi(id, hoten, tuoi).
+  [Y=267] C├óu 55 (Mß╗Öt ─æ├íp ├ín)
+  [Y=249] C├óu 155: Cho l╞░ß╗úc ─æß╗ô ER nh╞░ tr├¬n, sau khi thß╗▒c hiß╗çn chuyß╗ân ─æß╗òi sang m├┤ h├¼nh h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng ta
+  [Y=231] sß║╜ ─æ╞░ß╗úc c├íc lß╗¢p:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 74/120
+
+=== Page 75 | Img: p75_img_p74_1_699x402.png | Dim: 699x402 | Y: 1375 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=446] *A. Gi├ío vi├¬n, Lß╗¢p, M├┤n hß╗ìc, Lß╗ïch dß║íy.
+  [Y=428] B. Gi├ío vi├¬n, Lß╗¢p, M├┤n hß╗ìc.
+  [Y=407] C. Gi├ío vi├¬n, Lß╗ïch dß║íy, M├┤n hß╗ìc.
+  [Y=386] D. Gi├ío vi├¬n, Lß╗ïch dß║íy, Lß╗¢p.
+  [Y=359] C├óu 56 (Mß╗Öt ─æ├íp ├ín)
+  [Y=341] C├óu 156: Cho l╞░ß╗úc ─æß╗ô ER nh╞░ tr├¬n, sau khi thß╗▒c hiß╗çn chuyß╗ân ─æß╗òi sang m├┤ h├¼nh h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng ta
+  [Y=323] sß║╜ ├íp dß╗Ñng quy tß║»c chuyß╗ân ─æß╗òi thß╗⌐:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 75/120
+
+=== Page 76 | Img: p76_img_p75_1_699x402.png | Dim: 699x402 | Y: 1375 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=446] *A. 5.
+  [Y=428] B. 4.
+  [Y=407] C. 3.
+  [Y=386] D. 2.
+  [Y=359] C├óu 57 (Mß╗Öt ─æ├íp ├ín)
+  [Y=341] C├óu 157: Cho l╞░ß╗úc ─æß╗ô ER nh╞░ tr├¬n, sau khi thß╗▒c hiß╗çn chuyß╗ân ─æß╗òi sang m├┤ h├¼nh h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng ta
+  [Y=323] sß║╜ ├íp dß╗Ñng quy tß║»c chuyß╗ân ─æß╗òi thß╗⌐ 5, quy tß║»c n├áy l├ám ph├ít sinh th├¬m mß╗Öt lß╗¢p mß╗¢i tß╗½ quan hß╗ç Dß║íy
+  [Y=305] gß╗ìi l├á Lß╗ïch Dß║íy, Lß╗ïch Dß║íy sß║╜ gß╗ôm nhß╗»ng thuß╗Öc t├¡nh g├¼?
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 76/120
+
+=== Page 77 | Img: p77_img_p76_1_699x402.png | Dim: 699x402 | Y: 1375 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=446] *A. Thß╗¥i gian: String, Giang: Giaovien, Gomco: Monhoc, Botri: Lop.
+  [Y=428] B. Thß╗¥i gian: String, Gomco: Monhoc, Botri: Lop.
+  [Y=407] C. Giang: Giaovien, Gomco: Monhoc, Botri: Lop.
+  [Y=386] D. Thß╗¥i gian: String, Giang: Giaovien, Gomco: Monhoc.
+  [Y=359] C├óu 58 (Mß╗Öt ─æ├íp ├ín)
+  [Y=341] C├óu 158: Cho l╞░ß╗úc ─æß╗ô ER nh╞░ tr├¬n, quan hß╗ç Dß║íy ─æ╞░ß╗úc gß╗ìi l├á:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 77/120
+
+=== Page 77 | Img: p77_img_p76_2_699x402.png | Dim: 699x402 | Y: 3168.75 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=446] *A. Thß╗¥i gian: String, Giang: Giaovien, Gomco: Monhoc, Botri: Lop.
+  [Y=428] B. Thß╗¥i gian: String, Gomco: Monhoc, Botri: Lop.
+  [Y=407] C. Giang: Giaovien, Gomco: Monhoc, Botri: Lop.
+  [Y=386] D. Thß╗¥i gian: String, Giang: Giaovien, Gomco: Monhoc.
+  [Y=359] C├óu 58 (Mß╗Öt ─æ├íp ├ín)
+  [Y=341] C├óu 158: Cho l╞░ß╗úc ─æß╗ô ER nh╞░ tr├¬n, quan hß╗ç Dß║íy ─æ╞░ß╗úc gß╗ìi l├á:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 77/120
+
+=== Page 78 | Img: p78_img_p77_1_699x402.png | Dim: 699x402 | Y: 1975 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] *A. Quan hß╗ç ─æa nguy├¬n.
+  [Y=732] B. Quan hß╗ç nhß╗ï nguy├¬n.
+  [Y=711] C. Quan hß╗ç phß╗⌐c hß╗úp.
+  [Y=690] D. Quan hß╗ç ─æa trß╗ï.
+  [Y=663] C├óu 59 (Mß╗Öt ─æ├íp ├ín)
+  [Y=645] C├óu 159: Cho l╞░ß╗úc ─æß╗ô ER nh╞░ tr├¬n, thß╗▒c hiß╗çn chuyß╗ân ─æß╗òi sang m├┤ h├¼nh quan hß╗ç ta sß║╜ ─æ╞░ß╗úc sß╗æ thß╗▒c
+  [Y=627] thß╗â l├á:
+  [Y=302] *A. 4.
+  [Y=284] B. 5.
+  [Y=263] C. 3.
+  [Y=242] D. 2.
+  [Y=215] C├óu 60 (Mß╗Öt ─æ├íp ├ín)
+  [Y=197] C├óu 160: Cho l╞░ß╗úc ─æß╗ô ER nh╞░ tr├¬n, thß╗▒c hiß╗çn chuyß╗ân ─æß╗òi sang m├┤ h├¼nh quan hß╗ç sß║╜ ph├ít sinh th├¬m
+  [Y=179] mß╗Öt quan hß╗ç mß╗¢i l├á quan hß╗ç Lß╗ïch dß║íy, quan hß╗ç n├áy gß╗ôm nhß╗»ng thuß╗Öc t├¡nh:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 78/120
+
+=== Page 79 | Img: p79_img_p78_1_699x402.png | Dim: 699x402 | Y: 1375 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=446] A. id_gv, id_lop, id_monhoc.
+  [Y=425] *B. id_gv, id_lop, id_monhoc, thoigian.
+  [Y=407] C. id_lop, thoigian.
+  [Y=386] D. id_lop, id_gv, id_monhoc, thoigian, hoten, sotiet.
+  [Y=359] C├óu 61 (Mß╗Öt ─æ├íp ├ín)
+  [Y=341] C├óu 161: Chuyß╗ân mß╗ùi thß╗▒c thß╗â th├ánh mß╗Öt quan hß╗ç l├á viß╗çc?
+  [Y=320] A. Chuyß╗ân t├¬n thß╗▒c thß╗â th├ánh t├¬n quan hß╗ç.
+  [Y=299] B. Chuyß╗ân c├íc thuß╗Öc t├¡nh cß╗ºa thß╗▒c thß╗â th├ánh thuß╗Öc t├¡nh cß╗ºa quan hß╗ç.
+  [Y=278] C. Chuyß╗ân thuß╗Öc t├¡nh ─æß╗ïnh danh cß╗ºa thß╗▒c thß╗â th├ánh thuß╗Öc t├¡nh kho├í cß╗ºa quan hß╗ç.
+  [Y=257] *D. Tß║Ñt cß║ú c├íc ├╜ tr├¬n.
+  [Y=233] C├óu 62 (Mß╗Öt ─æ├íp ├ín)
+  [Y=215] C├óu 162: Vß╗¢i phiß║┐u giao h├áng tr├¬n ta t├¼m ─æ╞░ß╗úc nhß╗»ng thß╗▒c thß╗â n├áo?
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 79/120
+
+=== Page 80 | Img: p80_img_p79_1_1044x588.png | Dim: 1044x588 | Y: 1421.875 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=434] *A. DM_KHACH, DM_HANG.
+  [Y=416] B. MD_KHACH, DM_HANG, PHIEU_GIAO_HANG.
+  [Y=395] C. Kh├┤ng c├│ ─æ├íp ├ín ─æ├║ng.
+  [Y=374] D. PHIEU_GIAO_HANG, DM_KHACH.
+  [Y=347] C├óu 63 (Mß╗Öt ─æ├íp ├ín)
+  [Y=329] C├óu 163: Cho l╞░ß╗úc ─æß╗ô ER nh╞░ tr├¬n, c├íc quan hß╗ç sinh ra tß║íi b╞░ß╗¢c chuyß╗ân ─æß╗òi thß╗⌐ nhß║Ñt tß╗½ m├┤ h├¼nh ER
+  [Y=311] sang m├┤ h├¼nh quan hß╗ç l├á:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 80/120
+
+=== Page 81 | Img: p81_img_p80_1_685x645.png | Dim: 685x645 | Y: 2134.375 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=263] *A. B├íc s─⌐, Chuy├¬n khoa, Bß╗çnh nh├ón.
+  [Y=245] B. B├íc s─⌐, Chuy├¬n khoa, Bß╗çnh nh├ón, Liß╗çu ph├íp ─æiß╗üu trß╗ï.
+  [Y=224] C. Bß╗çnh nh├ón, B├íc S─⌐, Liß╗çu ph├íp ─æiß╗üu trß╗ï.
+  [Y=203] D. Tß║Ñt cß║ú ─æß╗üu ─æ├║ng.
+  [Y=176] C├óu 64 (Mß╗Öt ─æ├íp ├ín)
+  [Y=158] C├óu 164: Cho l╞░ß╗úc ─æß╗ô ER nh╞░ tr├¬n, c├íc quan hß╗ç sinh ra sau khi thß╗▒c hiß╗çn bß║úy b╞░ß╗¢c chuyß╗ân ─æß╗òi tß╗½
+  [Y=140] m├┤ h├¼nh ER sang m├┤ h├¼nh quan hß╗ç l├á:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 81/120
+
+=== Page 82 | Img: p82_img_p81_1_685x645.png | Dim: 685x645 | Y: 2134.375 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=263] A. B├íc s─⌐, Chuy├¬n khoa, Bß╗çnh nh├ón.
+  [Y=242] *B. B├íc s─⌐, Chuy├¬n khoa, Bß╗çnh nh├ón, Bß║úng theo d├╡i ─æiß╗üu trß╗ï.
+  [Y=224] C. Bß╗çnh nh├ón, B├íc S─⌐, Liß╗çu ph├íp ─æiß╗üu trß╗ï.
+  [Y=203] D. Tß║Ñt cß║ú ─æß╗üu ─æ├║ng.
+  [Y=176] C├óu 65 (Mß╗Öt ─æ├íp ├ín)
+  [Y=158] C├óu 165: Cho l╞░ß╗úc ─æß╗ô ER nh╞░ tr├¬n, c├íc lß╗¢p ─æß╗æi t╞░ß╗úng sinh ra sau khi thß╗▒c hiß╗çn chuyß╗ân ─æß╗òi tß╗½ m├┤
+  [Y=140] h├¼nh ER sang m├┤ h├¼nh h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng l├á:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 82/120
+
+=== Page 83 | Img: p83_img_p82_1_685x645.png | Dim: 685x645 | Y: 2134.375 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=263] A. Lß╗¢p ─æß╗æi t╞░ß╗úng B├íc s─⌐, Lß╗¢p ─æß╗æi t╞░ß╗úng Chuy├¬n khoa, Lß╗¢p ─æß╗æi t╞░ß╗úng Bß╗çnh nh├ón.
+  [Y=242] *B. Lß╗¢p ─æß╗æi t╞░ß╗úng B├íc s─⌐, Lß╗¢p ─æß╗æi t╞░ß╗úng Chuy├¬n khoa, Lß╗¢p ─æß╗æi t╞░ß╗úng Bß╗çnh nh├ón, Lß╗¢p ─æß╗æi t╞░ß╗úng
+  [Y=224] Bß║úng theo d├╡i ─æiß╗üu trß╗ï.
+  [Y=206] C. Lß╗¢p Bß╗çnh nh├ón, Lß╗¢p B├íc S─⌐, Lß╗¢p Liß╗çu ph├íp ─æiß╗üu trß╗ï.
+  [Y=185] D. Tß║Ñt cß║ú ─æß╗üu sai.
+  [Y=158] C├óu 66 (Mß╗Öt ─æ├íp ├ín)
+  [Y=140] C├óu 166: Cho l╞░ß╗úc ─æß╗ô ER nh╞░ tr├¬n, c├íc lß╗¢p ─æß╗æi t╞░ß╗úng sinh ra sau khi thß╗▒c hiß╗çn chuyß╗ân ─æß╗òi tß╗½ m├┤
+  [Y=122] h├¼nh ER sang m├┤ h├¼nh h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 83/120
+
+=== Page 84 | Img: p84_img_p83_1_685x645.png | Dim: 685x645 | Y: 2134.375 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=263] A. Lß╗¢p ─æß╗æi t╞░ß╗úng B├íc s─⌐, Lß╗¢p ─æß╗æi t╞░ß╗úng Chuy├¬n khoa, Lß╗¢p ─æß╗æi t╞░ß╗úng Bß╗çnh nh├ón.
+  [Y=242] *B. Lß╗¢p ─æß╗æi t╞░ß╗úng B├íc s─⌐, Lß╗¢p ─æß╗æi t╞░ß╗úng Chuy├¬n khoa, Lß╗¢p ─æß╗æi t╞░ß╗úng Bß╗çnh nh├ón, Lß╗¢p ─æß╗æi t╞░ß╗úng
+  [Y=224] Bß║úng theo d├╡i ─æiß╗üu trß╗ï.
+  [Y=206] C. Lß╗¢p Bß╗çnh nh├ón, Lß╗¢p B├íc S─⌐, Lß╗¢p Liß╗çu ph├íp ─æiß╗üu trß╗ï.
+  [Y=185] D. Tß║Ñt cß║ú ─æß╗üu sai.
+  [Y=158] C├óu 67 (Mß╗Öt ─æ├íp ├ín)
+  [Y=140] C├óu 167: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n, l╞░ß╗úc ─æß╗ô quan hß╗ç kß║┐t quß║ú sau khi thß╗▒c hiß╗çn chuyß╗ân ─æß╗òi tß╗½ ER sang l├á:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 84/120
+
+=== Page 85 | Img: p85_img_p84_1_685x645.png | Dim: 685x645 | Y: 2134.375 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=263] *A. B├íc S─⌐(M├ú bs, Hß╗ì ─æ├¬m, T├¬n, Sß╗æ ─æt, ─Éß╗ïa chß╗ë, m├ú ck), Bß╗çnh nh├ón(M├ú bn, Hß╗ì ─æ├¬m, t├¬n, ─æß╗ïa chß╗ë,
+  [Y=245] B├íc s─⌐ theo d├╡i), Chuy├¬n khoa(m├ú ck, T├¬n ck), Bß║úng ─æiß╗üu trß╗ï (m├ú bn, m├ú bs, ng├áy ─æt, liß╗çu ph├íp).
+  [Y=227] B. B├íc S─⌐(M├ú bs, Hß╗ì ─æ├¬m, T├¬n, Sß╗æ ─æt, ─Éß╗ïa chß╗ë), Bß╗çnh nh├ón(M├ú bn, Hß╗ì ─æ├¬m, t├¬n, ─æß╗ïa chß╗ë), Chuy├¬n
+  [Y=209] khoa(m├ú ck, T├¬n ck), Bß║úng ─æiß╗üu trß╗ï (m├ú bn, m├ú bs, ng├áy ─æt, liß╗çu ph├íp).
+  [Y=188] C. B├íc S─⌐(M├ú bs, Hß╗ì ─æ├¬m, T├¬n, Sß╗æ ─æt, ─Éß╗ïa chß╗ë, m├ú ck), Bß╗çnh nh├ón(M├ú bn, Hß╗ì ─æ├¬m, t├¬n, ─æß╗ïa chß╗ë),
+  [Y=170] Chuy├¬n khoa(m├ú ck, T├¬n ck), Bß║úng ─æiß╗üu trß╗ï (m├ú bn, m├ú bs, ng├áy ─æt, liß╗çu ph├íp).
+  [Y=149] D. Kh├┤ng c├│ ph╞░╞íng ├ín ─æ├║ng.
+  [Y=122] C├óu 68 (Mß╗Öt ─æ├íp ├ín)
+  [Y=104] C├óu 168: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n, kß║┐t quß║ú sau khi thß╗▒c hiß╗çn chuyß╗ân ─æß╗òi tß╗½ ER sang quan hß╗ç l├á: B├íc
+  [Y=86] S─⌐(M├ú bs, Hß╗ì ─æ├¬m, T├¬n, Sß╗æ ─æt, ─Éß╗ïa chß╗ë, m├ú ck), Bß╗çnh nh├ón(M├ú bn, Hß╗ì ─æ├¬m, t├¬n, ─æß╗ïa chß╗ë, B├íc s─⌐ theo
+  [Y=68] d├╡i), Chuy├¬n khoa(m├ú ck, T├¬n ck), Bß║úng ─æiß╗üu trß╗ï (m├ú bn, m├ú bs, ng├áy ─æt, liß╗çu ph├íp). Quan hß╗ç Bß║úng
+  [Y=50] ─æiß╗üu trß╗ï sß║╜ ─æ╞░ß╗úc ph├ít sinh tß║íi b╞░ß╗¢c chuyß╗ân ─æß╗òi thß╗⌐:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 85/120
+
+=== Page 86 | Img: p86_img_p85_1_685x645.png | Dim: 685x645 | Y: 2134.375 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=263] *A. 5.
+  [Y=245] B. 6.
+  [Y=224] C. 7.
+  [Y=203] D. 8.
+  [Y=176] C├óu 69 (Mß╗Öt ─æ├íp ├ín)
+  [Y=158] C├óu 169: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n, thuß╗Öc t├¡nh m├ú ck ─æ╞░ß╗úc th├¬m v├áo quan hß╗ç B├íc S─⌐ tß║íi b╞░ß╗¢c chuyß╗ân
+  [Y=140] ─æß╗òi thß╗⌐:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 86/120
+
+=== Page 87 | Img: p87_img_p86_1_685x645.png | Dim: 685x645 | Y: 2134.375 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=263] *A. 4.
+  [Y=245] B. 5.
+  [Y=224] C. 6.
+  [Y=203] D. 7.
+  [Y=176] C├óu 70 (Mß╗Öt ─æ├íp ├ín)
+  [Y=158] C├óu 170: Cho l╞░ß╗úc ─æß╗ô ER tr├¬n, thuß╗Öc t├¡nh B├íc s─⌐ theo d├╡i ─æ╞░ß╗úc th├¬m v├áo quan hß╗ç Bß╗çnh nh├ón tß║íi
+  [Y=140] b╞░ß╗¢c chuyß╗ân ─æß╗òi thß╗⌐:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 87/120
+
+=== Page 88 | Img: p88_img_p87_1_685x645.png | Dim: 685x645 | Y: 2134.375 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=263] *A. 4.
+  [Y=245] B. 5.
+  [Y=224] C. 6.
+  [Y=203] D. 8.
+  [Y=176] C├óu 71 (Mß╗Öt ─æ├íp ├ín)
+  [Y=158] C├óu 171: Ng├┤n ngß╗» DDL l├á:
+  [Y=137] *A. Ng├┤n ngß╗» ─æß╗ïnh ngh─⌐a dß╗» liß╗çu.
+  [Y=119] B. Ng├┤n ngß╗» truy vß║Ñn dß╗» liß╗çu.
+  [Y=98] C. Ng├┤n ngß╗» ─æß╗ïnh ngh─⌐a cß║Ñu tr├║c.
+  [Y=77] D. Tß║Ñt cß║ú c├íc ph╞░╞íng ├ín ─æß╗üu ─æ├║ng.
+  [Y=50] C├óu 72 (Mß╗Öt ─æ├íp ├ín)
+  [Y=32] C├óu 172: Mß╗Öt lß╗¢p mß╗¢i c├│ thß╗â ─æ╞░ß╗úc ─æß╗ïnh ngh─⌐a bß║▒ng lß╗çnh:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 88/120
+
+=== Page 91 | Img: p91_img_p90_1_532x588.png | Dim: 532x588 | Y: 2643.75 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] B. Tß║¡p hß╗úp c├íc lß╗¢p trong l╞░ß╗úc ─æß╗ô h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng.
+  [Y=729] C. Tß║¡p hß╗úp c├íc ─æß╗æi t╞░ß╗úng ─æß╗Öc lß║¡p trong l╞░ß╗úc ─æß╗ô h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng.
+  [Y=708] *D. Mß╗Öt tß║¡p hß╗úp c├íc thß╗â hiß╗çn thuß╗Öc lß╗¢p c╞í sß╗ƒ hay mß╗Öt tß║¡p hß╗úp c├íc thß╗â hiß╗çn thuß╗Öc c├íc lß╗¢p trong ─æß╗ô
+  [Y=690] thß╗ï truy vß║Ñn.
+  [Y=666] C├óu 83 (Mß╗Öt ─æ├íp ├ín)
+  [Y=648] C├óu 183: Cho c├íc lß╗¢p ─æß╗æi t╞░ß╗úng trong l╞░ß╗úc ─æß╗ô h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng nh╞░ sau:
+  [Y=627] SELECT s.number FROM s IN Software
+  [Y=606] Kß║┐t quß║ú cß╗ºa c├óu lß╗çnh truy vß║Ñn n├áy l├á:
+  [Y=141] *A. Trß║ú vß╗ü mß╗Öt tß║¡p hß╗úp c├íc sß╗æ nguy├¬n l├á thß╗â hiß╗çn cß╗ºa thuß╗Öc t├¡nh m├ú sß╗æ cß╗ºa c├íc ─æß╗æi t╞░ß╗úng phß║ºn
+  [Y=123] mß╗üm s.
+  [Y=105] B. Trß║ú vß╗ü m├ú sß╗æ cß╗ºa ─æß╗æi t╞░ß╗úng s.
+  [Y=84] C. Trß║ú vß╗ü thuß╗Öc t├¡nh m├ú sß╗æ cß╗ºa lß╗¢p phß║ºn mß╗üm.
+  [Y=63] D. Trß║ú vß╗ü thuß╗Öc t├¡nh m├ú sß╗æ cß╗ºa ─æß╗æi t╞░ß╗úng s.
+  [Y=36] C├óu 84 (Mß╗Öt ─æ├íp ├ín)
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 91/120
+
+=== Page 92 | Img: p92_img_p91_1_526x587.png | Dim: 526x587 | Y: 2390.625 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] C├óu 184: Cho c├íc lß╗¢p ─æß╗æi t╞░ß╗úng trong l╞░ß╗úc ─æß╗ô h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng nh╞░ tr├¬n.
+  [Y=729] SELECT p
+  [Y=708] FROM p IN s.team, s IN Software
+  [Y=687] WHERE s.number = 111
+  [Y=666] Kß║┐t quß║ú cß╗ºa c├óu lß╗çnh truy vß║Ñn l├á:
+  [Y=202] A. Trß║ú vß╗ü mß╗Öt tß║¡p hß╗úp c├íc sß╗æ nguy├¬n l├á thß╗â hiß╗çn cß╗ºa thuß╗Öc t├¡nh m├ú sß╗æ cß╗ºa c├íc ─æß╗æi t╞░ß╗úng phß║ºn
+  [Y=184] mß╗üm s.
+  [Y=163] *B. Trß║ú vß╗ü tß║¡p hß╗úp c├íc ─æß╗æi t╞░ß╗úng p (ng╞░ß╗¥i lß║¡p tr├¼nh) tham gia trong phß║ºn mß╗üm c├│ m├ú sß╗æ l├á 111.
+  [Y=145] C. Trß║ú vß╗ü tß║¡p hß╗úp c├íc ─æß╗æi t╞░ß╗úng p c├│ thuß╗Öc t├¡nh team cß╗ºa ─æß╗æi t╞░ß╗úng s.
+  [Y=124] D. Trß║ú vß╗ü thuß╗Öc t├¡nh m├ú sß╗æ cß╗ºa ─æß╗æi t╞░ß╗úng s.
+  [Y=97] C├óu 85 (Mß╗Öt ─æ├íp ├ín)
+  [Y=79] C├óu 185: ─Éß╗â truy cß║¡p ─æß║┐n c├íc th├ánh phß║ºn dß╗» liß╗çu cß╗ºa mß╗Öt ─æß╗æi t╞░ß╗úng trong CSDL h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=61] phß║úi th├┤ng qua:
+  [Y=40] *A. Biß╗âu thß╗⌐c ─æ╞░ß╗¥ng dß║½n.
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 92/120
+
+=== Page 96 | Img: p96_img_p95_1_527x590.png | Dim: 527x590 | Y: 1962.5 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=305] *A. SELECT g.name, g.phone_no, g.manager.name FROM g In Group;
+  [Y=287] B. SELECT g.name, g.phone_no, manager.name FROM g In Group;
+  [Y=266] C. SELECT g.name, g.phone_no, g.manager.name FROM g In Programer.
+  [Y=245] D. Tß║Ñt cß║ú ─æß╗üu sai.
+  [Y=218] C├óu 99 (Mß╗Öt ─æ├íp ├ín)
+  [Y=200] C├óu 199: Cho c├íc lß╗¢p nh╞░ tr├¬n, h├úy cho biß║┐t c├óu lß╗çnh truy vß║Ñn sau:
+  [Y=179] SELECT g.name, g.phone_no, g.manager.name
+  [Y=158] FROM g In Group;
+  [Y=137] Sai ß╗ƒ ─æ├óu:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 96/120
+
+=== Page 97 | Img: p97_img_p96_1_530x588.png | Dim: 530x588 | Y: 1956.25 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=306] A. g.manager.name
+  [Y=285] B. g in Group
+  [Y=264] C. g.phone_no
+  [Y=243] *D. C├óu lß╗çnh truy vß║Ñn ─æ├║ng kh├┤ng sai.
+  [Y=219] C├óu 100 (Mß╗Öt ─æ├íp ├ín)
+  [Y=201] C├óu 200: Cho c├íc lß╗¢p nh╞░ tr├¬n, h├úy cho biß║┐t c├óu lß╗çnh truy vß║Ñn sau:
+  [Y=180] SELECT p.name, p.group.name, p.phone_no
+  [Y=159] FROM p IN Group
+  [Y=138] WHERE p.floor = 2;
+  [Y=117] Sai ß╗ƒ:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 97/120
+
+=== Page 98 | Img: p98_img_p97_1_528x588.png | Dim: 528x588 | Y: 1956.25 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=306] A. g.manager.name
+  [Y=285] *B. p IN Group
+  [Y=267] C. g.phone_no
+  [Y=246] D. C├óu lß╗çnh truy vß║Ñn ─æ├║ng kh├┤ng sai.
+  [Y=219] C├óu 101 (Mß╗Öt ─æ├íp ├ín)
+  [Y=201] C├óu 201: Cho c├íc lß╗¢p nh╞░ tr├¬n: C├óu truy vß║Ñn ─æß╗â hiß╗ân thß╗ï t├¬n, sß╗æ ─æiß╗çn thoß║íi v├á t├¬n nh├│m cß╗ºa nhß╗»ng
+  [Y=183] nh├á lß║¡p tr├¼nh l├ám viß╗çc ß╗ƒ tß║ºng 2 l├á:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 98/120
+
+=== Page 99 | Img: p99_img_p98_1_522x587.png | Dim: 522x587 | Y: 1953.125 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=307] *A. SELECT p.name, p.group.name, p.phone_no FROM p IN Programmer WHERE p.floor = 2;
+  [Y=289] B. SELECT p.name, group.name, p.phone_no FROM p IN Programmer WHERE p.floor = 2;
+  [Y=268] C. SELECT p.name, programmer.group.name, p.phone_no FROM p IN Group WHERE p.floor = 2;
+  [Y=247] D. Tß║Ñt cß║ú ─æß╗üu sai.
+  [Y=220] C├óu 102 (Mß╗Öt ─æ├íp ├ín)
+  [Y=202] C├óu 202: Cho c├íc lß╗¢p nh╞░ tr├¬n, h├úy cho biß║┐t c├óu lß╗çnh truy vß║Ñn sau:
+  [Y=181] SELECT p.name, group.name, p.phone_no
+  [Y=160] FROM p IN Programmer
+  [Y=139] WHERE p.floor = 2;
+  [Y=118] Sai ß╗ƒ:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 99/120
+
+=== Page 100 | Img: p100_img_p99_1_522x587.png | Dim: 522x587 | Y: 1953.125 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=307] *A. group.name
+  [Y=289] B. p IN Group
+  [Y=268] C. g.phone_no
+  [Y=247] D. C├óu lß╗çnh truy vß║Ñn ─æ├║ng kh├┤ng sai.
+  [Y=220] C├óu 103 (Mß╗Öt ─æ├íp ├ín)
+  [Y=202] C├óu 203: Cho c├íc lß╗¢p nh╞░ tr├¬n: C├óu truy vß║Ñn liß╗çt k├¬ t├¬n, sß╗æ ─æiß╗çn thoß║íi cß╗ºa c├íc nh├á lß║¡p tr├¼nh c├│ m├ú
+  [Y=184] sß╗æ lß╗¢n h╞ín 111 v├á thuß╗Öc nh├│m ph├ón t├¡ch:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 100/120
+
+=== Page 101 | Img: p101_img_p100_1_523x587.png | Dim: 523x587 | Y: 1953.125 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=307] *A. SELECT p.name, p.phone_no FROM p IN Programmer; WHERE (p.group.name = ΓÇÿAnalysis╩╝)
+  [Y=289] AND (p.number > 111);
+  [Y=271] B. SELECT p.name, p.phone_no FROM p IN Programmer; WHERE (p.name = ΓÇÿAnalysis╩╝) AND
+  [Y=253] (p.number > 111);
+  [Y=232] C. SELECT p.name, p.phone_no FROM p IN Programmer; WHERE (p.name = ΓÇÿAnalysis╩╝) AND
+  [Y=214] (p.group > 111);
+  [Y=193] D. Tß║Ñt cß║ú ─æß╗üu sai.
+  [Y=166] C├óu 104 (Mß╗Öt ─æ├íp ├ín)
+  [Y=148] C├óu 204: Cho c├íc lß╗¢p nh╞░ tr├¬n, cho c├óu lß╗çnh truy vß║Ñn:
+  [Y=127] SELECT p.name, p.phone_no
+  [Y=106] FROM p IN Programmer;
+  [Y=85] WHERE (p.group.name = ΓÇÿAnalysis╩╝)
+  [Y=64] AND (p.number > 111);
+  [Y=43] C├óu lß╗çnh sai ß╗ƒ:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 101/120
+
+=== Page 102 | Img: p102_img_p101_1_522x589.png | Dim: 522x589 | Y: 1959.375 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=305] A. Sai tß║íi p.name;
+  [Y=284] B. Sai ß╗ƒ p IN Programmer;
+  [Y=263] C. Sai ß╗ƒ p.phone_no
+  [Y=242] *D. Tß║Ñt cß║ú ─æß╗üu sai.
+  [Y=218] C├óu 105 (Mß╗Öt ─æ├íp ├ín)
+  [Y=200] C├óu 205: Trong truy vß║Ñn OQL cho ph├⌐p truy vß║Ñn tß╗æi ─æa:
+  [Y=179] A. 1 lß╗¢p ─æß╗æi t╞░ß╗úng
+  [Y=158] B. 2 lß╗¢p ─æß╗æi t╞░ß╗úng
+  [Y=137] C. 3 lß╗¢p ─æß╗æi t╞░ß╗úng
+  [Y=116] *D. Nhiß╗üu lß╗¢p ─æß╗æi t╞░ß╗úng t├╣y theo sß╗▒ ph├ón cß║Ñp lß╗¢p.
+  [Y=92] C├óu 106 (Mß╗Öt ─æ├íp ├ín)
+  [Y=74] C├óu 206: Cho c├íc lß╗¢p ─æß╗æi t╞░ß╗úng nh╞░ tr├¬n. ─Éß╗â hiß╗ân thß╗ï m├ú sß╗æ, t├¬n nh├│m cß╗ºa c├íc nh├á lß║¡p tr├¼nh tham
+  [Y=56] gia trong dß╗▒ ├ín phß║ºn mß╗üm sß╗æ 101 v├á vai tr├▓ cß╗ºa hß╗ì trong dß╗▒ ├ín ─æ├│ ta chß╗ìn c├óu lß╗çnh:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 102/120
+
+=== Page 103 | Img: p103_img_p102_1_520x587.png | Dim: 520x587 | Y: 1953.125 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=307] *A. SELECT p.number, p.name, p.group.name, p.role(p, s) FROM p IN Programmer, s IN Software
+  [Y=289] WHERE (s.number = 101) AND (s IN p.works_on);
+  [Y=271] B. SELECT p.number, p.name, p.group.name, p.role(p, s) FROM p IN Programmer, s IN Software
+  [Y=253] WHERE (p.number = 101) AND (s IN p.works_on);
+  [Y=232] C. SELECT p.number, p.name, p.group, p.role(p, s) FROM p IN Programmer, s IN Software WHERE
+  [Y=214] (s.number = 101) AND (s IN p.works_on);
+  [Y=193] D. SELECT p.number, p.name, p.group.name, role(p, s) FROM p IN Programmer, s IN Software
+  [Y=175] WHERE (s.number = 101) AND (s IN p.works_on);
+  [Y=148] C├óu 107 (Mß╗Öt ─æ├íp ├ín)
+  [Y=130] C├óu 207: Cho c├íc lß╗¢p ─æß╗æi t╞░ß╗úng nh╞░ tr├¬n. V├á c├óu lß╗çnh OQL nh╞░ sau:
+  [Y=109] SELECT p.number, p.name, p.group, p.role(p, s)
+  [Y=88] FROM p IN Programmer, s
+  [Y=67] IN Software
+  [Y=46] WHERE (s.number = 101)
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 103/120
+
+=== Page 104 | Img: p104_img_p103_1_529x589.png | Dim: 529x589 | Y: 2134.375 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] AND (s IN p.works_on);
+  [Y=729] c├óu lß╗çnh sai ß╗ƒ:
+  [Y=263] A. C├óu lß╗çnh kh├┤ng sai
+  [Y=242] *B. Sai tß║íi p.group
+  [Y=224] C. Sai tß║íi p IN Programmer
+  [Y=203] D. Sai tß║íi s IN Software.
+  [Y=176] C├óu 108 (Mß╗Öt ─æ├íp ├ín)
+  [Y=158] C├óu 208: Cho c├íc lß╗¢p ─æß╗æi t╞░ß╗úng nh╞░ tr├¬n. V├á c├óu lß╗çnh OQL nh╞░ sau:
+  [Y=137] SELECT p.number, p.name, p.group, p.role(p, s)
+  [Y=116] FROM p IN Programmer, s
+  [Y=95] IN Software
+  [Y=74] WHERE (s.number = 101)
+  [Y=53] AND (s IN p.works_on);
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 104/120
+
+=== Page 105 | Img: p105_img_p104_1_522x582.png | Dim: 522x582 | Y: 2100 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] C├óu lß╗çnh n├áy sß║╜ hiß╗ân thß╗ï m├ú sß╗æ, t├¬n, t├¬n nh├│m c├íc nh├á lß║¡p tr├¼nh tham gia trong dß╗▒ ├ín phß║ºn mß╗üm
+  [Y=732] sß╗æ 101 v├á vai tr├▓ cß╗ºa hß╗ì trong dß╗▒ ├ín. Tuy nhi├¬n c├óu lß╗çnh n├áy bß╗ï lß╗ùi tß║íi p.group cß║ºn sß╗¡a lß║íi l├á:
+  [Y=272] A. C├óu lß╗çnh kh├┤ng sai
+  [Y=251] *B. p.group.name
+  [Y=233] C. p IN Software
+  [Y=212] D. s IN Programmer.
+  [Y=185] C├óu 109 (Mß╗Öt ─æ├íp ├ín)
+  [Y=167] C├óu 209: Cho c├íc lß╗¢p ─æß╗æi t╞░ß╗úng nh╞░ tr├¬n. V├á c├óu lß╗çnh OQL nh╞░ sau:
+  [Y=146] SELECT p.name, p.phone_no, p.group.name
+  [Y=125] FROM p IN Programmer, s
+  [Y=104] IN Software
+  [Y=83] WHERE (p.number = 111)
+  [Y=62] AND NOT(s IN p.works_on);
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 105/120
+
+=== Page 106 | Img: p106_img_p105_1_522x589.png | Dim: 522x589 | Y: 2121.875 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] C├óu lß╗çnh n├áy sß║╜ hiß╗ân thß╗ï t├¬n, sß╗æ ─æiß╗çn thoß║íi, t├¬n nh├│m cß╗ºa c├íc nh├á lß║¡p tr├¼nh kh├┤ng l├ám viß╗çc ß╗ƒ dß╗▒ ├ín
+  [Y=732] phß║ºn mß╗üm sß╗æ 111. Tuy nhi├¬n c├óu lß╗çnh n├áy bß╗ï lß╗ùi tß║íi:
+  [Y=266] A. Tß║Ñt cß║ú c├íc ph╞░╞íng ├ín
+  [Y=245] *B. p.number = 111
+  [Y=227] C. s IN p.work_on
+  [Y=206] D. s IN Software.
+  [Y=179] C├óu 110 (Mß╗Öt ─æ├íp ├ín)
+  [Y=161] C├óu 210: Cho c├íc lß╗¢p ─æß╗æi t╞░ß╗úng nh╞░ tr├¬n. V├á c├óu lß╗çnh OQL nh╞░ sau:
+  [Y=140] SELECT p.name, p.phone_no, p.group.name
+  [Y=119] FROM p IN Programmer, s IN Software
+  [Y=98] WHERE (p.number = 111)
+  [Y=77] AND NOT(s IN p.works_on);
+  [Y=56] C├óu lß╗çnh n├áy sß║╜ hiß╗ân thß╗ï t├¬n, sß╗æ ─æiß╗çn thoß║íi, t├¬n nh├│m cß╗ºa c├íc nh├á lß║¡p tr├¼nh kh├┤ng l├ám viß╗çc ß╗ƒ dß╗▒ ├ín
+  [Y=38] phß║ºn mß╗üm sß╗æ 111. Tuy nhi├¬n c├óu lß╗çnh n├áy bß╗ï lß╗ùi tß║íi ─æiß╗üu kiß╗çn Where cß║ºn sß╗¡a lß║íi l├á:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 106/120
+
+=== Page 107 | Img: p107_img_p106_1_525x587.png | Dim: 525x587 | Y: 1953.125 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=307] A. Kh├┤ng c├│ ph╞░╞íng ├ín ─æ├║ng
+  [Y=286] *B. s.number = 111
+  [Y=268] C. s IN s.work_on
+  [Y=247] D. s IN Group.
+  [Y=220] C├óu 111 (Mß╗Öt ─æ├íp ├ín)
+  [Y=202] C├óu 211: Cho c├íc lß╗¢p ─æß╗æi t╞░ß╗úng nh╞░ tr├¬n. ─Éß╗â hiß╗ân thß╗ï t├¬n, sß╗æ ─æiß╗çn thoß║íi, t├¬n nh├│m, cß╗ºa c├íc nh├á lß║¡p
+  [Y=184] tr├¼nh kh├┤ng l├ám viß╗çc ß╗ƒ dß╗▒ ├ín phß║ºn mß╗üm sß╗æ 111. Ta chß╗ìn ph╞░╞íng ├ín n├áo trong c├íc ph╞░╞íng ├ín sau:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 107/120
+
+=== Page 108 | Img: p108_img_p107_1_528x585.png | Dim: 528x585 | Y: 1946.875 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=308] *A. SELECT p.name, p.phone_no, p.group.name FROM p IN Programmer, s IN Software WHERE
+  [Y=290] (s.number = 111) AND NOT(s IN p.works_on);
+  [Y=272] B. SELECT p.name, p.phone_no, p.group.name FROM p IN Programmer, s IN Software WHERE
+  [Y=254] (p.number = 111) AND NOT(s IN p.works_on);
+  [Y=233] C. SELECT p.name, p.phone_no, s.group.name FROM p IN Programmer, s IN Software WHERE
+  [Y=215] (p.number = 111) AND NOT(s IN p.works_on);
+  [Y=194] D. SELECT p.name, p.phone_no, p.group.name FROM p IN Programmer, s IN Software WHERE
+  [Y=176] (p.number = 111) AND NOT(s IN s.works_on);
+  [Y=149] C├óu 112 (Mß╗Öt ─æ├íp ├ín)
+  [Y=131] C├óu 212: Cho c├íc lß╗¢p ─æß╗æi t╞░ß╗úng nh╞░ tr├¬n. Liß╗çt k├¬ m├ú sß╗æ, t├¬n, kinh ph├¡ cß╗ºa c├íc dß╗▒ ├ín phß║ºn mß╗üm sau
+  [Y=113] n─âm 1997 do nh├á lß║¡p tr├¼nh c├│ m├ú sß╗æ 111 quß║ún l├╜. Ta chß╗ìn ph╞░╞íng ├ín n├áo trong c├íc ph╞░╞íng ├ín sau:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 108/120
+
+=== Page 109 | Img: p109_img_p108_1_523x586.png | Dim: 523x586 | Y: 1950 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=308] *A. SELECT s.number, s.name, s.budget FROM s IN Software, p IN Programmer WHERE
+  [Y=290] (p.number = 111) AND (p IN s.team) AND (role(p,s) = ΓÇÿManage╩╝) AND (year(s.date) >1997);
+  [Y=272] B. SELECT p.number, s.name, s.budget FROM s IN Software, p IN Programmer WHERE (p.number
+  [Y=254] = 111) AND (p IN s.team) AND (role(p,s) = ΓÇÿManage╩╝) AND (year(s.date) >1997);
+  [Y=233] C. SELECT s.number, p.name, s.budget FROM s IN Software, p IN Programmer WHERE (p.number
+  [Y=215] = 111) AND (p IN s.team) AND (role(p,s) = ΓÇÿManage╩╝) AND (year(s.date) >1997);
+  [Y=194] D. SELECT s.number, s.name, p.budget FROM s IN Software, p IN Programmer WHERE (p.number
+  [Y=176] = 111) AND (p IN s.team) AND (role(p,s) = ΓÇÿManage╩╝) AND (year(s.date) >1997);
+  [Y=149] C├óu 113 (Mß╗Öt ─æ├íp ├ín)
+  [Y=131] C├óu 213: Cho c├íc lß╗¢p ─æß╗æi t╞░ß╗úng nh╞░ tr├¬n. Liß╗çt k├¬ m├ú sß╗æ, t├¬n, kinh ph├¡ cß╗ºa c├íc dß╗▒ ├ín phß║ºn mß╗üm sau
+  [Y=113] n─âm 1997 do nh├á lß║¡p tr├¼nh c├│ m├ú sß╗æ 111 quß║ún l├╜. Ta c├│ c├óu lß╗çnh OQL sau:
+  [Y=95] SELECT s.number, s.name, s.budget
+  [Y=77] FROM s IN Software, p IN Programmer
+  [Y=59] WHERE (s.number = 111) AND (p IN s.team) AND (role(p,s) = ΓÇÿManage╩╝) AND (year(s.date) >1997);
+  [Y=41] Tuy nhi├¬n c├óu lß╗çnh tr├¬n bß╗ï lß╗ùi tß║íi:
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 109/120
+
+=== Page 116 | Img: p116_img_p115_1_915x647.png | Dim: 915x647 | Y: 1756.25 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=354] A. 1
+  [Y=333] B. 2
+  [Y=312] C. 3
+  [Y=291] *D. 4
+  [Y=267] C├óu 132 (Mß╗Öt ─æ├íp ├ín)
+  [Y=249] C├óu 232: Sß╗▒ d╞░ thß╗½a dß╗» liß╗çu l├á?
+  [Y=228] *A. Mß╗Öt dß╗» liß╗çu n├áo ─æ├│ ─æ╞░ß╗úc l╞░u trß╗» ─æi l╞░u trß╗» lß║íi ß╗ƒ nhiß╗üu n╞íi trong c├╣ng mß╗Öt CSDL.
+  [Y=210] B. L├á l╞░u trß╗» nhß╗»ng dß╗» liß╗çu kh├┤ng li├¬n quan g├¼ ─æß║┐n hß╗ç thß╗æng.
+  [Y=189] C. L├á c├íc file ─æ╞░ß╗úc tß║ío bß╗ƒi nhiß╗üu lß║¡p tr├¼nh vi├¬n kh├íc nhau n├¬n c├│ nhiß╗üu nß╗Öi dung bß╗ï lß║╖p lß║íi.
+  [Y=168] D. Tß║Ñt cß║ú c├íc ├╜ tr├¬n
+  [Y=141] C├óu 133 (Mß╗Öt ─æ├íp ├ín)
+  [Y=123] C├óu 233: Kiß║┐n tr├║c cß╗ºa mß╗Öt hß╗ç c╞í sß╗ƒ dß╗» liß╗çu gß╗ôm mß║Ñy mß╗⌐c?
+  [Y=102] *A. 3
+  [Y=84] B. 2
+  [Y=63] C. 1
+  [Y=42] D. 4
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 116/120
+
+=== Page 120 | Img: p120_img_p119_1_128x128.png | Dim: 128x128 | Y: 1465.625 ===
+  [Y=770] 10/8/26, 4:31 PM EduQuiz - C╞í sß╗ƒ dß╗» liß╗çu h╞░ß╗¢ng ─æß╗æi t╞░ß╗úng
+  [Y=750] D. Sß╗▒ phß╗Ñ thuß╗Öc
+  [Y=723] C├óu 151 (Mß╗Öt ─æ├íp ├ín)
+  [Y=705] C├óu 251: Inheritance. C├│ ngh─⌐a l├á?
+  [Y=684] *A. T├¡nh kß║┐ thß╗½a
+  [Y=666] B. T├¡nh ─æa h├¼nh
+  [Y=645] C. Sß╗▒ phß╗Ñ thuß╗Öc
+  [Y=624] D. T├¡nh ─æ├│ng g├│i
+  [Y=597] C├óu 152 (Mß╗Öt ─æ├íp ├ín)
+  [Y=579] C├óu 252: Hß╗ç c╞í sß╗ƒ dß╗» liß╗çu gß╗ôm c├│ mß║Ñy phß║ºn?
+  [Y=558] A. 1
+  [Y=537] B. 2
+  [Y=516] *C. 3
+  [Y=498] D. 4
+  [Y=447] EduQuiz - Nß╗ün tß║úng thi trß║»c nghiß╗çm online tß╗æt nhß║Ñt
+  [Y=17] https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188 120/120

@@ -1,0 +1,56 @@
+[
+  [
+    "984d5c6d20f3d6e9d69c10fe3026b547",
+    {
+      "filename": "image_1_1680x936.png",
+      "width": 1680,
+      "height": 936,
+      "firstPage": 27
+    }
+  ],
+  [
+    "472c7edd6b212b1f6e5e1ac4e4f0c5e8",
+    {
+      "filename": "image_2_445x384.png",
+      "width": 445,
+      "height": 384,
+      "firstPage": 34
+    }
+  ],
+  [
+    "9bc9e4ec5546487a163fc7f45664e00a",
+    {
+      "filename": "image_3_901x344.png",
+      "width": 901,
+      "height": 344,
+      "firstPage": 40
+    }
+  ],
+  [
+    "f5e44c945103427bf48faf0f3456746d",
+    {
+      "filename": "image_4_1446x1087.png",
+      "width": 1446,
+      "height": 1087,
+      "firstPage": 44
+    }
+  ],
+  [
+    "9fa0eae444e1a957aeb8a217495ae6fc",
+    {
+      "filename": "image_5_1598x984.png",
+      "width": 1598,
+      "height": 984,
+      "firstPage": 58
+    }
+  ],
+  [
+    "b570dcb28b8e0d681a81d7d709e154d6",
+    {
+      "filename": "image_6_128x128.png",
+      "width": 128,
+      "height": 128,
+      "firstPage": 81
+    }
+  ]
+]

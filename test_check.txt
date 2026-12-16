@@ -1,0 +1,2 @@
+Contains Danmaku:true
+Contains Cloud Broker:true

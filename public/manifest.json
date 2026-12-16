@@ -1,0 +1,16 @@
+{
+  "name": "Ôn Thi Cloud Computing",
+  "short_name": "Ôn Thi Cloud",
+  "description": "Website ôn tập và luyện thi trắc nghiệm Cloud Computing trực tuyến",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

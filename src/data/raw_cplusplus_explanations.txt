@@ -1,0 +1,236 @@
+Phần 1: Cơ bản về C++, Lớp & Đối tượng, Con trỏ (Câu 1 – Câu 45)
+Câu 1: Chọn a. Chỉ thị tiền xử lý #include dùng để nạp tệp tiêu đề (header/thư viện) iostream.h vào mã nguồn trước khi biên dịch.
+Câu 2: Chọn a. Chương trình C/C++ tiêu chuẩn chỉ có duy nhất 1 hàm main đóng vai trò điểm khởi đầu thực thi.
+Câu 3: Chọn c. Trong OOP, đối tượng (Object) là sự biểu diễn cụ thể một thực thể ngoài đời thực vào phần mềm.
+Câu 4: Chọn a. Lớp (Class) là khuôn mẫu (blueprint) định nghĩa trạng thái (thuộc tính) và hành vi (phương thức) cho các đối tượng.
+Câu 5: Chọn b. File .h (header file) chứa các khai báo, prototype của hàm và định nghĩa sẵn để hỗ trợ tái sử dụng mã nguồn.
+Câu 6: Chọn a. Cặp ngoặc nhọn {} được dùng để gom các câu lệnh thành một khối lệnh (block).
+Câu 7: Chọn b. Trên Windows/DOS, file mã nguồn sau khi biên dịch và liên kết tạo ra file thực thi có định dạng .exe.
+Câu 8: Chọn b. cin là đối tượng dòng nhập chuẩn (Standard Input Stream) trong C++.
+Câu 9: Chọn a. cout là đối tượng dòng xuất chuẩn (Standard Output Stream) trong C++.
+Câu 10: Chọn b. Lớp chỉ là mô hình/bản thiết kế trừu tượng; bản thân lớp không phải là thực thể vật lý trong thế giới thực.
+Câu 11: Chọn a. Cú pháp signed songuyen; tương đương với signed int songuyen; (mặc định bỏ chữ int vẫn hợp lệ).
+Câu 12: Chọn b. short mặc định là signed short (số nguyên có dấu 16-bit).
+Câu 13: Chọn a. Phương thức/hàm thành viên (member functions/methods) biểu diễn các hành vi, xử lý logic của lớp.
+Câu 14: Chọn b. Trong từ khóa class của C++, quyền truy cập mặc định cho mọi thành viên khai báo phía trên nhãn quyền đầu tiên là private.
+Câu 15: Chọn a. Biến ký tự đơn char phải dùng dấu nháy đơn 'A', dấu nháy kép "A" là chuỗi ký tự kết thúc bằng \0.
+Câu 16: Chọn c. signed char = -1782; thiếu tên biến định danh sau kiểu dữ liệu.
+Câu 17: Chọn d. Một lớp cơ sở có thể được kế thừa bởi vô số lớp dẫn xuất (lớp con).
+Câu 18: Chọn c. Tên định danh (identifier) không được chứa dấu chấm ., dấu chấm chỉ dùng để truy cập thành viên.
+Câu 19: Chọn d. Trình biên dịch C++ (đặc biệt Turbo C/Borland C/GCC) chấp nhận ký tự $ trong định danh; các đáp án khác sai do chứa từ khóa default, bắt đầu bằng số 2by2, hoặc chứa dấu chấm.
+Câu 20: Chọn d. C++ hỗ trợ đa kế thừa (Multiple Inheritance), một lớp con có thể kế thừa từ nhiều (về mặt lý thuyết là vô số) lớp cha.
+Câu 21: Chọn a. Tính đóng gói/đóng kín (Encapsulation) che giấu dữ liệu nội tại và chi tiết cài đặt của đối tượng.
+Câu 22: Chọn b. Tính kế thừa (Inheritance) cho phép lớp con tái sử dụng các thuộc tính và hành vi của lớp cha.
+Câu 23: Chọn c. Tính đa hình (Polymorphism) cho phép cùng một tên hàm nhưng xử lý các hành vi khác nhau ở các đối tượng/lớp khác nhau.
+Câu 24: Chọn b. Con trỏ (Pointer) là biến đặc biệt lưu địa chỉ ô nhớ của một biến khác.
+Câu 25: Chọn d. Biến tĩnh static trong phạm vi lớp hoặc file được cấp phát trên vùng nhớ tĩnh và chia sẻ như biến toàn cục của lớp đó.
+Câu 26: Chọn b. Toán tử & đặt trước tên biến dùng để lấy địa chỉ ô nhớ của biến đó.
+Câu 27: Chọn c. Lập trình hướng đối tượng (OOP) tổ chức mã nguồn xoay quanh các khái niệm Class và Object.
+Câu 28: Chọn a. Quyền riêng tư private chỉ cho phép các phương thức bên trong chính lớp đó truy cập.
+Câu 29: Chọn a. Trạng thái đối tượng được lưu trữ qua các thuộc tính / trường dữ liệu thành viên.
+Câu 30: Chọn b. Hành vi của đối tượng được định nghĩa thông qua các phương thức / hàm thành viên.
+Câu 31: Chọn e. Câu lệnh "LAUNCH! << endl; thiếu dấu đóng ngoặc kép kết thúc chuỗi nên lỗi cú pháp.
+Câu 32: Chọn e. Vòng lặp for (int i = 5; i >= 1; i++) là vòng lặp vô tận vì i tăng dần từ 5; để in đếm lùi cần dùng bước nhảy i--.
+Câu 33: Chọn b. Biến i chạy từ 1 đến 4; khi i=3 gặp lệnh continue bỏ qua lượt in, chuỗi in ra gồm 1, 2, 4 và cuối cùng là END.
+Câu 34: Chọn d. Cú pháp định nghĩa hàm ngoài lớp dùng toán tử phân giải phạm vi :: dạng Kieu Tên_Lớp::Tên_Hàm(tham_số).
+Câu 35: Chọn b. a = 5, ++a là tiền tố tăng a lên 1 đơn vị thành 6, lệnh in ra 6.
+Câu 36: Chọn b. a = 5, a++; tăng a lên 1 đơn vị thành 6, lệnh cout tiếp theo in ra 6.
+Câu 37: Chọn b. Hậu tố cout << a++; in giá trị ban đầu là 5 trước rồi mới tăng a lên 6.
+Câu 38: Chọn c. Tiền tố cout << ++a; tăng giá trị của a từ 5 lên 6 trước rồi mới in giá trị 6 ra màn hình.
+Câu 39: Chọn c. Độ dài chuỗi hoten là 38 ký tự, lệnh cout << ++l; tăng 38 thành 39 và in ra.
+Câu 40: Chọn b. Constructor quanly() gọi setLuong(100), sau đó tính phucap = 100 * 0.5 = 50 và in 50.
+Câu 41: Chọn b. Kế thừa cho phép một lớp tái sử dụng các thuộc tính và phương thức từ lớp cha.
+Câu 42: Chọn c. Con trỏ là biến lưu trữ địa chỉ ô nhớ.
+Câu 43: Chọn d. Ban đầu luong = 700, sau đó gọi tangLuong(10) làm lương thành 700 + 10 = 710.
+Câu 44: Chọn d. cout << p->luong; bị lỗi biên dịch vì thuộc tính luong thuộc phạm vi private.
+Câu 45: Chọn a. Hàm dựng (Constructor) được hệ thống tự động gọi tại thời điểm một thể hiện (đối tượng) của lớp được khởi tạo.
+
+Phần 2: Cấu trúc rẽ nhánh, Vòng lặp, Chuỗi & Mảng (Câu 46 – Câu 85)
+Câu 46: Chọn c. Biến thu = 1 không khớp với case 2 hay case 3, khối default sẽ chạy và in "Ngay nghi".
+Câu 47: Chọn a. Biến thu = 2 khớp case 2, in "Van, Toan" rồi gặp break.
+Câu 48: Chọn b. Biến thu = 3 khớp case 3, in "Hoa, Ly" rồi gặp break.
+Câu 49: Chọn a. Trong enum, phần tử đầu tiên DEN nhận chỉ số mặc định là 0, do đó khớp case 0 gán t = "Mau trang".
+Câu 50: Chọn d. Gán tường minh DEN = 3, do đó switch(color) chạy vào case 3 gán t = "Mau luc".
+Câu 51: Chọn a. Tổng các số nguyên từ 0 đến 9: 0 + 1 + 2 + ... + 9 = 45.
+Câu 52: Chọn e (hoặc b theo quy ước đề lỗi). Vòng lặp lấy cả i = 10, tổng từ 0 đến 10 là 55 (đề gốc in thiếu đáp án 55).
+Câu 53: Chọn c. Lỗi do câu lệnh viết end thay vì endl, đồng thời biến i khai báo cục bộ trong header for không tồn tại ở phạm vi ngoài.
+Câu 54: Chọn b. Lỗi do câu lệnh viết sai cú pháp cout << i << end; (thiếu chữ 'l' của endl).
+Câu 55: Chọn b. Vòng lặp do-while chạy thân vòng lặp trước một lần (i tăng từ 0 lên 1); điều kiện 1 == 0 sai nên dừng lại, in ra 1.
+Câu 56: Chọn d. Đoạn mã tuân thủ đầy đủ cú pháp hợp lệ của vòng lặp do-while.
+Câu 57: Chọn c. Đoạn mã không chứa câu lệnh xuất kết quả cout << s;, trình biên dịch/chấm trắc nghiệm báo lỗi thiếu câu lệnh in.
+Câu 58: Chọn a. Dòng 4 thiếu dấu ngoặc tròn bao quanh biểu thức điều kiện của câu lệnh if (if (i == 3)).
+Câu 59: Chọn c. Biến s được khai báo bên trong khối lệnh while, lệnh cout << s; bên ngoài phạm vi khối lệnh dẫn đến lỗi biên dịch.
+Câu 60: Chọn d. Khai báo double s = s + n; bên trong thân vòng lặp gây xung đột che khuất và sử dụng biến chưa khởi tạo.
+Câu 61: Chọn a. Thuật toán duyệt mảng tuần tự tìm phần tử có giá trị bằng tk = 51 và in ra chỉ số vị trí tìm thấy.
+Câu 62: Chọn b. Dòng 1 thiếu ký tự # trong #define, dòng 7 viết dấu gán = thay vì toán tử so sánh ==.
+Câu 63: Chọn a. Đếm số ký tự 'p' trong chuỗi (chữ "peter pan put a pepper into pen" có tổng cộng 7 chữ cái p).
+Câu 64: Chọn b. Đếm số ký tự 'd' trong chuỗi (gồm 6 ký tự 'd').
+Câu 65: Chọn a. Truyền địa chỉ &a vào hàm nhận con trỏ *a, toán tử giải tham chiếu *a in trực tiếp giá trị của biến là 10.
+Câu 66: Chọn c. Biểu thức ++*a tăng trực tiếp giá trị tại ô nhớ của biến từ 10 lên 11 trước khi in.
+Câu 67: Chọn b. Phép toán *(p++) trả về giá trị tại vị trí hiện tại a[1] = 2 trước khi con trỏ dời đi.
+Câu 68: Chọn b. Biểu thức ++*p tăng giá trị của a[1] từ 4 lên 5.
+Câu 69: Chọn c. Phép toán *++p tăng con trỏ từ a[1] lên phần tử kế tiếp a[2], sau đó lấy giá trị in ra là 6.
+Câu 70: Chọn d. Câu lệnh int x = 5 thiếu dấu chấm phẩy ; ở cuối dòng.
+Câu 71: Chọn d. Hàm indl(int *a) yêu cầu đối số là một con trỏ/địa chỉ, nhưng lời gọi hàm truyền trực tiếp biến nguyên indl(x) nên phát sinh lỗi.
+Câu 72: Chọn b. Hàm strcmp trả về 0 khi hai chuỗi giống nhau từng ký tự, do đó in "Same here".
+Câu 73: Chọn b. Chuỗi "Rome" không trùng với "Juliet" nên nhánh else được thực thi và in ra nội dung chuỗi str ("Rome").
+Câu 74: Chọn c. Biểu thức điều kiện viết nhầm phép gán strcmp(...) = 0 thay vì phép so sánh bằng == 0.
+Câu 75: Chọn c. Chuỗi nhập vào khớp chuỗi so sánh "Rome", điều kiện đúng nên in "Same here".
+Câu 76: Chọn d. Tiền tố ++i tăng i từ 10 lên 11, sau đó n = 11 % 5 = 1.
+Câu 77: Chọn c. Biến k được khai báo trong phạm vi thân vòng lặp for, biểu thức điều kiện bên ngoài không thể truy cập biến này.
+Câu 78: Chọn a. Theo định nghĩa kiểu dữ liệu trong giáo trình HUBT, mảng là cấu trúc dữ liệu lưu tập hợp hữu hạn các phần tử có cùng kiểu.
+Câu 79: Chọn a. Tại vòng lặp cuối cùng (i = 4), k = 4 => s = 4. Do 4 % 2 == 0 nên biểu thức toán tử ba ngôi trả về chuỗi "true".
+Câu 80: Chọn a. Thuật toán tìm giá trị lớn nhất (Max) trong ma trận; giá trị lớn nhất trong mảng là 38.
+Câu 81: Chọn c. Biến m khởi tạo bằng 0, tất cả các phần tử trong ma trận đều là số dương (> 0), nên điều kiện temp[i][j] < m không bao giờ thỏa mãn, hàm trả về 0.
+Câu 82: Chọn d. Chỉ cộng dồn các phần tử lớn hơn tổng tạm m. Ban đầu m=0, cộng 26 => m=26, kế tiếp gặp 34 (> 26) => m = 26 + 34 = 60; các phần tử còn lại đều không lớn hơn 60.
+Câu 83: Chọn a. Khởi tạo m = 26, duyệt cộng dồn các phần tử nhỏ hơn m tích lũy dần lên đến 264.
+Câu 84: Chọn d. Khởi tạo m = 38, thuật toán cập nhật giá trị nhỏ dần để tìm phần tử nhỏ nhất (Min) trong ma trận, kết quả trả về là 13.
+Câu 85: Chọn a. Toán tử + trên lớp string nối hai chuỗi "Expletive " và "deleted" tạo thành "Expletive deleted".
+
+Phần 3: Con trỏ hàm, Cấp phát động, Struct, Toán tử & Lớp (Câu 86 – Câu 150)
+Câu 86: Chọn b. Tìm kiếm nhị phân chuỗi "Sydney" trong mảng đã sắp xếp alphabet: index 0 là "Boston", 1 là "London", 2 là "Sydney".
+Câu 87: Chọn c. Hàm BinSearch triển khai giải thuật Binary Search để tìm chuỗi trong danh sách.
+Câu 88: Chọn b. Tham số nhận dạng tham chiếu int &x, int &y giúp tráo đổi trực tiếp giá trị của hai biến ngoài hàm, in ra 20, 10.
+Câu 89: Chọn a. Tham số truyền theo giá trị (Pass-by-value), việc hoán đổi chỉ diễn ra trên biến tạm cục bộ, giá trị gốc của i và j giữ nguyên 10, 20.
+Câu 90: Chọn d. Hàm yêu cầu con trỏ int *x, int *y nhưng khi gọi lại truyền trực tiếp giá trị số nguyên thông thường functionSw(i, j).
+Câu 91: Chọn d. Chuỗi khởi tạo thiếu dấu mở ngoặc kép 178892” gây lỗi biên dịch, không có đáp án đúng.
+Câu 92: Chọn b. Sau khi sửa lỗi cú pháp chuỗi, hàm ReChar đảo ngược thứ tự các ký tự của "178892" thành "298871".
+Câu 93: Chọn a. Lỗi ở dòng 1 và dòng 3 do khai báo biến kiểu char đơn lẻ nhưng lại gán kết quả cấp phát mảng con trỏ new char[...].
+Câu 94: Chọn b. Gán *pointer = 10 (val1 = 10), tiếp tục gán *pointer = 20 (val2 = 20), kết quả tích 10 * 20 = 200.
+Câu 95: Chọn d. Phép gán pointer = val1 cố gắng gán giá trị nguyên cho một biến kiểu con trỏ mà không qua ép kiểu.
+Câu 96: Chọn a. Tại dòng 6 có lệnh *p2 = *p1; tức là giá trị ô nhớ val2 được gán bằng giá trị của val1 (đang là 10).
+Câu 97: Chọn b. Dòng p1 = p2; trỏ p1 về ô nhớ của val2, sau đó *p2 = 20 cập nhật giá trị ô nhớ này lên 20, in ra *p1 là 20.
+Câu 98: Chọn d. Cả hai con trỏ đều trỏ tới val2 (có giá trị 20), biểu thức *p1 * val2 = 20 * 20 = 400.
+Câu 99: Chọn d. Con trỏ p trỏ vào number[0], phép p++ dời con trỏ sang number[1]; lệnh *p += 60 tăng giá trị từ 20 lên thành 80.
+Câu 100: Chọn d. number + 3 là địa chỉ ô nhớ (con trỏ), không thể gán trực tiếp vào kiểu nguyên *p mà không ép kiểu.
+Câu 101: Chọn a. Biểu thức: 100 + 0.01 * (3000 - 2500) = 100 + 0.01 * 500 = 105.
+Câu 102: Chọn d. Dòng lệnh bonus = 0 bị thiếu dấu chấm phẩy ; ở cuối.
+Câu 103: Chọn d. Điều kiện 2400 >= 2500 sai, câu lệnh nhánh else chạy gán bonus = 0.
+Câu 104: Chọn d. Vòng lặp chạy 2 lần: lần 1 balance lên xấp xỉ 15.015, lần 2 đạt xấp xỉ 20.035 và kết thúc vòng lặp.
+Câu 105: Chọn e. Khởi tạo balance = 20 <= 20, vòng lặp thực hiện 1 lần duy nhất: balance = 20 + 5 + 25 * 0.001 = 25.025.
+Câu 106: Chọn d. Lệnh years ++ trong khối while bị thiếu dấu chấm phẩy ;.
+Câu 107: Chọn c. Vòng lặp do-while chạy 1 lần tính ra 25.025, sau đó kiểm tra điều kiện 25.025 < 20 (sai) nên dừng.
+Câu 108: Chọn d. Cuối câu lệnh while(...) bị thừa dấu ngoặc kép ", dẫn tới lỗi biên dịch.
+Câu 109: Chọn a. Khối do-while thực hiện đúng 1 chu kỳ lặp trước khi thoát.
+Câu 110: Chọn d. Tổng từ 0 đến 9 bằng 45, sau đó s = 45 - 10 = 35.
+Câu 111: Chọn d. Biến s được khai báo bên trong cặp ngoặc nhọn của for, câu lệnh cout << s; ở bên ngoài phạm vi biến.
+Câu 112: Chọn b. Biến s khai báo ngoài vòng lặp, tính tổng dãy từ 0 đến 10 ra kết quả 55.
+Câu 113: Chọn d. Ở mỗi bước lặp, lệnh s = 0; reset lại biến; tại bước cuối cùng i = 9, s = 0 + 9 = 9.
+Câu 114: Chọn c. Kích thước bằng sizeof(int), hàm ép kiểu con trỏ sang (int*) rồi thực hiện ++(*pint), tăng 1642 lên 1643.
+Câu 115: Chọn d. Trong hàm main khai báo biến c nhưng lời gọi hàm lại truyền biến chưa từng khai báo là &s.
+Câu 116: Chọn d. Dòng void << s << endl; sai cú pháp lệnh xuất luồng và tham số truyền sai kiểu con trỏ.
+Câu 117: Chọn a. Tổng các tham số dòng lệnh: 32.1 + 4 + 5.6 = 41.7.
+Câu 118: Chọn c. Phép tính liên tiếp: 40 - 5 - 12 - 7 = 16.
+Câu 119: Chọn b. Vòng lặp chạy 3 lần, nhân dồn giá trị: 1 * 3 * 3 * 3 = 27.
+Câu 120: Chọn d. Mã nguồn viết sai tên lệnh in (cou thay vì cout) và dùng trực tiếp con trỏ chuỗi argv[2] để so sánh số.
+Câu 121: Chọn d. Biểu thức (7,5,add) không đúng cú pháp để gọi hàm operation.
+Câu 122: Chọn d. Biểu thức gán gán con trỏ hàm sai cú pháp gọi.
+Câu 123: Chọn a. Mảng p chứa các số từ 1 đến 5; hàm cộng dồn từ 1 đến 5 ra kết quả 15.
+Câu 124: Chọn a. Các giá trị giảm dần từ 10 xuống gồm: 10 + 9 + 8 + 7 + 6 = 40.
+Câu 125: Chọn d. Lấy 3 phần tử trên đường chéo chính: 10 + 9 + 8 = 27.
+Câu 126: Chọn d. Vòng lặp dùng toán tử phẩy lấy điều kiện j < 4, duyệt tiếp tục giảm dần và cộng dồn ra 14.
+Câu 127: Chọn b. Vòng lặp tăng dần ký tự tên ('A', 'B', 'C') và năm sinh tương ứng, phần tử tại index 1 có giá trị "B - 1991".
+Câu 128: Chọn b. Phần tử hs[0] có tên là 'A', phần tử hs[1] có năm sinh là 1991.
+Câu 129: Chọn d. Dòng p = (char)data; sai cú pháp gán số vào con trỏ chuỗi (thiếu dấu hoa thị trong ép kiểu).
+Câu 130: Chọn a. Năm sinh ban đầu của hs[1] là 1991 + 1 = 1992; câu lệnh p->namsinh -= 20 trừ đi 20 còn 1972.
+Câu 131: Chọn b. Phần tử hs[0] không bị trừ năm sinh, giữ nguyên giá trị ban đầu là 1991.
+Câu 132: Chọn c. p là con trỏ nên phép truy cập phải dùng p-> hoặc (*p)., các dòng 12, 13, 14 thao tác sai cú pháp toán tử chấm.
+Câu 133: Chọn c. Thứ tự khai báo và cách dùng ngoặc biểu thức truy cập con trỏ sai ở dòng 9, 13, 14.
+Câu 134: Chọn c. hs[0].diem = 5, hàm bac3(5, 2) thực hiện nhân dồn 2 lần ra 5 * 5 = 25.
+Câu 135: Chọn a. Vòng lặp chạy 2 lần với a = 3: lần 1 ra 3^2 = 9, lần 2 ra 9^2 = 81, in ra 3, 81.
+Câu 136: Chọn d. Biến luong thuộc phạm vi truy cập mặc định là private, lệnh cout << B.luong; gây lỗi biên dịch.
+Câu 137: Chọn d. Hàm void getLuong() không trả về giá trị nên không thể đưa vào luồng cout <<.
+Câu 138: Chọn c. Diện tích hình chữ nhật bằng tích hai cạnh: 7 * 7 = 49.
+Câu 139: Chọn d. Hàm DT() trả về tổng hai kích thước: 7 + 7 = 14.
+Câu 140: Chọn a. Lớp CRect đã định nghĩa constructor có tham số nhưng không có constructor mặc định, việc khai báo CRect cn; gây lỗi biên dịch.
+Câu 141: Chọn c. cn1.DT() tính 3 * 4 = 12, cn2.DT() dùng hàm dựng mặc định tính 5 * 5 = 25. Tổng 12 + 25 = 37.
+Câu 142: Chọn b. cn2 được khởi tạo bằng constructor mặc định gán kích thước 5 * 5, diện tích là 25.
+Câu 143: Chọn d. Thuộc tính height và width là private, không thể truy cập trực tiếp từ bên ngoài bằng cn2.height.
+Câu 144: Chọn a. Constructor cấp phát bộ nhớ động cho thuộc tính con trỏ, diện tích tính được là 3 * 4 = 12.
+Câu 145: Chọn d. Cú pháp định nghĩa lớp và các hàm thành viên đều hoàn toàn chuẩn xác.
+Câu 146: Chọn a. Dòng 6 và 7 nhân trực tiếp hai con trỏ height * width mà không dùng toán tử giải tham chiếu *.
+Câu 147: Chọn b. Cấp phát kiểu short int* trong khi biến thành viên khai báo là kiểu int* (sai kiểu dữ liệu con trỏ).
+Câu 148: Chọn c. Thiếu dấu hoa thị * khi gán giá trị cho vùng nhớ con trỏ ở các dòng gán.
+Câu 149: Chọn a. Con trỏ c trỏ đến đối tượng a có kích thước 1 * 2, diện tích là 2.
+Câu 150: Chọn a. c->DT() bằng 2, (*b).DT() có kích thước 3 * 4 = 12. Tích là 2 * 12 = 24.
+
+Phần 4: Nạp chồng toán tử, Cắt ghép chuỗi, Hệ cơ số & Vòng lặp số học (Câu 151 – Câu 229)
+Câu 151: Chọn b. Hàm DT() trả về tổng hai cạnh: d->setGiatri(5, 6) cho diện tích là 5 + 6 = 11.
+Câu 152: Chọn b. Phần tử mảng d[1] là đối tượng thông thường nên phải dùng toán tử ., viết d[1]-> là sai.
+Câu 153: Chọn c. Toán tử nạp chồng cộng: c.x = 3 + 8 = 11, c.y = 1 + 4 = 5. Tổng c.x + c.y = 11 + 5 = 16.
+Câu 154: Chọn a. Nạp chồng phép trừ: c.x = 3 - 8 = -5, c.y = 1 - 4 = -3. Tổng -5 + (-3) = -8.
+Câu 155: Chọn d. Nạp chồng phép chia lấy dư: c.x = 3 % 8 = 3, c.y = 1 % 4 = 1. Tổng 3 + 1 = 4.
+Câu 156: Chọn b. Vòng lặp chạy 2 lần, mỗi lần biến p nhân lũy thừa giá trị lên đến 4.
+Câu 157: Chọn d. Trong hàm main viết cout << t.a; nhưng không tồn tại đối tượng nào tên là t.
+Câu 158: Chọn c. Thuộc tính w là một con trỏ kiểu int*, in r.w sẽ hiển thị địa chỉ ô nhớ được cấp phát.
+Câu 159: Chọn b. Kết thúc khai báo lớp thiếu dấu chấm phẩy ; và hàm main có lỗi cú pháp.
+Câu 160: Chọn a. Phương thức area() dùng các biến a, b không tồn tại trong phạm vi của lớp.
+Câu 161: Chọn d. Thiếu dấu chấm phẩy trong hàm tạo và gọi sai tên hàm thành viên (t.b thay vì t.b3).
+Câu 162: Chọn b. Vòng lặp duyệt qua các mã số từ 32 đến 255 để in bảng ký tự ASCII tương ứng.
+Câu 163: Chọn d. Khởi tạo chuỗi sai quy tắc cú pháp và a[2] = "\0" gán con trỏ chuỗi vào ký tự đơn.
+Câu 164: Chọn a. Cắt lấy chuỗi ngày "30", chuyển thành số qua atof thành 30.
+Câu 165: Chọn b. Cắt lấy chuỗi tháng "04" giữa hai dấu gạch chéo.
+Câu 166: Chọn c. Cắt lấy chuỗi năm "2011" ở cuối chuỗi.
+Câu 167: Chọn d. Phép toán atof(str) * a không hợp lệ vì a là con trỏ mảng ký tự.
+Câu 168: Chọn b. Số chia hết cho cả 3 và 7 trong khoảng [0, 99] là bội số của 21: 0, 21, 42, 63, 84.
+Câu 169: Chọn d. Cấu trúc đóng/mở ngoặc nhọn bị thừa hoặc đặt sai vị trí dẫn tới lỗi biên dịch.
+Câu 170: Chọn a. Tìm số Armstrong trong khoảng [100, 160]: 153 = 1^3 + 5^3 + 3^3.
+Câu 171: Chọn c. Với n = 12, xét phép chia lấy dư bằng 2: 12 % 5 = 2, in ra màn hình số 5.
+Câu 172: Chọn d. In các hợp số nhỏ hơn 10 có từ 2 ước số trở lên (không tính số 1): 4, 6, 8, 9.
+Câu 173: Chọn a. Dư ngoặc nhọn { mở khối nhưng thiếu ngoặc đóng tương ứng trong hàm.
+Câu 174: Chọn c. Duyệt từ 7 đến 10, các hợp số có nhiều hơn 1 ước là: 8, 9, 10.
+Câu 175: Chọn b. Phép nhân hai số phức (3.2 + 2.8i)(5.0 + 3.5i) = (3.2 * 5.0 - 2.8 * 3.5) + (3.2 * 3.5 + 2.8 * 5.0)i = 6.20 + 25.20i.
+Câu 176: Chọn c. Áp dụng công thức chia số phức tính ra kết quả làm tròn 0.71 + 0.08i.
+Câu 177: Chọn a. Độ lớn module số phức: sqrt(3.2^2 + 2.8^2) = 4.25206.
+Câu 178: Chọn d. Tính argument (đối số) arccos(3.2 / 4.25206) = 0.71883.
+Câu 179: Chọn c. Tổng đối số và module: 0.71883 + 4.25206 = 4.97089.
+Câu 180: Chọn a. Hàm doiso gọi đến hàm modul khi hàm này chưa được khai báo trước prototype, gây lỗi biên dịch.
+Câu 181: Chọn b. Vòng lặp dừng khi tìm được 3 số nguyên tố đầu tiên: 2, 3, 5.
+Câu 182: Chọn c. Tìm 5 số nguyên tố đầu tiên: 2, 3, 5, 7, 11.
+Câu 183: Chọn a. Lỗi cú pháp do đặt dấu ngoặc nhọn bất thường tạo khối lệnh lỗi.
+Câu 184: Chọn a. Mã nguồn sử dụng ngôn ngữ Java trong đề thi môn C++, đồng thời có lỗi thuật toán lặp.
+Câu 185: Chọn c. Vòng lặp tìm và in 3 số nguyên tố đầu tiên kèm khoảng cách tab.
+Câu 186: Chọn a. Năm 1952: Can (1952+6) % 10 = 8 ("Nhâm"), Chi (1952+8) % 12 = 4 ("Thìn") => Nhâm Thìn.
+Câu 187: Chọn a. Năm 1971: Can (1971+6) % 10 = 7 ("Tân"), Chi (1971+8) % 12 = 11 ("Hợi") => Tân Hợi.
+Câu 188: Chọn c. Với hệ số cộng thay đổi: (1952+4) % 10 = 6 ("Canh"), (1952+10) % 12 = 6 ("Ngọ") => Canh Ngọ.
+Câu 189: Chọn d. Thiếu dấu chấm phẩy ở dòng khai báo chuỗi can và viết sai tên biến ca.
+Câu 190: Chọn d. Hàm functionD chuyển đổi số từ hệ cơ số n sang cơ số m.
+Câu 191: Chọn a. Chuyển 123 từ hệ 10 sang hệ nhị phân (hệ 2) thu được chuỗi 1111011.
+Câu 192: Chọn c. Chuyển 123 từ hệ 10 sang hệ cơ số 9 thu được 146 (1 * 9^2 + 4 * 9 + 6 = 123).
+Câu 193: Chọn a. Chuyển 123 từ hệ 10 sang hệ bát phân (hệ 8) thu được 173.
+Câu 194: Chọn d. Chuyển 123 từ hệ 10 sang hệ thập lục phân (hệ 16) thu được 7B (7 * 16 + 11 = 123).
+Câu 195: Chọn d. Chuyển 123 từ hệ 10 sang hệ cơ số 12 thu được A3 (10 * 12 + 3 = 123).
+Câu 196: Chọn a. Thuật toán tìm giá trị lớn nhất (Max) trong mảng, giá trị lớn nhất là 10.
+Câu 197: Chọn a. Dòng lệnh 7 in trực tiếp giá trị của max, kết quả là 10.
+Câu 198: Chọn d. Dòng 10 in chỉ số k tại vị trí đạt giá trị lớn nhất, phần tử 10 nằm ở vị trí chỉ số 4.
+Câu 199: Chọn c. Vòng lặp bỏ qua các cặp i == j; cặp giá trị hợp lệ in ra là i = 0 j = 2.
+Câu 200: Chọn a. Dòng 3 viết phép gán if (i = j), giá trị gán 0 tương đương false nên không nhảy continue, in ra i = 0 j = 0.
+Câu 201: Chọn a. Số nguyên thỏa mãn cả điều kiện chia hết và có đúng 1 ước nguyên tố là 2.
+Câu 202: Chọn b. Điều kiện toán tử hoặc || lấy tất cả các ước của 10: 2, 5, 10.
+Câu 203: Chọn a. Thuật toán phân tích thừa số nguyên tố của 12: 12 = 2 * 2 * 3, in ra 2 2 3.
+Câu 204: Chọn b. Phân tích thừa số nguyên tố của 9: 9 = 3 * 3, in ra 3 3.
+Câu 205: Chọn c. Phân tích thừa số nguyên tố của 25: 25 = 5 * 5, in ra 5 5.
+Câu 206: Chọn d. Phân tích thừa số nguyên tố của 42: 42 = 2 * 3 * 7, in ra 2 3 7.
+Câu 207: Chọn d. Phân biệt chữ hoa/chữ thường trong C++, biến n chưa được cấp giá trị ban đầu nhưng đem so sánh với N chưa khai báo.
+Câu 208: Chọn a. Bước nhảy đổi thành k++ khiến bước lặp tăng nhanh, vòng lặp in ra 2 6.
+Câu 209: Chọn b. Theo quy ước chọn đáp án của đề lỗi HUBT (kết quả chuẩn là 3 3).
+Câu 210: Chọn d. Theo quy ước chọn đáp án của đề lỗi HUBT (kết quả chuẩn là 2 3 7).
+Câu 211: Chọn c. Theo quy ước chọn đáp án của đề lỗi HUBT (kết quả chuẩn là 5 5).
+Câu 212: Chọn d. Hàm sum được định nghĩa sau hàm main nhưng không có khai báo nguyên mẫu (prototype) ở đầu file.
+Câu 213: Chọn b. Đã có prototype ở đầu file; với N = 2: S = 1/1 + 1/(1+2) = 1 + 1/3 = 1.33333.
+Câu 214: Chọn d. Với N = 4: S = 1 + 1/3 + 1/6 + 1/10 = 1.6.
+Câu 215: Chọn d. Với N = 5: S = 1.6 + 1/15 = 1.66667.
+Câu 216: Chọn a. Thuật toán Newton-Raphson tìm căn bậc hai của 4, kết quả xấp xỉ 2.
+Câu 217: Chọn d. Đếm số lần lặp của thuật toán lặp Newton với a = 4 để đạt độ chính xác cần 3 bước.
+Câu 218: Chọn c. Tìm căn bậc hai của 3, kết quả xấp xỉ sqrt(3) = 1.73.
+Câu 219: Chọn a. Dịch chuyển từng ký tự tiến lên 1 vị trí trong bảng ASCII: 't'->'u', 'i'->'j', 'n'->'o',... thành "ujoipd".
+Câu 220: Chọn c. Trừ mã ASCII đi 32 để chuyển các chữ cái thường thành chữ cái in hoa "TINHOC".
+Câu 221: Chọn d. Phép gán chuoi = ... sai vì mảng ký tự không thể nhận phép gán giá trị trực tiếp như biến thông thường.
+Câu 222: Chọn a. Tổng dãy phân số giai thừa tích lũy: 1 + 1/3 + 1/9 = 1.44444.
+Câu 223: Chọn d. Hàm tinhtong gọi đến hàm tinhtich nhưng hàm tinhtich lại viết phía sau và không có prototype.
+Câu 224: Chọn c. Tính tiếp đến n = 4 cho chuỗi phân số nghịch đảo giai thừa, kết quả đạt xấp xỉ 1.47475.
+Câu 225: Chọn d. Cuối mỗi bước lặp có câu lệnh gán cứng s = 1; nên sau cùng giá trị của s luôn bằng 1.
+Câu 226: Chọn d. Biến j được khai báo trong vòng lặp for, lệnh if (tong == j) bên ngoài không truy xuất được phạm vi của j.
+Câu 227: Chọn b. Tìm các số nguyên tố nhỏ hơn hoặc bằng 5: 2, 3, 5.
+Câu 228: Chọn a. Tính tổ hợp chập k của n: C_3^2 = 3! / (2! * 1!) = 3.
+Câu 229: Chọn b. Tính tổ hợp chập k của n: C_4^2 = 4! / (2! * 2!) = 6.

@@ -1,0 +1,48 @@
+{
+  "issues": [],
+  "count": 229,
+  "sample": [
+    {
+      "id": 1,
+      "part": "Phần 1: Cơ bản về C++, Lớp & Đối tượng, Con trỏ",
+      "question": "Cho đoạn chương trình sau\n#include <iostream.h>\nint main (void) {\ncout << “Dai hoc Kinh doanh va Cong nghe Ha Noi”;<br / return 0;\n}\nLệnh #include dùng để làm gì?",
+      "options": [
+        "Sử dụng thư viện iostream.h.",
+        "Lấy code viết sẵn của chương trình khác đưa vào chương trình.",
+        "Liên kết file iostream.h",
+        "Đọc file iostream.h"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chỉ thị tiền xử lý #include dùng để nạp tệp tiêu đề (header/thư viện) iostream.h vào mã nguồn trước khi biên dịch.",
+      "userAnswerLetter": "a"
+    },
+    {
+      "id": 2,
+      "part": "Phần 1: Cơ bản về C++, Lớp & Đối tượng, Con trỏ",
+      "question": "Cho đoạn chương trình sau #include <iostream.h>\nint main (void)\n{\ncout << “Dai hoc Kinh doanh va Cong nghe Ha Noi”;\nreturn 0;\n}\nMột chương trình C++ có bao nhiêu hàm main?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Chương trình C/C++ tiêu chuẩn chỉ có duy nhất 1 hàm main đóng vai trò điểm khởi đầu thực thi.",
+      "userAnswerLetter": "a"
+    },
+    {
+      "id": 3,
+      "part": "Phần 1: Cơ bản về C++, Lớp & Đối tượng, Con trỏ",
+      "question": "Đối tượng là gì?",
+      "options": [
+        "Là một thực thể",
+        "Là một khuôn mẫu được tạo ra trong phần mềm",
+        "Là biểu diễn của một thực thể trong thế giới thực của phần mềm",
+        "Là nhóm thực thể có thuộc tính chung"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Trong OOP, đối tượng (Object) là sự biểu diễn cụ thể một thực thể ngoài đời thực vào phần mềm.",
+      "userAnswerLetter": "c"
+    }
+  ]
+}

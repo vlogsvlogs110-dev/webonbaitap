@@ -1,0 +1,2 @@
+{}}),this.client.on("error",h=>{console.warn("Lỗi Cloud Broker, chuyển sang local/bc:",h)}),this.client.on("offline",()=>{this.con
+ing tìm kiếm các phòng đang hoạt động tức thì qua Cloud Broker toàn cầu."},{icon:"Wifi",title:"🌐 Kết Nối Đa Mạng (4G, Wi-Fi Khác 

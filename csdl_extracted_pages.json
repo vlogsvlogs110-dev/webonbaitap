@@ -1,0 +1,3443 @@
+[
+  {
+    "page": 1,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "C ơ   s ở   d ữ   li ệ u h ư ớ ng   đ ố i t ư ợ ng",
+      "Ph ầ n 1",
+      "Câu   1   ( M ộ t   đ áp án )",
+      "Câu 1: C ơ   s ở   d ữ   li ệ u là:",
+      "A. Là m ộ t t ậ p h ợ p các d ữ   li ệ u có c ấ u trúc ch ặ t ch ẽ   v ề   logic   đư ợ c l ư u tr ữ   trên các thi ế t b ị   ghi nh ớ .",
+      "B. Bi ể u di ễ n m ộ t ph ầ n th ế   gi ớ i th ự c.",
+      "C.   Đư ợ c thi ế t k ế , xây d ự ng và l ư u tr ữ   v ớ i m ộ t m ụ c   đ ích xác   đ ị nh và ph ụ c v ụ   cho nhi ề u ng ư ờ i và",
+      "m ộ t s ố   ứ ng d ụ ng nh ấ t   đ ị nh.",
+      "* D. T ấ t c ả   các ý trên.",
+      "Câu   2   ( M ộ t   đ áp án )",
+      "Câu 2: Tính d ị   th ư ờ ng c ủ a d ữ   li ệ u là:",
+      "A. M ộ t d ữ   li ệ u nào   đ ó   đư ợ c l ư u tr ữ   đ i l ư u tr ữ   l ạ i   ở   nhi ề u n ơ i trong cùng m ộ t CSDL, gây nên s ự   khác",
+      "nhau v ề   d ữ   li ệ u.",
+      "* B. Thông tin v ề   cùng m ộ t   đ ố i t ư ợ ng có th ể   khác nhau trên các t ậ p tin khác nhau trong cùng m ộ t",
+      "h ệ   th ố ng thông tin.",
+      "C. Là các t ậ p tin   đư ợ c t ạ o b ở i nhi ề u l ậ p trình viên khác nhau nên có nhi ề u n ộ i dung khác nhau v ề",
+      "cùng m ộ t   đ ố i t ư ợ ng.",
+      "D. T ấ t c ả   các ý trên.",
+      "Câu   3   ( M ộ t   đ áp án )",
+      "Câu 3: H ậ u qu ả   c ủ a vi ệ c d ư   th ừ a d ữ   li ệ u:",
+      "A. Kho l ư u tr ữ   và chi phí s ả n xu ấ t l ớ n h ơ n.",
+      "B. S ự   không nh ấ t quán c ủ a d ữ   li ệ u.",
+      "C. Xu ấ t hi ệ n nhi ề u b ả n copy c ủ a cùng m ộ t d ữ   li ệ u s ẽ   không phù h ợ p lâu dài.",
+      "* D. T ấ t c ả   các ý trên.",
+      "Câu   4   ( M ộ t   đ áp án )",
+      "Câu 4: Các thông tin c ủ a khách hàng   đ ã có trong h ệ   th ố ng khách hàng c ủ a m ộ t ngân hàng. Nay",
+      "ngân hàng m ở   r ộ ng thêm m ộ t s ố   lo ạ i hình kinh doanh khác, ph ầ n m ở   r ộ ng này không   đư ợ c tính",
+      "đ ế n trong h ệ   th ố ng c ũ   vì v ậ y các thông tin c ủ a khách hàng trong h ệ   th ố ng c ũ   không   đư ợ c c ậ p",
+      "nh ậ t t ự   đ ộ ng sang h ệ   th ố ng m ớ i, nên h ệ   th ố ng m ớ i ph ả i t ự   c ậ p nh ậ t m ớ i. Tình hu ố ng trên làm d ữ",
+      "li ệ u trong h ệ   th ố ng ngân hàng b ị :",
+      "* A. D ư   th ừ a d ữ   li ệ u.",
+      "B. M ấ t mát d ữ   li ệ u.",
+      "C. D ữ   li ệ u b ị   sai.",
+      "D. T ấ t c ả   các ý trên.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   1/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 2,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu   5   ( M ộ t   đ áp án )",
+      "Câu 5: Các thông tin c ủ a khách hàng   đ ã có trong h ệ   th ố ng khách hàng c ủ a m ộ t ngân hàng. Nay",
+      "ngân hàng m ở   r ộ ng thêm m ộ t s ố   lo ạ i hình kinh doanh khác, ph ầ n m ở   r ộ ng này   đ ã   đư ợ c tính   đ ế n",
+      "trong h ệ   th ố ng c ũ   vì v ậ y các thông tin c ủ a khách hàng trong h ệ   th ố ng   đư ợ c c ậ p nh ậ t t ự   đ ộ ng",
+      "sang h ệ   th ố ng m ớ i. Tình hu ố ng trên làm d ữ   li ệ u trong h ệ   th ố ng ngân hàng?",
+      "A. (1) Nh ấ t quán.",
+      "B. (2) Không b ị   d ư   th ừ a.",
+      "C. (3) Không ph ả i c ậ p nh ậ t các thông tin m ớ i c ủ a khách hàng trong h ệ   th ố ng m ớ i.",
+      "* D. (1) và (2).",
+      "Câu   6   ( M ộ t   đ áp án )",
+      "Câu 6:   Ư u   đ i ể m c ủ a cách l ư u tr ữ   d ữ   li ệ u trong CSDL là:",
+      "* A. Gi ả m thi ể u s ự   trùng l ặ p thông tin   đ ế n m ứ c th ấ p nh ấ t, do   đ ó   đ ả m b ả o tính nh ấ t quán, tính toàn",
+      "v ẹ n c ủ a d ữ   li ệ u.",
+      "B. Chia s ẻ   thông tin cho m ộ t nhóm ng ư ờ i dùng nh ấ t   đ ị nh, ti ế t ki ệ m tài nguyên, d ữ   li ệ u   đư ợ c truy",
+      "xu ấ t theo m ộ t cách chung.",
+      "C. Kh ả   n ă ng b ả o v ệ   thông tin ch ỉ   dùng cho   ứ ng d ụ ng qu ả n lý CSDL.",
+      "D. T ấ t c ả   các ý trên.",
+      "Câu   7   ( M ộ t   đ áp án )",
+      "Câu 7: Các m ứ c c ủ a m ộ t h ệ   c ơ   s ở   d ữ   li ệ u là:",
+      "* A. M ứ c v ậ t lý, m ứ c quan ni ệ m, m ứ c khung nhìn.",
+      "B. M ứ c v ậ t lý, m ứ c logic, m ứ c ng ư ờ i dùng.",
+      "C. M ứ c logic m ứ c quan ni ệ m và m ứ c khung nhìn.",
+      "D. M ứ c v ậ t lý, m ứ c khung nhìn và m ứ c ng ư ờ i dùng.",
+      "Câu   8   ( M ộ t   đ áp án )",
+      "Câu 8: M ứ c khung nhìn trong ki ế n trúc c ơ   s ở   d ữ   li ệ u là m ứ c có   đ ặ c   đ i ể m:",
+      "* A. Là l ớ p c ủ a nh ữ ng ng ư ờ i s ử   d ụ ng, m ứ c ngoài là khác nhau v ớ i m ỗ i ng ư ờ i s ử   d ụ ng.",
+      "B. Mô t ả   nh ữ ng d ữ   li ệ u nào   đư ợ c l ư u tr ữ   trong CSDL và m ố i quan h ệ   gi ữ a chúng.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   2/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p1_1"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "C. Mô t ả   d ữ   li ệ u   đư ợ c th ự c s ự   l ư u tr ữ   nh ư   th ế   nào trong CSDL.",
+      "D. T ấ t c ả   các ý trên.",
+      "Câu   9   ( M ộ t   đ áp án )",
+      "Câu 9: Trong h ư ớ ng   đ ố i t ư ợ ng, t ậ p h ợ p các th ự c th ể   hay các   đ ố i t ư ợ ng có cùng   đ ặ c tính   đư ợ c g ọ i",
+      "là:",
+      "* A. L ớ p.",
+      "B.   Đ ố i t ư ợ ng.",
+      "C. Th ự c th ể .",
+      "D. Ph ươ ng th ứ c.",
+      "Câu   10   ( M ộ t   đ áp án )",
+      "Câu 10: M ứ c v ậ t lý – Physical level,   đư ợ c hi ể u là:",
+      "A. M ứ c ngoài c ủ a CSDL, g ồ m m ộ t s ố   khung nhìn khác nhau c ủ a nh ữ ng ng ư ờ i s ử   d ụ ng   đ ặ t vào",
+      "CSDL.",
+      "B. Mô t ả   nh ữ ng d ữ   li ệ u nào   đư ợ c l ư u tr ữ   trong CSDL và có nh ữ ng m ố i quan h ệ   nào gi ữ a chúng.",
+      "* C. M ứ c trong c ủ a CSDL, mô t ả   d ữ   li ệ u   đư ợ c th ự c s ự   l ư u tr ữ   nh ư   th ế   nào trong CSDL.",
+      "D. T ấ t c ả   các ý trên.",
+      "Câu   11   ( M ộ t   đ áp án )",
+      "Câu 11: M ứ c th ấ p nh ấ t mô t ả   d ữ   li ệ u   đư ợ c l ư u tr ữ   nh ư   th ế   nào là m ứ c:",
+      "* A. M ứ c v ậ t lý.",
+      "B. M ứ c quan ni ệ m.",
+      "C. M ứ c logic.",
+      "D. M ứ c ngoài.",
+      "Câu   12   ( M ộ t   đ áp án )",
+      "Câu 12: M ứ c mà mô hình d ữ   li ệ u ph ả n ánh th ế   gi ớ i th ự c   đ ể   l ư u tr ữ   trong CSDL là m ứ c nào:",
+      "* A. M ứ c quan ni ệ m.",
+      "B. M ứ c ng ư ờ i dùng.",
+      "C. M ứ c v ậ t lý.",
+      "D. M ứ c v ậ t lý và m ứ c quan ni ệ m.",
+      "Câu   13   ( M ộ t   đ áp án )",
+      "Câu 13: H ệ   qu ả n tr ị   c ơ   s ở   d ữ   li ệ u là:",
+      "A. M ộ t h ệ   th ố ng các ch ươ ng trình cho phép ng ư ờ i s ử   d ụ ng giao ti ế p v ớ i CSDL.",
+      "B. M ộ t h ệ   th ố ng các ch ươ ng trình cho phép t ổ   ch ứ c c ơ   s ở   d ữ   li ệ u l ư u tr ữ   trên thi ế t b ị   ghi nh ớ .",
+      "C. M ộ t h ệ   th ố ng các ch ươ ng trình cho chúng ta các th ủ   t ụ c   đ ể   s ử a   đ ổ i c ấ u trúc CSDL, c ậ p nh ậ t và",
+      "truy v ấ n trên các d ữ   li ệ u.",
+      "* D. T ấ t c ả   các ý trên.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   3/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 4,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu   14   ( M ộ t   đ áp án )",
+      "Câu 14: H ệ   qu ả n tr ị   CSDL có các ch ứ c n ă ng:",
+      "A. H ỗ   tr ợ   mô hình d ữ   li ệ u   đ ể   t ổ   ch ứ c CSDL.",
+      "B. H ỗ   tr ợ   m ộ t vài ngôn ng ữ   l ậ p trình cao c ấ p cho phép ng ư ờ i s ử   d ụ ng   đ ị nh ngh ĩ a c ấ u trúc d ữ   li ệ u,",
+      "truy xu ấ t d ữ   li ệ u.",
+      "C. Qu ả n lý giao d ị ch và   đ i ề u khi ể n truy xu ấ t.",
+      "D. Có kh ả   n ă ng b ả o v ệ   và ph ụ c h ồ i d ữ   li ệ u.",
+      "* E. T ấ t c ả   các ý trên.",
+      "Câu   15   ( M ộ t   đ áp án )",
+      "Câu 15: Mô hình th ự c th ể   liên k ế t có vai trò gì trong vi ệ c thi ế t k ế   CSDL:",
+      "* A. Gi ả m b ớ t tính t ự   nhiên trong cu ộ c c ủ a con ng ư ờ i và g ầ n g ũ i h ơ n v ớ i ngôn ng ữ   máy.",
+      "B. Không có vai trò gì.",
+      "C.   Đ ị nh ngh ĩ a các   đ ố i t ư ợ ng   đư ợ c cài   đ ặ t vào CSDL.",
+      "D.   Đ ị nh ngh ĩ a các th ự c th ể   s ẽ   đư ợ c cài   đ ặ t vào h ệ   th ố ng.",
+      "Câu   16   ( M ộ t   đ áp án )",
+      "Câu 16: L ư ợ c   đ ồ   c ủ a CSDL là gì:",
+      "* A. Toàn b ộ   mô t ả   CSDL, t ươ ng   ứ ng v ớ i ba m ứ c c ủ a h ệ   CSDL có ba lo ạ i l ư ợ c   đ ồ .",
+      "B. Toàn b ộ   d ữ   li ệ u   đư ợ c l ư u tr ữ   trong CSDL t ạ i m ộ t th ờ i   đ i ể m nh ấ t   đ ị nh, có ba lo ạ i l ư ợ c   đ ồ .",
+      "C. Toàn b ộ   th ể   hi ệ n c ủ a CSDL mô t ả   cách nhìn d ữ   li ệ u khác nhau c ủ a nh ữ ng ng ư ờ i s ử   d ụ ng khác",
+      "nhau.",
+      "D. Toàn b ộ   mô t ả   v ề   cách th ứ c l ư u tr ữ   d ữ   li ệ u vào b ả ng hay   đ ố i t ư ợ ng c ủ a CSDL.",
+      "Câu   17   ( M ộ t   đ áp án )",
+      "Câu 17: Ki ể u th ự c th ể   (Entity type) là:",
+      "A. Là khái ni ệ m   đ ể   ch ỉ   m ộ t l ớ p các   đ ố i t ư ợ ng có cùng   đ ặ c tính chung mà ng ư ờ i ta mu ố n qu ả n lý",
+      "thông tin v ề   nó.",
+      "B. Là nh ữ ng cá th ể   c ủ a m ộ t   đ ố i t ư ợ ng c ụ   th ể   trong th ế   gi ớ i th ự c.",
+      "C. Là m ộ t t ậ p h ợ p g ồ m các th ự c th ể   có tính ch ấ t gi ố ng nhau.",
+      "* D. G ồ m các th ự c th ể   cùng   đư ợ c th ể   hi ệ n b ở i m ộ t t ậ p các thu ộ c tính.",
+      "Câu   18   ( M ộ t   đ áp án )",
+      "Câu 18: Trong các thu ộ c tính c ủ a th ự c th ể , th ế   nào là thu ộ c tính ph ứ c h ợ p (composite attribute):",
+      "A. Thu ộ c tính có ki ể u d ữ   li ệ u nguyên t ố .",
+      "* B. Thu ộ c tính   đư ợ c   đ ị nh ngh ĩ a b ở i các thu ộ c tính khác.",
+      "C. Thu ộ c tính có m ộ t giá tr ị   cho m ộ t th ự c th ể   c ụ   th ể .",
+      "D. Thu ộ c tính có m ộ t t ậ p h ợ p các giá tr ị   cho cùng m ộ t th ự c th ể .",
+      "E. Thu ộ c tính mà giá tr ị   c ủ a nó   đư ợ c suy di ễ n t ừ   các th ự c th ể   liên quan.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   4/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 5,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "F. Thu ộ c tính ph ứ c t ạ p dùng   đ ế n khi không có thông tin v ề   thu ộ c tính.",
+      "Câu   19   ( M ộ t   đ áp án )",
+      "Câu 19: Th ể   hi ệ n c ủ a CSDL là gì:",
+      "A. Toàn b ộ   mô t ả   CSDL, t ươ ng   ứ ng v ớ i ba m ứ c c ủ a h ệ   CSDL có nhi ề u lo ạ i th ể   hi ệ n.",
+      "* B. Toàn b ộ   d ữ   li ệ u   đư ợ c l ư u tr ữ   trong CSDL t ạ i m ộ t th ờ i   đ i ể m nh ấ t   đ ị nh, có nhi ề u th ể   hi ệ n.",
+      "C. Toàn b ộ   mô t ả   cách nhìn d ữ   li ệ u khác nhau c ủ a nh ữ ng ng ư ờ i s ử   d ụ ng khác nhau.",
+      "D. Toàn b ộ   mô t ả   v ề   cách th ứ c l ư u tr ữ   d ữ   li ệ u vào b ả ng hay   đ ố i t ư ợ ng c ủ a CSDL.",
+      "E. T ấ t c ả   các ý trên.",
+      "Câu   20   ( M ộ t   đ áp án )",
+      "Câu 20: Th ự c th ể   (Entity) là:",
+      "* A. Là khái ni ệ m   đ ể   ch ỉ   m ộ t l ớ p các   đ ố i t ư ợ ng có cùng   đ ặ c tính chung mà ng ư ờ i ta mu ố n qu ả n lý",
+      "thông tin v ề   nó.",
+      "B. Là nh ữ ng cá th ể   c ủ a m ộ t   đ ố i t ư ợ ng c ụ   th ể   trong th ế   gi ớ i th ự c.",
+      "C. Là m ộ t t ậ p h ợ p g ồ m các th ự c th ể   có tính ch ấ t gi ố ng nhau.",
+      "D. G ồ m các th ự c th ể   cùng   đư ợ c th ể   hi ệ n b ở i m ộ t t ậ p các thu ộ c tính.",
+      "Câu   21   ( M ộ t   đ áp án )",
+      "Câu 21: T ậ p th ự c th ể   (Entity set) là:",
+      "A. Là khái ni ệ m   đ ể   ch ỉ   m ộ t l ớ p các   đ ố i t ư ợ ng có cùng   đ ặ c tính chung mà ng ư ờ i ta mu ố n qu ả n lý",
+      "thông tin v ề   nó.",
+      "B. Là nh ữ ng cá th ể   c ủ a m ộ t   đ ố i t ư ợ ng c ụ   th ể   trong th ế   gi ớ i th ự c.",
+      "* C. Là m ộ t t ậ p h ợ p g ồ m các th ự c th ể   có tính ch ấ t gi ố ng nhau.",
+      "D. G ồ m các th ự c th ể   cùng   đư ợ c th ể   hi ệ n b ở i m ộ t t ậ p các thu ộ c tính.",
+      "Câu   22   ( M ộ t   đ áp án )",
+      "Câu 22: Theo ví d ụ   sau: (1)NHANVIEN(Tên, Tu ổ i, L ươ ng), (2)(nv1(Hà, 25, 3tr), nv2(H ư ng,",
+      "30,3,5tr)), (3)Ngày_sinh, (4)Công_ty. Ki ể u th ự c th ể   là:",
+      "* A. (1).",
+      "B. (2).",
+      "C. (3).",
+      "D. (4).",
+      "Câu   23   ( M ộ t   đ áp án )",
+      "Câu 23: Theo ví d ụ   sau: (1)NHANVIEN(Tên, Tu ổ i, L ươ ng), (2)(nv1(Hà, 25, 3tr), nv2(H ư ng, 30,",
+      "3,5tr)), (3)Ngày_sinh, (4)Công_ty. Th ự c th ể   là:",
+      "A. NHANVIEN.",
+      "* B. nv1 và nv2.",
+      "C. H ư ng và Hà.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   5/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 6,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "D. Công_ty",
+      "Câu   24   ( M ộ t   đ áp án )",
+      "Câu 24: Trong các thu ộ c tính c ủ a th ự c th ể   có th ể   l ồ ng các thu ộ c tính nào vào nhau   đ ể   bi ể u di ễ n",
+      "m ộ t thu ộ c tính ph ứ c t ạ p (complex attribute):",
+      "* A. Thu ộ c tính ph ứ c h ợ p và   đ a tr ị .",
+      "B. Thu ộ c tính ph ứ c h ợ p và   đơ n tr ị .",
+      "C. Thu ộ c tính ph ứ c h ợ p và   đơ n gi ả n.",
+      "D. Thu ộ c tính ph ứ c h ợ p và l ư u tr ữ .",
+      "E. Thu ộ c tính ph ứ c h ợ p và d ẫ n xu ấ t",
+      "Câu   25   ( M ộ t   đ áp án )",
+      "Câu 25: Thu ộ c tính c ủ a th ự c th ể   s ử   d ụ ng giá tr ị   r ỗ ng (null) khi:",
+      "A. Khi m ộ t thu ộ c tính không có giá tr ị   đ ố i v ớ i m ộ t th ự c th ể .",
+      "B. Dùng   đ ể   ch ỉ   ra giá tr ị   c ủ a thu ộ c tính là ch ư a bi ế t.",
+      "C. Ch ỉ   ra là không có thông tin, ho ặ c không bi ế t   đư ợ c s ự   t ồ n t ạ i c ủ a giá tr ị .",
+      "* D. T ấ t c ả   các ý trên.",
+      "Câu   26   ( M ộ t   đ áp án )",
+      "Câu 26: Trong phân tích thi ế t k ế   h ệ   th ố ng th ư ờ ng phân ra làm 3 lo ạ i thu ộ c tính c ủ a th ự c th ể ,   đ ó là:",
+      "* A. Thu ộ c tính khóa, thu ộ c tính mô t ả , thu ộ c tính k ế t n ố i.",
+      "B. Thu ộ c tính   đ ị nh danh, thu ộ c tính l ư u tr ữ , thu ộ c tính quan h ệ .",
+      "C. Thu ộ c tính khóa, thu ộ c tính   đ ị nh danh, thu ộ c tính k ế t n ố i.",
+      "D. Thu ộ c tính   đ ị nh danh, thu ộ c tính mô t ả , thu ộ c tính quan h ệ .",
+      "Câu   27   ( M ộ t   đ áp án )",
+      "Câu 27: Thu ộ c tính   đ ị nh danh trong mô hình th ự c th ể   liên k ế t   đư ợ c hi ể u là:",
+      "* A. Thu ộ c tính khoá.",
+      "B. Thu ộ c tính có m ộ t giá tr ị .",
+      "C. Thu ộ c tính không nh ậ p giá tr ị .",
+      "D. Thu ộ c tính   đ ặ t tên.",
+      "Câu   28   ( M ộ t   đ áp án )",
+      "Câu 28: Cho th ự c th ể   PHIEUTHU(so_phieu, tên_khách, dia_chi_khach, ngay_lap, ma_hang,",
+      "ten_hang, so_luong,don_gia). Thu ộ c tính nào là   đ ị nh danh?",
+      "* A. so_phieu.",
+      "B. ngay_lap.",
+      "C. ma_hang.",
+      "D. Không có   đ áp án   đ úng.",
+      "Câu   29   ( M ộ t   đ áp án )",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   6/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 7,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu 29: Thu ộ c tính khóa là thu ộ c tính mà các giá tr ị   c ủ a nó nh ậ n d ạ ng m ộ t th ự c th ể   m ộ t cách duy",
+      "nh ấ t trong m ộ t ki ể u th ự c th ể . V ậ y thu ộ c tính này g ồ m:",
+      "A. M ộ t thu ộ c tính duy nh ấ t.",
+      "B. M ộ t t ậ p t ố i thi ể u các thu ộ c tính.",
+      "* C. Ít nh ấ t là m ộ t thu ộ c tính.",
+      "D. T ấ t c ả   các ý trên   đ ề u   đ úng.",
+      "Câu   30   ( M ộ t   đ áp án )",
+      "Câu 30: Ph ươ ng th ứ c   đư ợ c hi ể u là:",
+      "* A. Nh ữ ng tác   đ ộ ng c ủ a l ớ p và   đ ố i t ư ợ ng vào h ệ   th ố ng.",
+      "B. Hình th ứ c mà l ớ p   đ ó   đ ố i x ử   v ớ i h ệ   th ố ng.",
+      "C. Là nh ữ ng ch ươ ng trình con c ủ a h ệ   th ố ng.",
+      "D. Là các   đ o ạ n ‘ ʼ code ʼ ʼ   c ủ a ch ươ ng trình.",
+      "Câu   31   ( M ộ t   đ áp án )",
+      "Câu 31: Gi ả   s ử   ta có ki ể u th ự c th ể   SV(MSV, hoten, ngaysinh,gioitinh) và ta có thông tin: msv= ʼ 01 ʼ ,",
+      "ngaysinh={1/5/1980}, gioitinh=nam. Thông tin chi ti ế t bên   đư ợ c hi ể u là gì?",
+      "* A. M ộ t cá th ể   c ủ a ki ể u th ự c th ể   SV.",
+      "B. M ộ t t ậ p th ự c th ể   c ủ a ki ể u th ự c th ể   SV.",
+      "C. M ộ t b ả n ghi trong b ả ng SV.",
+      "D. T ấ t c ả   các ý trên   đ ề u   đ úng.",
+      "Câu   32   ( M ộ t   đ áp án )",
+      "Câu 32: Trong l ư ợ c   đ ồ   ER, hình e-líp c ạ nh   đ ôi ký hi ệ u cho lo ạ i thu ộ c tính nào:",
+      "* A. Thu ộ c tính   đ a tr ị .",
+      "B. Thu ộ c tính ph ứ c h ợ p.",
+      "C. Thu ộ c tính d ẫ n xu ấ t.",
+      "D. Không bi ể u di ễ n thu ộ c tính.",
+      "Câu   33   ( M ộ t   đ áp án )",
+      "Câu 33: Tính   đ óng gói   đư ợ c hi ể u là:",
+      "* A. Code và d ữ   li ệ u   đư ợ c gói v ớ i nhau trong cùng m ộ t l ớ p.",
+      "B. Các   đ ố i t ư ợ ng   đư ợ c gói v ớ i nhau trong cùng m ộ t l ớ p.",
+      "C. Toàn b ộ   ch ươ ng trình t ạ o thành m ộ t gói th ố ng nh ấ t.",
+      "D. Code và d ữ   li ệ u t ạ o thành m ộ t kh ố i th ố ng nh ấ t. N ế u dùng d ữ   li ệ u thì ph ả i s ử   d ụ ng code và",
+      "ng ư ợ c l ạ i.",
+      "Câu   34   ( M ộ t   đ áp án )",
+      "Câu 34: Tính k ế   th ừ a   đư ợ c hi ể u là:",
+      "A. Code và d ữ   li ệ u k ế   th ừ a nhau t ừ   l ớ p c ũ   sang l ớ p m ớ i.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   7/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 8,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* B. Có th ể   k ế   th ừ a code và d ữ   li ệ u t ừ   l ớ p c ũ   sang l ớ p m ớ i.",
+      "C. Có th ể   k ế   th ừ a ph ươ ng th ứ c t ừ   l ớ p c ũ   sang l ớ p m ớ i.",
+      "D. Có th ể   k ế   th ừ a d ữ   li ệ u t ừ   l ớ p c ũ   sang l ớ p m ớ i.",
+      "Câu   35   ( M ộ t   đ áp án )",
+      "Câu 35: V ớ i phi ế u giao hàng trên. L ớ p Hàng g ồ m nh ữ ng thu ộ c tính nào?",
+      "* A. HANG(mã_hàng, tên_hàng,   đơ n_v ị ,   đơ n_giá, s ố _l ư ợ ng).",
+      "B. HANG(mã_hàng, tên_hàng,   đơ n_v ị ).",
+      "C. HANG(mã_hàng, tên_hàng,   đơ n_v ị ,   đơ n_giá, s ố _l ư ợ ng, thành_ti ề n).",
+      "D. Không có   đ áp án   đ úng.",
+      "Câu   36   ( M ộ t   đ áp án )",
+      "Câu 36: V ớ i phi ế u giao hàng trên. L ớ p Phi ế u_giao_hàng g ồ m các thu ộ c tính:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   8/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p7_1"
+      }
+    ]
+  },
+  {
+    "page": 9,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Không có   đ áp án   đ úng.",
+      "B. S ố _phi ế u, tên_khách, tên_hàng, S ố _l ư ợ ng,   đơ n_giá.",
+      "C. S ố _phi ế u, tên_khách, tên_hàng, S ố _l ư ợ ng,   đơ n_giá, thành_ti ề n.",
+      "D. S ố _phi ế u, tên_khách, tên_hàng, S ố _l ư ợ ng,   đơ n_giá,   đ ị a_ch ỉ _khách, thành_ti ề n.",
+      "Câu   37   ( M ộ t   đ áp án )",
+      "Câu 37: N ế u l ớ p Cây_ ă n_qu ả   và l ớ p Cây_bóng_mát g ộ p thành m ộ t l ớ p m ớ i l ấ y tên là Cây. L ớ p Cây",
+      "có   đ ầ y   đ ủ   các tính ch ấ t c ũ ng nh ư   thu ộ c tính c ủ a 2 l ớ p trên. L ớ p Cây   đ ã s ử   d ụ ng tính ch ấ t:",
+      "* A. T ổ ng quát hoá.",
+      "B. Chuyên bi ệ t hóa.",
+      "C. K ế   th ừ a và t ổ ng quát hoá.",
+      "D. K ế   th ừ a và chuyên bi ệ t hóa",
+      "E. Không có   đ áp án   đ úng",
+      "Câu   38   ( M ộ t   đ áp án )",
+      "Câu 38: N ế u l ớ p Cây   đư ợ c t ạ o thành t ừ   các ph ươ ng th ứ c c ủ a l ớ p cây_ ă n_qu ả   và l ớ p",
+      "Cây_bóng_mát thì L ớ p Cây   đ ã s ử   d ụ ng tính ch ấ t c ủ a h ư ớ ng   đ ố i t ư ợ ng là:",
+      "* A. K ế   th ừ a.",
+      "B. T ổ ng quát hoá.",
+      "C. Nâng c ấ p.",
+      "D.   Đ a hình.",
+      "Câu   39   ( M ộ t   đ áp án )",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   9/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p8_1"
+      }
+    ]
+  },
+  {
+    "page": 10,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu 39: Tính   đ óng gói   đư ợ c hi ể u là:",
+      "* A. Thu ộ c tính và ph ươ ng th ứ c luôn   đ i kèm v ớ i nhau.",
+      "B.   Đ i v ớ i thu ộ c tính nào thì ph ả i có ph ươ ng th ứ c   đ ấ y.",
+      "C. Ph ươ ng th ứ c có th ể   không ph ụ   thu ộ c vào thu ộ c tính.",
+      "D. Thu ộ c tính ph ả i nêu rõ thu ộ c tính   đ ó thu ộ c ki ể u gi ữ   li ệ u gì.",
+      "Câu   40   ( M ộ t   đ áp án )",
+      "Câu 40: Trong l ư ợ c   đ ồ   ER, phát bi ể u không   đ úng v ề   th ự c th ể   m ạ nh là:",
+      "A. T ồ n t ạ i   đ ộ c l ậ p v ớ i các ki ể u th ự c th ể   khác.",
+      "B. Có m ộ t   đ ị nh danh duy nh ấ t.",
+      "C. Là ch ủ   s ở   h ữ u n ế u có m ộ t ki ể u th ự c th ể   y ế u khác d ự a vào nó.",
+      "* D. Th ể   hi ệ n trên s ơ   đ ồ   b ằ ng hình ch ữ   nh ậ t c ạ nh   đ ôi.",
+      "Câu   41   ( M ộ t   đ áp án )",
+      "Câu 41: Trong l ư ợ c   đ ồ   ER, phát bi ể u không   đ úng v ề   th ự c th ể   y ế u:",
+      "A. T ồ n t ạ i   đ ộ c l ậ p v ớ i các ki ể u th ự c th ể   khác.",
+      "B. Có m ộ t   đ ị nh danh duy nh ấ t.",
+      "C. Là ch ủ   s ở   h ữ u n ế u có m ộ t ki ể u th ự c th ể   khác d ự a vào nó.",
+      "D. Th ể   hi ệ n trên s ơ   đ ồ   b ằ ng hình ch ữ   nh ậ t c ạ nh   đơ n.",
+      "* E. T ấ t c ả   các ý trên",
+      "Câu   42   ( M ộ t   đ áp án )",
+      "Câu 42: Trong l ư ợ c   đ ồ   ER, phát bi ể u nào   đ úng v ề   th ự c th ể   y ế u:",
+      "A. Không th ể   t ồ n t ạ i   đ ộ c l ậ p (1).",
+      "B. Không có   đ ị nh danh cho b ả n thân (2).",
+      "C. Th ể   hi ệ n trên s ơ   đ ồ   b ằ ng hình ch ữ   nh ậ t c ạ nh   đơ n (3).",
+      "* D. (1) và (2).",
+      "E. (2) và (3).",
+      "Câu   43   ( M ộ t   đ áp án )",
+      "Câu 43: Mô hình d ữ   li ệ u là:",
+      "* A. Là cách th ứ c trong   đ ó d ữ   li ệ u   đư ợ c l ư u tr ữ   t ổ   ch ứ c nh ư   m ộ t c ấ u trúc   đ ị nh s ẵ n v ớ i m ụ c   đ ích",
+      "truy c ậ p nhanh và hi ệ u qu ả   trong qu ả n lý.",
+      "B. Là cách th ứ c trong   đ ó d ữ   li ệ u   đư ợ c mô t ả   d ư ớ i d ạ ng b ả ng v ớ i các c ấ u trúc b ả ng, b ộ , khóa,",
+      "tr ư ờ ng nh ằ m m ụ c   đ ích qu ả n lý d ữ   li ệ u ph ụ c v ụ   truy c ậ p nhanh.",
+      "C. Là cách th ứ c trong   đ ó d ữ   li ệ u   đư ợ c mô t ả   d ư ớ i d ạ ng các l ớ p d ữ   li ệ u v ớ i các khái ni ệ m thu ộ c",
+      "tính, ph ươ ng th ứ c, nh ằ m m ụ c   đ ích qu ả n lý d ữ   li ệ u d ư ớ i d ạ ng   đ ố i t ư ợ ng.",
+      "D. T ấ t c ả   đ ề u   đ úng.",
+      "Câu   44   ( M ộ t   đ áp án )",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   10/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 11,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu 44: Trong tuyên ngôn th ứ   nh ấ t v ề   h ệ   qu ả n tr ị   CSDL h ư ớ ng   đ ố i t ư ợ ng, tác gi ả   đư a ra s ố   l ư ợ ng",
+      "đ ặ c tr ư ng c ủ a h ệ   qu ả n tr ị   CSDL h ư ớ ng   đ ố i t ư ợ ng bu ộ c ph ả i có:",
+      "* A. 13.",
+      "B. 14.",
+      "C. 15.",
+      "D. 16.",
+      "Câu   45   ( M ộ t   đ áp án )",
+      "Câu 45: Trong tiêu chu ẩ n ODMG h ỗ   tr ợ   b ộ   s ư u t ậ p các   đ ố i t ư ợ ng, g ồ m:",
+      "A. 3 lo ạ i.",
+      "B. 4 lo ạ i.",
+      "* C. 5 lo ạ i.",
+      "D. 6 lo ạ i.",
+      "Câu   46   ( M ộ t   đ áp án )",
+      "Câu 46: Trong tuyên ngôn th ế   h ệ   th ứ   3 c ủ a OODB ra   đ ờ i vào n ă m:",
+      "A. 1989",
+      "B. 1990",
+      "C. 1993",
+      "* D. 1995",
+      "Câu   47   ( M ộ t   đ áp án )",
+      "Câu 47: Thành ph ầ n chính trong ODMG 3.0 là:",
+      "A. Mô hình   đ ố i t ư ợ ng.",
+      "B. Ngôn ng ữ   đ ị nh ngh ĩ a   đ ố i t ư ợ ng.",
+      "C. Ngôn ng ữ   truy v ấ n   đ ố i t ư ợ ng.",
+      "D. Liên k ế t ngôn ng ữ .",
+      "* E. T ấ t c ả   ph ươ ng án   đ ề u   đ úng.",
+      "Câu   48   ( M ộ t   đ áp án )",
+      "Câu 48: So sánh s ự   t ươ ng   ứ ng mô hình d ữ   li ệ u quan h ệ   v ớ i mô hình h ư ớ ng   đ ố i t ư ợ ng Class t ươ ng",
+      "đươ ng v ớ i:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   11/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 12,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Relation.",
+      "B. Tuple.",
+      "C. Column.",
+      "D. Store Procedure.",
+      "Câu   49   ( M ộ t   đ áp án )",
+      "Câu 49: So sánh s ự   t ươ ng   ứ ng mô hình d ữ   li ệ u quan h ệ   v ớ i mô hình h ư ớ ng   đ ố i t ư ợ ng",
+      "ObjectInstance t ươ ng   đươ ng v ớ i:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   12/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p11_1"
+      }
+    ]
+  },
+  {
+    "page": 13,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Relation.",
+      "* B. Tuple.",
+      "C. Column.",
+      "D. Store Procedure.",
+      "Câu   50   ( M ộ t   đ áp án )",
+      "Câu 50: So sánh s ự   t ươ ng   ứ ng mô hình d ữ   li ệ u quan h ệ   v ớ i mô hình h ư ớ ng   đ ố i t ư ợ ng Attributes",
+      "t ươ ng   đươ ng v ớ i:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   13/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p12_1"
+      }
+    ]
+  },
+  {
+    "page": 14,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Relation.",
+      "B. Tuple.",
+      "* C. Column.",
+      "D. Store Procedure.",
+      "Câu   51   ( M ộ t   đ áp án )",
+      "Câu 51: Có hai h ư ớ ng phát tri ể n thành CSDL h ư ớ ng   đ ố i t ư ợ ng   đ ó là:",
+      "* A. M ở   r ộ ng ngôn ng ữ   l ậ p trình sang CSDL h ư ớ ng   đ ố i t ư ợ ng và m ở   r ộ ng mô hình quan h ệ   sang",
+      "CSDL h ư ớ ng   đ ố i t ư ợ ng.",
+      "B. M ở   r ộ ng ngôn ng ữ   l ậ p trình sang CSDL h ư ớ ng   đ ố i t ư ợ ng và m ở   r ộ ng mô hình m ạ ng sang CSDL",
+      "h ư ớ ng   đ ố i t ư ợ ng.",
+      "C. M ở   r ộ ng ngôn ng ữ   l ậ p trình sang CSDL h ư ớ ng   đ ố i t ư ợ ng và m ở   r ộ ng mô hình ki ế n trúc d ữ   li ệ u",
+      "sang CSDL h ư ớ ng   đ ố i t ư ợ ng.",
+      "D. Không có ph ươ ng án   đ úng.",
+      "Câu   52   ( M ộ t   đ áp án )",
+      "Câu 52: Gemtone là m ộ t OODB   đư ợ c m ở   r ộ ng theo h ư ớ ng phát tri ể n:",
+      "* A. Ngôn ng ữ   l ậ p trình.",
+      "B. Mô hình quan h ệ .",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   14/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p13_1"
+      }
+    ]
+  },
+  {
+    "page": 15,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "C. Mô hình m ạ ng.",
+      "D. Mô hình ki ế n trúc m ạ ng.",
+      "Câu   53   ( M ộ t   đ áp án )",
+      "Câu 53: INGRES là m ộ t OODB   đư ợ c m ở   r ộ ng theo h ư ớ ng phát tri ể n t ừ :",
+      "A. Ngôn ng ữ   l ậ p trình.",
+      "* B. Mô hình quan h ệ .",
+      "C. Mô hình m ạ ng.",
+      "D. Mô hình ki ế n trúc m ạ ng.",
+      "Câu   54   ( M ộ t   đ áp án )",
+      "Câu 54: ODL là ngôn ng ữ   đ ặ c t ả   đ ố i t ư ợ ng ph ổ   bi ế n, có   đ ặ c   đ i ể m:",
+      "A. H ỗ   tr ợ   tính kh ả   chuy ể n c ủ a l ư ợ c   đ ồ   CSDL (1).",
+      "B. H ỗ   tr ợ   m ọ i c ấ u trúc ng ữ   ngh ĩ a c ủ a mô hình   đ ố i t ư ợ ng không c ầ n theo chu ẩ n ODMG (2).",
+      "C. Dùng   đ ể   đ ị nh ngh ĩ a l ư ợ c   đ ồ   l ớ p, các ho ạ t   đ ộ ng và các tr ạ ng thái c ủ a t ậ p các   đ ố i t ư ợ ng trong",
+      "CSDL (3).",
+      "D. Dùng   đ ể   xây d ự ng mô hình l ớ p, hành vi c ủ a   đ ố i t ư ợ ng và duy trì tính toàn v ẹ n c ủ a CSDL (4).",
+      "E. (1) và (2).",
+      "* F. (1) và (3).",
+      "G. (1) và (4)",
+      "Câu   55   ( M ộ t   đ áp án )",
+      "Câu 55: Trong ngôn ng ữ   đ ị nh ngh ĩ a   đ ố i t ư ợ ng (ODL), t ừ   khóa mô t ả   tên chung c ủ a các cá th ể",
+      "trong l ớ p   đ ố i t ư ợ ng là:",
+      "* A. extent + Tên.",
+      "B. extends + Tên.",
+      "C. exception + Tên.",
+      "D. explicit + Tên.",
+      "Câu   56   ( M ộ t   đ áp án )",
+      "Câu 56: OQL là ngôn ng ữ   truy v ấ n CSDL h ư ớ ng   đ ố i t ư ợ ng   đ ã   đư ợ c   đ ề   xu ấ t trong:",
+      "* A. ODMG-93.",
+      "B. ODMG-95.",
+      "C. ODMG-92.",
+      "D. ODMG-99.",
+      "Câu   57   ( M ộ t   đ áp án )",
+      "Câu 57: OQL là ngôn ng ữ   truy v ấ n CSDL h ư ớ ng   đ ố i t ư ợ ng d ự a trên:",
+      "* A. Mô hình   đ ố i t ư ợ ng ODMG và SQL-92.",
+      "B. Mô hình   đ ố i t ư ợ ng OM và chu ẩ n ODMG-93.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   15/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 16,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "C. Mô hình l ớ p và ngôn ng ữ   truy v ấ n SQL.",
+      "D. Mô hình ORM và ngôn ng ữ   truy v ấ n h ư ớ ng   đ ố i t ư ợ ng.",
+      "Câu   58   ( M ộ t   đ áp án )",
+      "Câu 58: Mô hình EER là mô hình có khái ni ệ m:",
+      "A. T ấ t c ả   khái ni ệ m c ủ a mô hình ER.",
+      "B. L ớ p con và l ớ p cha.",
+      "C. T ổ ng quát hóa và chuyên bi ệ t hóa.",
+      "D. C ủ a h ư ớ ng   đ ố i t ư ợ ng nh ư : tính k ế   th ừ a.",
+      "* E. T ấ t c ả   các ý trên.",
+      "Câu   59   ( M ộ t   đ áp án )",
+      "Câu 59: Mô hình ER là mô hình có khái ni ệ m:",
+      "A. T ấ t c ả   khái ni ệ m c ủ a mô hình EER.",
+      "B. T ổ ng quát hóa và chuyên bi ệ t hóa.",
+      "* C. Thu ộ c tính và th ự c th ể .",
+      "D. T ấ t c ả   đ ề u   đ úng.",
+      "Câu   60   ( M ộ t   đ áp án )",
+      "Câu 60: Trong mô hình EER, khái ni ệ m chuyên bi ệ t hóa ngh ĩ a là:",
+      "* A. Quá trình   đ ị nh ngh ĩ a m ộ t ho ặ c nhi ề u ki ể u th ự c th ể   con c ủ a m ộ t ki ể u th ự c th ể   cha và xác   đ ị nh",
+      "các m ố i quan h ệ   cha con.",
+      "B. Quá trình   đ ị nh ngh ĩ a m ộ t ki ể u th ự c th ể   chung t ừ   m ộ t t ậ p các ki ể u th ự c th ể   chuyên bi ệ t.",
+      "C. Quá trình xác   đ ị nh m ộ t t ậ p h ợ p l ớ p con c ủ a ki ể u th ự c th ể .",
+      "D. Quá trình xác   đ ị nh m ộ t th ể   hi ệ n c ủ a ki ể u th ự c th ể   cha có th ể   đ ồ ng th ờ i là th ể   hi ệ n c ủ a nhi ề u",
+      "h ơ n m ộ t ki ể u th ự c th ể   con hay không.",
+      "Câu   61   ( M ộ t   đ áp án )",
+      "Câu 61: Trong mô hình EER, khái ni ệ m t ổ ng quát hóa ngh ĩ a là:",
+      "A. Quá trình   đ ị nh ngh ĩ a m ộ t ho ặ c nhi ề u ki ể u th ự c th ể   con c ủ a m ộ t ki ể u th ự c th ể   cha và xác   đ ị nh",
+      "các m ố i quan h ệ   cha con.",
+      "* B. Quá trình   đ ị nh ngh ĩ a m ộ t ki ể u th ự c th ể   chung t ừ   m ộ t t ậ p các ki ể u th ự c th ể   chuyên bi ệ t.",
+      "C. Quá trình xác   đ ị nh m ộ t t ậ p h ợ p l ớ p con c ủ a ki ể u th ự c th ể .",
+      "D. Quá trình xác   đ ị nh m ộ t th ể   hi ệ n c ủ a ki ể u th ự c th ể   cha có th ể   đ ồ ng th ờ i là th ể   hi ệ n c ủ a nhi ề u",
+      "h ơ n m ộ t ki ể u th ự c th ể   con hay không.",
+      "Câu   62   ( M ộ t   đ áp án )",
+      "Câu 62: Trong mô hình EER, quá trình t ổ ng quát hóa dùng cách thi ế t k ế :",
+      "A. TOP-DOWN.",
+      "* B. BOTTOM-UP.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   16/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 17,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "C. INSIDE-OUT.",
+      "D. OUTSIDE-IN.",
+      "Câu   63   ( M ộ t   đ áp án )",
+      "Câu 63: Trong mô hình EER, quá trình chuyên bi ệ t hóa dùng cách thi ế t k ế :",
+      "* A. TOP-DOWN.",
+      "B. BOTTOM-UP.",
+      "C. INSIDE-OUT.",
+      "D. OUTSIDE-IN.",
+      "Câu   64   ( M ộ t   đ áp án )",
+      "Câu 64: Trong mô hình th ự c th ể   liên k ế t (ER)   đ ể   bi ể u di ễ n m ộ t thu ộ c tính d ẫ n xu ấ t ta dùng ký hi ệ u:",
+      "A. Hình e-líp c ạ nh nét   đơ n.",
+      "B. Hình e-líp c ạ nh nét   đ ôi.",
+      "* C. Hình e-líp c ạ nh nét r ờ i.",
+      "D. Không có thu ộ c tính này.",
+      "Câu   65   ( M ộ t   đ áp án )",
+      "Câu 65: Trong mô hình th ự c th ể   liên k ế t (ER)   đ ể   bi ể u di ễ n m ộ t thu ộ c tính   đ a tr ị   ta s ử   d ụ ng:",
+      "A. Hình e-líp c ạ nh nét   đơ n.",
+      "* B. Hình e-líp c ạ nh nét   đ ôi.",
+      "C. Hình e-líp c ạ nh nét r ờ i.",
+      "D. Hình e-líp có   đ ánh d ấ u.",
+      "Câu   66   ( M ộ t   đ áp án )",
+      "Câu 66: Ch ọ n ph ươ ng án   ứ ng v ớ i thu ộ c tính   đ a tr ị :",
+      "A. Gi ớ i tính",
+      "* B. B ằ ng c ấ p",
+      "C. Trình   đ ộ",
+      "D. H ọ   và tên",
+      "Câu   67   ( M ộ t   đ áp án )",
+      "Câu 67: Ch ọ n ph ươ ng án   ứ ng v ớ i thu ộ c tính ph ứ c h ợ p:",
+      "A. Gi ớ i tính",
+      "B. B ằ ng c ấ p",
+      "C. Trình   đ ộ",
+      "* D. H ọ   và tên",
+      "Câu   68   ( M ộ t   đ áp án )",
+      "Câu 68: M ỗ i m ộ t th ự c th ể   chuy ể n thành m ộ t quan h ệ . Là m ộ t b ư ớ c trong vi ệ c chuy ể n   đ ổ i:",
+      "A. Mô hình th ự c t ế   sang mô hình th ự c th ể .",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   17/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 18,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "B. Mô hình th ự c th ể   sang mô hình h ư ớ ng   đ ố i t ư ợ ng.",
+      "C. Mô hình quan h ệ   sang mô hình h ư ớ ng   đ ố i t ư ợ ng.",
+      "* D. Mô hình th ự c th ể   sang mô hình quan h ệ .",
+      "Câu   69   ( M ộ t   đ áp án )",
+      "Câu 69: Khi chuy ể n   đ ổ i mô hình ER sang mô hình quan h ệ , ta th ự c hi ệ n. Ch ọ n   đ áp án   đ úng nh ấ t:",
+      "* A. V ớ i m ỗ i th ự c th ể   E trong l ư ợ c   đ ồ   ER chuy ể n thành m ộ t quan h ệ   R ch ứ a m ọ i thu ộ c tính c ủ a E.",
+      "B. V ớ i m ỗ i th ự c th ể   E trong l ư ợ c   đ ồ   ER chuy ể n thành m ộ t quan h ệ   R ch ứ a m ọ i thu ộ c tính c ủ a E và",
+      "các thu ộ c tính trong m ố i quan h ệ   liên quan   đ ế n th ự c th ể   E   đ ó.",
+      "C. V ớ i m ỗ i th ự c th ể   E trong l ư ợ c   đ ồ   ER chuy ể n thành m ộ t quan h ệ   R nh ư ng ch ỉ   l ấ y thu ộ c tính   đ ị nh",
+      "danh và   đ a tr ị   c ủ a th ự c th ể   E   đ ó.",
+      "D. V ớ i m ỗ i th ự c th ể   E trong l ư ợ c   đ ồ   ER chuy ể n thành m ộ t quan h ệ   R ch ứ a m ọ i thu ộ c tính c ủ a E và",
+      "thu ộ c tính   đ ị nh danh c ủ a quan h ệ   liên quan   đ ế n th ự c th ể   đ ó.",
+      "Câu   70   ( M ộ t   đ áp án )",
+      "Câu 70: Trong chuy ể n   đ ổ i mô hình ER sang mô hình quan h ệ , ta th ự c hi ệ n. Ch ọ n   đ áp án   đ úng",
+      "nh ấ t:",
+      "A. V ớ i m ỗ i ki ể u th ự c th ể   E trong l ư ợ c   đ ồ   ER t ạ o ra m ộ t quan h ệ   R ch ứ a m ọ i thu ộ c tính   đơ n c ủ a E.",
+      "V ớ i các thu ộ c tính ph ứ c h ợ p, ch ỉ   l ấ y các thu ộ c tính thành ph ầ n   đơ n c ủ a nó. Ch ọ n m ộ t trong các",
+      "thu ộ c tính khóa c ủ a E làm khóa chính cho R.",
+      "* B. Thu ộ c tính   đ ị nh danh c ủ a các th ự c th ể   E trong ER   đư ợ c chuy ể n thành thu ộ c tính khóa trong",
+      "quan h ệ   R.",
+      "C. Thu ộ c tính ph ứ c h ợ p trong E không   đư ợ c   đư a vào quan h ệ   R.",
+      "D. V ớ i m ỗ i ki ể u liên k ế t hai ngôi R ki ể u 1: N, hãy xác   đ ị nh quan h ệ   S bi ể u di ễ n ki ể u th ự c th ể   tham",
+      "gia   ở   phía N c ủ a ki ể u liên k ế t.   Đư a khóa chính c ủ a quan h ệ   T bi ể u di ễ n ki ể u th ự c th ể   tham gia vào",
+      "R   ở   phía 1 vào làm khóa ngoài trong S.",
+      "Câu   71   ( M ộ t   đ áp án )",
+      "Câu 71: Mô hình ER (hình trên) có m ấ y m ố i quan h ệ   s ở   h ữ u, ph ụ   thu ộ c:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   18/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 19,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. 2.",
+      "B. 3.",
+      "* C. 1.",
+      "D. 4.",
+      "Câu   72   ( M ộ t   đ áp án )",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   19/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p18_1"
+      }
+    ]
+  },
+  {
+    "page": 20,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu 72: Trong mô hình ER trên. Thu ộ c tính nào là ph ứ c h ợ p:",
+      "A. Giám sát.",
+      "B. Làm vi ệ c cho.",
+      "C.   Đ ị a   đ i ể m.",
+      "* D. H ọ   tên.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   20/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p19_1"
+      }
+    ]
+  },
+  {
+    "page": 21,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu   73   ( M ộ t   đ áp án )",
+      "Câu 73:   Đ ể   chuy ể n   đ ổ i thu ộ c tính   đ a tr ị   t ừ   mô hình ER sang mô hình h ư ớ ng   đ ố i t ư ợ ng ta th ự c hi ệ n:",
+      "* A. M ỗ i m ộ t thu ộ c tính   đ a tr ị   thành m ộ t l ớ p m ớ i.",
+      "B. Các thu ộ c tính   đ a tr ị   trong ER thành m ộ t l ớ p m ớ i.",
+      "C. Gi ữ   nguyên không c ầ n thay   đ ổ i gì.",
+      "D. T ấ t c ả   đ ề u   đ úng.",
+      "Câu   74   ( M ộ t   đ áp án )",
+      "Câu 74:   Đ ể   chuy ể n   đ ổ i thu ộ c tính ph ứ c h ợ p trong mô hình ER sang mô hình h ư ớ ng   đ ố i t ư ợ ng, ta",
+      "th ự c hi ệ n:",
+      "A. Chuy ể n thành m ộ t l ớ p m ớ i.",
+      "B. Chuy ể n   đ ổ i thu ộ c tính   đ a tr ị .",
+      "C. Chuy ể n thành m ố i liên k ế t.",
+      "* D. T ấ t c ả   đ ề u sai.",
+      "Câu   75   ( M ộ t   đ áp án )",
+      "Câu 75: Chuy ể n   đ ổ i m ỗ i m ộ t thu ộ c tính   đ a tr ị   c ủ a m ộ t th ự c th ể   thành m ộ t quan h ệ   m ớ i. Là m ộ t",
+      "b ư ớ c trong vi ệ c chuy ể n   đ ổ i:",
+      "A. Chuy ể n   đ ổ i m ố i quan h ệ   N:M.",
+      "* B. Chuy ể n   đ ổ i thu ộ c tính   đ a tr ị .",
+      "C. V ớ i ki ể u liên k ế t n ngôi R.",
+      "D. T ấ t c ả   đ ề u   đ úng.",
+      "Câu   76   ( M ộ t   đ áp án )",
+      "Câu 76: Chuy ể n   đ ổ i t ừ   mô hình ER sang mô hình Quan h ệ   ta   đư ợ c các quan h ệ :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   21/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 22,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Nhân Viên,   Đơ n V ị , Con, D ự   án, Qu ả n Lý, Làm vi ệ c cho, Ki ể m.",
+      "B. Qu ả n lý, Nhân viên,   Đơ n v ị , Con, D ự   án.",
+      "* C. Nhân viên,   Đơ n v ị , Con, D ự   án.",
+      "D. T ấ t c ả   đ ề u sai.",
+      "Câu   77   ( M ộ t   đ áp án )",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   22/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p21_1"
+      }
+    ]
+  },
+  {
+    "page": 23,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu 77: Chuy ể n   đ ổ i t ừ   mô hình ER sang mô hình quan h ệ . Vi ệ c chuy ể n   đ ổ i m ố i liên k ế t là chuy ể n",
+      "đ ổ i m ố i liên k ế t:",
+      "A. N:1.",
+      "B. 1:N.",
+      "C. 1:1.",
+      "* D. T ấ t c ả   đ ề u   đ úng.",
+      "Câu   78   ( M ộ t   đ áp án )",
+      "Câu 78: Hình trên m ố i quan h ệ   nào ch ứ a thu ộ c tính riêng c ủ a quan h ệ :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   23/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 24,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Qu ả n lý.",
+      "B. Làm vi ệ c.",
+      "C. Ki ể m.",
+      "D. Có.",
+      "Câu   79   ( M ộ t   đ áp án )",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   24/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p23_1"
+      }
+    ]
+  },
+  {
+    "page": 25,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu 79: Hình trên, khi chuy ể n   đ ổ i t ừ   mô hình ER sang mô hình quan h ệ , các m ố i quan h ệ   nào s ẽ",
+      "đư ợ c chuy ể n   đ ổ i b ằ ng cách l ấ y khoá chính c ủ a quan h ệ   này   đư a vào quan h ệ   kia làm khoá liên",
+      "k ế t?",
+      "A. Làm vi ệ c cho.",
+      "B. Giám sát.",
+      "C. Ki ể m.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   25/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p24_1"
+      }
+    ]
+  },
+  {
+    "page": 26,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* D. T ấ t c ả   các ph ươ ng án trên.",
+      "Câu   80   ( M ộ t   đ áp án )",
+      "Câu 80: Chuy ể n   đ ổ i t ừ   mô hình ER sang mô hình quan h ệ   hãy cho bi ế t các m ố i quan h ệ   nào trong",
+      "l ư ợ c   đ ồ   ER trên s ẽ   đư ợ c chuy ể n   đ ổ i thành m ộ t quan h ệ   m ớ i:",
+      "* A. Làm vi ệ c.",
+      "B. Làm vi ệ c cho.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   26/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p25_1"
+      }
+    ]
+  },
+  {
+    "page": 27,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "C. Ki ể m.",
+      "D. T ấ t c ả   các ph ươ ng án trên.",
+      "Câu   81   ( M ộ t   đ áp án )",
+      "Câu 81: Chuy ể n   đ ổ i t ừ   mô hình ER sang mô hình quan h ệ   hãy cho bi ế t các m ố i quan h ệ   nào trong",
+      "l ư ợ c   đ ồ   ER trên s ẽ   đư ợ c chuy ể n   đ ổ i thành m ộ t quan h ệ   m ớ i:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   27/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p26_1"
+      }
+    ]
+  },
+  {
+    "page": 28,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Giám sát.",
+      "B. Làm vi ệ c cho.",
+      "C. Ki ể m.",
+      "* D. T ấ t c ả   các ph ươ ng án trên   đ ề u sai.",
+      "Câu   82   ( M ộ t   đ áp án )",
+      "Câu 82: Trong l ư ợ c   đ ồ   ER Công Ty trên cho bi ế t thu ộ c tính nào là thu ộ c tính   đ a tr ị ?",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   28/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 29,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A.   Đ ị a   đ i ể m.",
+      "B. H ọ   tên.",
+      "C. Con.",
+      "D. Gi ớ i tính.",
+      "Câu   83   ( M ộ t   đ áp án )",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   29/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p28_1"
+      }
+    ]
+  },
+  {
+    "page": 30,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu 83: Trong l ư ợ c   đ ồ   ER Công Ty trên cho bi ế t thu ộ c tính nào là thu ộ c tính ph ứ c?",
+      "A.   Đ ị a   đ i ể m.",
+      "* B. H ọ   tên.",
+      "C. Con.",
+      "D. Gi ớ i tính.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   30/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p29_1"
+      }
+    ]
+  },
+  {
+    "page": 31,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu   84   ( M ộ t   đ áp án )",
+      "Câu 84: Trong l ư ợ c   đ ồ   ER Công Ty trên cho bi ế t quan h ệ   nào là quan h ệ   tham gia vào 3 m ố i liên",
+      "k ế t tr ở   lên?",
+      "A. Con.",
+      "* B. Nhân viên.",
+      "C. D ự   án.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   31/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p30_1"
+      }
+    ]
+  },
+  {
+    "page": 32,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "D.   Đơ n v ị .",
+      "Câu   85   ( M ộ t   đ áp án )",
+      "Câu 85: Khi chuy ể n   đ ổ i t ừ   mô hình ER sang mô hình quan h ệ   t ạ i b ư ớ c th ứ   nh ấ t ta   đư ợ c quan h ệ",
+      "Nhân viên (Mã s ố , H ọ   đ ệ m, Tên, Ngày sinh, Gi ớ i tính, L ươ ng,   Đ ị a ch ỉ ). N ế u th ự c hi ệ n ti ế p b ư ớ c th ứ",
+      "hai ta   đư ợ c quan h ệ   Nhân viên g ồ m các thu ộ c tính sau:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   32/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p31_1"
+      }
+    ]
+  },
+  {
+    "page": 33,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Không có gì thay   đ ổ i.",
+      "B. Nhân viên (Mã s ố , H ọ   đ ệ m, Tên, Ngày sinh, Gi ớ i tính, L ươ ng,   Đ ị a ch ỉ , Con).",
+      "C. Nhân viên (Mã s ố , H ọ   đ ệ m, Tên, Ngày sinh, Gi ớ i tính, L ươ ng,   Đ ị a ch ỉ , Ng ư ờ i qu ả n lý).",
+      "D. T ấ t c ả   đ ề u sai.",
+      "Câu   86   ( M ộ t   đ áp án )",
+      "Câu 86: Khi chuy ể n   đ ổ i t ừ   mô hình ER sang mô hình quan h ệ   t ạ i b ư ớ c th ứ   hai ta   đư ợ c quan h ệ",
+      "Nhân viên (Mã s ố , H ọ   đ ệ m, Tên, Ngày sinh, Gi ớ i tính, L ươ ng,   Đ ị a ch ỉ ). N ế u chuy ể n   đ ổ i sang mô",
+      "hình h ư ớ ng   đ ố i t ư ợ ng thì quan h ệ   nhân viên g ồ m các thu ộ c tính:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   33/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 34,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Không có gì thay   đ ổ i.",
+      "B. Nhân viên (Mã s ố , H ọ   đ ệ m, Tên, Ngày sinh, Gi ớ i tính, L ươ ng,   Đ ị a ch ỉ , Ng ư ờ i giám sát).",
+      "C. Nhân viên (Mã s ố , H ọ   đ ệ m, Tên, Ngày sinh, Gi ớ i tính, L ươ ng,   Đ ị a ch ỉ , Ng ư ờ i qu ả n lý).",
+      "D. T ấ t c ả   đ ề u sai.",
+      "Câu   87   ( M ộ t   đ áp án )",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   34/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p33_1"
+      }
+    ]
+  },
+  {
+    "page": 35,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu 87: Khi chuy ể n   đ ổ i t ừ   mô hình ER sang mô hình quan h ệ .   Đ ể   chuy ể n   đ ổ i m ố i quan h ệ   làm vi ệ c",
+      "cho   đ ố i v ớ i quan h ệ   Nhân viên (Mã s ố , H ọ   đ ệ m, Tên, Ngày sinh, Gi ớ i tính, L ươ ng,   Đ ị a ch ỉ , Ng ư ờ i",
+      "giám sát). Ta   đư ợ c quan h ệ   Nhân viên m ớ i g ồ m thu ộ c tính:",
+      "A. Không có gì thay   đ ổ i.",
+      "* B. Nhân viên (Mã s ố , H ọ   đ ệ m, Tên, Ngày sinh, Gi ớ i tính, L ươ ng,   Đ ị a ch ỉ , Ng ư ờ i giám sát, Mã   đơ n",
+      "v ị ).",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   35/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p34_1"
+      }
+    ]
+  },
+  {
+    "page": 36,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "C. Nhân viên (Mã s ố , H ọ   đ ệ m, Tên, Ngày sinh, Gi ớ i tính, L ươ ng,   Đ ị a ch ỉ , Ng ư ờ i qu ả n lý, Ng ư ờ i giám",
+      "sát).",
+      "D. T ấ t c ả   đ ề u sai.",
+      "Câu   88   ( M ộ t   đ áp án )",
+      "Câu 88: Khi chuy ể n   đ ổ i t ừ   mô hình ER sang mô hình quan h ệ .   Đ ể   chuy ể n   đ ổ i hai m ố i liên k ế t là",
+      "Kiêm và làm vi ệ c cho c ủ a quan h ệ   D ự   án (Mã s ố , Tên,   Đ ị a   đ i ể m), ta   đư ợ c quan h ệ   D ự   án g ồ m các",
+      "thu ộ c tính sau:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   36/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 37,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Không có gì thay   đ ổ i.",
+      "* B. D ự   án (Mã s ố , Tên,   Đ ị a   đ i ể m, Mã   đơ n v ị ).",
+      "C. D ự   án (Mã s ố , Tên,   Đ ị a   đ i ể m, Mã   đơ n v ị , Mã nhân viên).",
+      "D. T ấ t c ả   đ ề u sai.",
+      "Câu   89   ( M ộ t   đ áp án )",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   37/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p36_1"
+      }
+    ]
+  },
+  {
+    "page": 38,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu 89: Khi chuy ể n   đ ổ i t ừ   mô hình ER sang mô hình quan h ệ .   Đ ể   chuy ể n   đ ổ i m ố i quan h ệ   Kiêm",
+      "đ ố i v ớ i quan h ệ   Đơ n v ị   (Mã s ố , Tên,   Đ ị a   đ i ể m) ta   đư ợ c quan h ệ   Đơ n v ị   m ớ i g ồ m các thu ộ c tính sau:",
+      "A. Không có gì thay   đ ổ i.",
+      "* B.   Đơ n v ị   (Mã s ố , Tên,   Đ ị a   đ i ể m, Mã d ự   án).",
+      "C.   Đơ n v ị   (Mã s ố , Tên,   Đ ị a   đ i ể m, Mã d ự   án, Mã nhân viên).",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   38/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p37_1"
+      }
+    ]
+  },
+  {
+    "page": 39,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "D. T ấ t c ả   đ ề u sai.",
+      "Câu   90   ( M ộ t   đ áp án )",
+      "Câu 90: Khi chuy ể n   đ ổ i t ừ   mô hình ER sang mô hình quan h ệ   t ạ i b ư ớ c th ứ   hai ta   đư ợ c quan h ệ   Đơ n",
+      "v ị   (Mã s ố , Tên,   Đ ị a   đ i ể m). N ế u th ự c hi ệ n ti ế p b ư ớ c th ứ   ba ta   đư ợ c quan h ệ   Đơ n v ị   g ồ m các thu ộ c",
+      "tính sau:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   39/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p38_1"
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Không có gì thay   đ ổ i.",
+      "* B.   Đơ n v ị   (Mã s ố , Tên,   Đ ị a   đ i ể m, Ng ư ờ i qu ả n lý).",
+      "C.   Đơ n v ị   (Mã s ố , Tên,   Đ ị a   đ i ể m, Mã d ự   án, Mã nhân viên).",
+      "D. T ấ t c ả   đ ề u sai.",
+      "Câu   91   ( M ộ t   đ áp án )",
+      "Câu 91: Khi chuy ể n   đ ổ i t ừ   mô hình ER sang mô hình quan h ệ   t ạ i b ư ớ c th ứ   ba ta   đư ợ c quan h ệ   Đơ n",
+      "v ị   (Mã s ố , Tên,   Đ ị a   đ i ể m, Ng ư ờ i qu ả n lý). N ế u th ự c hi ệ n ti ế p b ư ớ c th ứ   t ư   ta   đư ợ c quan h ệ   Đơ n v ị",
+      "g ồ m các thu ộ c tính sau:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   40/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 41,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Không có gì thay   đ ổ i.",
+      "B.   Đơ n v ị   (Mã s ố , Tên,   Đ ị a   đ i ể m).",
+      "C.   Đơ n v ị   (Mã s ố , Tên,   Đ ị a   đ i ể m, Mã d ự   án, Mã nhân viên).",
+      "D. T ấ t c ả   đ ề u sai.",
+      "Câu   92   ( M ộ t   đ áp án )",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   41/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p40_1"
+      }
+    ]
+  },
+  {
+    "page": 42,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu 92: Trong mô hình th ự c th ể   liên k ế t, thu ộ c tính   đơ n ngh ĩ a là:",
+      "* A. Thu ộ c tính có ki ể u d ữ   li ệ u nguyên t ố .",
+      "B. Thu ộ c tính có giá tr ị   duy nh ấ t cho m ộ t th ự c th ể .",
+      "C. Thu ộ c tính có giá tr ị   đư ợ c l ư u duy nh ấ t m ộ t l ầ n.",
+      "D. Thu ộ c tính có th ể   có nhi ề u giá tr ị   đơ n gi ả n   đ ể   mô t ả .",
+      "Câu   93   ( M ộ t   đ áp án )",
+      "Câu 93: Trong mô hình th ự c th ể   liên k ế t, thu ộ c tính ph ứ c h ợ p ngh ĩ a là:",
+      "A. Thu ộ c tính không th ể   phân chia   đư ợ c thành các thành ph ầ n nh ỏ   h ơ n.",
+      "B. Thu ộ c tính có giá tr ị   duy nh ấ t cho m ộ t th ự c th ể .",
+      "* C. Không có ph ươ ng án   đ úng.",
+      "D. Thu ộ c tính có th ể   có m ộ t t ậ p giá tr ị   cho cùng m ộ t th ự c th ể .",
+      "Câu   94   ( M ộ t   đ áp án )",
+      "Câu 94: Trong mô hình th ự c th ể   liên k ế t, thu ộ c tính   đ a tr ị   ngh ĩ a là:",
+      "A. Thu ộ c tính không th ể   phân chia   đư ợ c thành các thành ph ầ n nh ỏ   h ơ n.",
+      "B. Thu ộ c tính có giá tr ị   duy nh ấ t cho m ộ t th ự c th ể   c ụ   th ể .",
+      "C. Thu ộ c tính có ki ể u t ổ   h ợ p t ừ   nhi ề u thu ộ c tính khác.",
+      "* D. Thu ộ c tính có m ộ t t ậ p h ợ p các giá tr ị   cho cùng m ộ t th ự c th ể .",
+      "Câu   95   ( M ộ t   đ áp án )",
+      "Câu 95: Cho mô t ả   bài toán sau: M ộ t b ệ nh vi ệ n có m ộ t s ố   l ư ợ ng l ớ n các bác s ĩ   đă ng ký. M ỗ i bác s ĩ",
+      "có m ộ t mã s ố   duy nh ấ t, h ọ   tên,   đ ị a ch ỉ   và s ố   đ i ệ n tho ạ i. M ỗ i bác s ĩ   đ ề u có ít nh ấ t m ộ t chuyên",
+      "khoa. Thông tin v ề   chuyên khoa g ồ m mã chuyên khoa, tên chuyên khoa. B ệ nh vi ệ n l ư u tr ữ   tên,",
+      "đ ị a ch ỉ   c ủ a b ệ nh nhân, và gán cho m ỗ i b ệ nh nhân mã s ố   duy nh ấ t. B ấ t c ứ   b ệ nh nhân nh ậ p vi ệ n",
+      "ph ả i   đư ợ c theo dõi b ở i m ộ t và ch ỉ   m ộ t bác s ĩ . Khi nh ậ p vi ệ n, b ệ nh nhân ph ả i   đư ợ c   đ i ề u tr ị   b ở i ít",
+      "nh ấ t m ộ t bác s ĩ . M ộ t bác s ĩ   có th ể   đ i ề u tr ị   nhi ề u b ệ nh nhân, ho ặ c không   đ i ề u tr ị   b ấ t k ỳ   b ệ nh nhân",
+      "nào. B ấ t c ứ   khi nào b ệ nh nhân   đư ợ c   đ i ề u tr ị   b ở i m ộ t bác s ĩ , b ệ nh vi ệ n   đ ề u ghi l ạ i ngày và gi ờ   và",
+      "li ệ u pháp   đ i ề u tr ị . Hãy cho bi ế t các ki ể u th ự c th ể   có trong bài toán trên?",
+      "* A. Bác s ĩ , Chuyên khoa, B ệ nh nhân.",
+      "B. B ệ nh vi ệ n, Bác s ĩ , Chuyên khoa, B ệ nh nhân, Li ệ u pháp   đ i ề u tr ị .",
+      "C. Không có ph ươ ng án   đ úng.",
+      "D. Bác s ĩ , Khoa, B ệ nh nhân.",
+      "Câu   96   ( M ộ t   đ áp án )",
+      "Câu 96: Cho mô t ả   bài toán sau: M ộ t b ệ nh vi ệ n có m ộ t s ố   l ư ợ ng l ớ n các bác s ĩ   đă ng ký. M ỗ i bác s ĩ",
+      "có m ộ t mã s ố   duy nh ấ t, h ọ   tên,   đ ị a ch ỉ   và s ố   đ i ệ n tho ạ i. M ỗ i bác s ĩ   đ ề u có ít nh ấ t m ộ t chuyên",
+      "khoa. Thông tin v ề   chuyên khoa g ồ m mã chuyên khoa, tên chuyên khoa. B ệ nh vi ệ n l ư u tr ữ   tên,",
+      "đ ị a ch ỉ   c ủ a b ệ nh nhân, và gán cho m ỗ i b ệ nh nhân mã s ố   duy nh ấ t. B ấ t c ứ   b ệ nh nhân nh ậ p vi ệ n",
+      "ph ả i   đư ợ c theo dõi b ở i m ộ t và ch ỉ   m ộ t bác s ĩ . Khi nh ậ p vi ệ n, b ệ nh nhân ph ả i   đư ợ c   đ i ề u tr ị   b ở i ít",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   42/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 43,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "nh ấ t m ộ t bác s ĩ . M ộ t bác s ĩ   có th ể   đ i ề u tr ị   nhi ề u b ệ nh nhân, ho ặ c không   đ i ề u tr ị   b ấ t k ỳ   b ệ nh nhân",
+      "nào. B ấ t c ứ   khi nào b ệ nh nhân   đư ợ c   đ i ề u tr ị   b ở i m ộ t bác s ĩ , b ệ nh vi ệ n   đ ề u ghi l ạ i ngày và gi ờ   và",
+      "li ệ u pháp   đ i ề u tr ị . Hãy cho bi ế t các m ố i quan h ệ   có trong bài toán trên?",
+      "A. Bác s ĩ   có Chuyên khoa.",
+      "B. Bác s ĩ   Theo dõi B ệ nh nhân.",
+      "C. Bác s ĩ   đ i ề u tr ị   B ệ nh nhân.",
+      "* D. T ấ t c ả   đ ề u   đ úng.",
+      "Câu   97   ( M ộ t   đ áp án )",
+      "Câu 97: Cho mô t ả   bài toán sau: M ộ t b ệ nh vi ệ n có m ộ t s ố   l ư ợ ng l ớ n các bác s ĩ   đă ng ký. M ỗ i bác s ĩ",
+      "có m ộ t mã s ố   duy nh ấ t, h ọ   tên,   đ ị a ch ỉ   và s ố   đ i ệ n tho ạ i. M ỗ i bác s ĩ   đ ề u có ít nh ấ t m ộ t chuyên",
+      "khoa. Thông tin v ề   chuyên khoa g ồ m mã chuyên khoa, tên chuyên khoa. B ệ nh vi ệ n l ư u tr ữ   tên,",
+      "đ ị a ch ỉ   c ủ a b ệ nh nhân, và gán cho m ỗ i b ệ nh nhân mã s ố   duy nh ấ t. B ấ t c ứ   b ệ nh nhân nh ậ p vi ệ n",
+      "ph ả i   đư ợ c theo dõi b ở i m ộ t và ch ỉ   m ộ t bác s ĩ . Khi nh ậ p vi ệ n, b ệ nh nhân ph ả i   đư ợ c   đ i ề u tr ị   b ở i ít",
+      "nh ấ t m ộ t bác s ĩ . M ộ t bác s ĩ   có th ể   đ i ề u tr ị   nhi ề u b ệ nh nhân, ho ặ c không   đ i ề u tr ị   b ấ t k ỳ   b ệ nh nhân",
+      "nào. B ấ t c ứ   khi nào b ệ nh nhân   đư ợ c   đ i ề u tr ị   b ở i m ộ t bác s ĩ , b ệ nh vi ệ n   đ ề u ghi l ạ i ngày và gi ờ   và",
+      "li ệ u pháp   đ i ề u tr ị . Hãy ch ỉ   ra quan h ệ   có thu ộ c tính   đ i kèm?",
+      "A. Bác s ĩ   có Chuyên khoa.",
+      "B. Bác s ĩ   Theo dõi B ệ nh nhân.",
+      "* C. Bác s ĩ   đ i ề u tr ị   B ệ nh nhân.",
+      "D. T ấ t c ả   đ ề u   đ úng.",
+      "Câu   98   ( M ộ t   đ áp án )",
+      "Câu 98: Cho mô t ả   bài toán sau: M ộ t b ệ nh vi ệ n có m ộ t s ố   l ư ợ ng l ớ n các bác s ĩ   đă ng ký. M ỗ i bác s ĩ",
+      "có m ộ t mã s ố   duy nh ấ t, h ọ   tên,   đ ị a ch ỉ   và s ố   đ i ệ n tho ạ i. M ỗ i bác s ĩ   đ ề u có ít nh ấ t m ộ t chuyên",
+      "khoa. Thông tin v ề   chuyên khoa g ồ m mã chuyên khoa, tên chuyên khoa. B ệ nh vi ệ n l ư u tr ữ   tên,",
+      "đ ị a ch ỉ   c ủ a b ệ nh nhân, và gán cho m ỗ i b ệ nh nhân mã s ố   duy nh ấ t. B ấ t c ứ   b ệ nh nhân nh ậ p vi ệ n",
+      "ph ả i   đư ợ c theo dõi b ở i m ộ t và ch ỉ   m ộ t bác s ĩ . Khi nh ậ p vi ệ n, b ệ nh nhân ph ả i   đư ợ c   đ i ề u tr ị   b ở i ít",
+      "nh ấ t m ộ t bác s ĩ . M ộ t bác s ĩ   có th ể   đ i ề u tr ị   nhi ề u b ệ nh nhân, ho ặ c không   đ i ề u tr ị   b ấ t k ỳ   b ệ nh nhân",
+      "nào. B ấ t c ứ   khi nào b ệ nh nhân   đư ợ c   đ i ề u tr ị   b ở i m ộ t bác s ĩ , b ệ nh vi ệ n   đ ề u ghi l ạ i ngày và gi ờ   và",
+      "li ệ u pháp   đ i ề u tr ị . Hãy ch ỉ   ra quan h ệ   n phân trong bài toán trên?",
+      "A. Bác s ĩ   có Chuyên khoa.",
+      "B. Bác s ĩ   Theo dõi B ệ nh nhân.",
+      "C. Bác s ĩ   đ i ề u tr ị   B ệ nh nhân.",
+      "* D. Không có ph ươ ng án   đ úng.",
+      "Câu   99   ( M ộ t   đ áp án )",
+      "Câu 99: Trong mô hình   đ ố i t ư ợ ng ODMG b ộ   s ư u t ậ p các   đ ố i t ư ợ ng là:",
+      "* A. Set, Bag, List, Array, Dictionary.",
+      "B. Set, Tuple, Bag, List, Dictionary.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   43/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 44,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "C. Set, Bag, List, Record, Tuple.",
+      "D. Set, List, Bag, Array, Tuple.",
+      "E. T ấ t c ả   các ý trên.",
+      "Câu   100   ( M ộ t   đ áp án )",
+      "Câu 100: Thu ộ c tính   đ a tr ị   trong l ư ợ c   đ ồ   h ư ớ ng   đ ố i t ư ợ ng   đư ợ c xác   đ ị nh v ớ i t ừ   khóa:",
+      "* A. Set",
+      "B. Union",
+      "C. Get",
+      "D. Không có ph ươ ng án   đ úng.",
+      "Ph ầ n 2",
+      "Câu   1   ( M ộ t   đ áp án )",
+      "Câu 101: T ừ   khóa Set ch ỉ   ra r ằ ng b ộ   các   đ ố i t ư ợ ng yêu c ầ u:",
+      "* A. Không s ắ p x ế p, không   đư ợ c trùng nhau.",
+      "B. Không s ắ p x ế p,   đư ợ c trùng nhau.",
+      "C.   Đư ợ c s ắ p x ế p,   đư ợ c thêm các ph ầ n t ử .",
+      "D.   Đư ợ c s ắ p x ế p,   đư ợ c thay th ế   các ph ầ n t ử .",
+      "E. Không s ắ p x ế p các c ặ p <khóa, giá tr ị >",
+      "Câu   2   ( M ộ t   đ áp án )",
+      "Câu 102: T ừ   khóa Bag ch ỉ   ra r ằ ng b ộ   các   đ ố i t ư ợ ng yêu c ầ u:",
+      "A. Không s ắ p x ế p, không   đư ợ c trùng nhau.",
+      "* B. Không s ắ p x ế p,   đư ợ c trùng nhau.",
+      "C.   Đư ợ c s ắ p x ế p,   đư ợ c thêm các ph ầ n t ử .",
+      "D.   Đư ợ c s ắ p x ế p,   đư ợ c thay th ế   các ph ầ n t ử .",
+      "E. Không s ắ p x ế p các c ặ p <khóa, giá tr ị >",
+      "Câu   3   ( M ộ t   đ áp án )",
+      "Câu 103: T ừ   khóa List ch ỉ   ra r ằ ng b ộ   các   đ ố i t ư ợ ng yêu c ầ u:",
+      "A. Không s ắ p x ế p, không   đư ợ c trùng nhau.",
+      "B. Không s ắ p x ế p,   đư ợ c trùng nhau.",
+      "* C.   Đư ợ c s ắ p x ế p,   đư ợ c thêm các ph ầ n t ử .",
+      "D.   Đư ợ c s ắ p x ế p,   đư ợ c thay th ế   các ph ầ n t ử .",
+      "E. Không s ắ p x ế p các c ặ p <khóa, giá tr ị >",
+      "Câu   4   ( M ộ t   đ áp án )",
+      "Câu 104: T ừ   khóa Array ch ỉ   ra r ằ ng b ộ   các   đ ố i t ư ợ ng yêu c ầ u:",
+      "A. Không s ắ p x ế p, không   đư ợ c trùng nhau.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   44/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 45,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "B. Không s ắ p x ế p,   đư ợ c trùng nhau.",
+      "C.   Đư ợ c s ắ p x ế p,   đư ợ c thêm các ph ầ n t ử .",
+      "* D.   Đư ợ c s ắ p x ế p,   đư ợ c thay th ế   các ph ầ n t ử .",
+      "E. Không s ắ p x ế p các c ặ p <khóa, giá tr ị >",
+      "Câu   5   ( M ộ t   đ áp án )",
+      "Câu 105: Chuy ể n   đ ổ i t ừ   mô hình ER sang mô hình h ư ớ ng   đ ố i t ư ợ ng g ồ m m ấ y quy t ắ c chuy ể n   đ ổ i:",
+      "A. 3.",
+      "B. 4.",
+      "* C. 5.",
+      "D. 6.",
+      "Câu   6   ( M ộ t   đ áp án )",
+      "Câu 106: Quy t ắ c chuy ể n   đ ổ i th ứ   nh ấ t t ừ   mô hình ER sang mô hình h ư ớ ng   đ ố i t ư ợ ng là:",
+      "* A. Chuy ể n   đ ổ i m ố i quan h ệ   is-a.",
+      "B. Chuy ể n   đ ổ i m ỗ i quan h ệ   1:1.",
+      "C. Chuy ể n   đ ổ i m ố i quan h ệ   1:n.",
+      "D. Chuy ể n   đ ổ i m ố i quan h ệ   n:m.",
+      "Câu   7   ( M ộ t   đ áp án )",
+      "Câu 107: Quy t ắ c chuy ể n   đ ổ i th ứ   hai t ừ   mô hình ER sang mô hình h ư ớ ng   đ ố i t ư ợ ng là:",
+      "A. Chuy ể n   đ ổ i m ố i quan h ệ   is-a.",
+      "B. Chuy ể n   đ ổ i m ỗ i quan h ệ   1:1.",
+      "C. Chuy ể n   đ ổ i m ố i quan h ệ   1:n.",
+      "* D. Không có ph ươ ng án   đ úng.",
+      "Câu   8   ( M ộ t   đ áp án )",
+      "Câu 108: Quy t ắ c chuy ể n   đ ổ i th ứ   hai t ừ   mô hình ER sang mô hình h ư ớ ng   đ ố i t ư ợ ng là:",
+      "A. Chuy ể n   đ ổ i m ố i quan h ệ   nh ị   nguyên is-a (is-an).",
+      "* B. Chuy ể n   đ ổ i m ố i quan h ệ   nh ị   nguyên không thu ộ c tính.",
+      "C. Chuy ể n   đ ổ i m ố i quan h ệ   nh ị   nguyên có kèm thu ộ c tính.",
+      "D. Không có ph ươ ng án   đ úng.",
+      "Câu   9   ( M ộ t   đ áp án )",
+      "Câu 109: Quan h ệ   nh ị   nguyên không thu ộ c tính là:",
+      "A. Quan h ệ   g ồ m ít nh ấ t hai th ự c th ể   tham gia và không phát sinh thu ộ c tính khi x ả y ra m ố i quan",
+      "h ệ .",
+      "* B. Quan h ệ   ph ả i có hai th ự c th ể   tham gia và không phát sinh thu ộ c tính khi x ả y ra m ố i quan h ệ .",
+      "C. Quan h ệ   có nhi ề u nh ấ t hai th ự c th ể   tham gia và không phát sinh thu ộ c tính khi x ả y ra m ố i quan",
+      "h ệ .",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   45/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 46,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "D. Không có ph ươ ng án   đ úng.",
+      "Câu   10   ( M ộ t   đ áp án )",
+      "Câu 110: Quy t ắ c chuy ể n   đ ổ i th ứ   ba t ừ   mô hình ER sang mô hình h ư ớ ng   đ ố i t ư ợ ng là:",
+      "A. Chuy ể n   đ ổ i m ố i quan h ệ   nh ị   nguyên is-a (is-an).",
+      "B. Chuy ể n   đ ổ i m ỗ i quan h ệ   nh ị   nguyên không thu ộ c tính.",
+      "* C. Chuy ể n   đ ổ i m ố i quan h ệ   nh ị   nguyên có kèm thu ộ c tính.",
+      "D. Chuy ể n   đ ổ i m ố i quan h ệ   nh ị   nguyên ph ả n x ạ .",
+      "E. Không có ph ươ ng án   đ úng.",
+      "Câu   11   ( M ộ t   đ áp án )",
+      "Câu 111: Quy t ắ c chuy ể n   đ ổ i th ứ   t ư   t ừ   mô hình ER sang mô hình h ư ớ ng   đ ố i t ư ợ ng là:",
+      "A. Chuy ể n   đ ổ i m ố i quan h ệ   is-a (is-an).",
+      "B. Chuy ể n   đ ổ i m ỗ i quan h ệ   không thu ộ c tính.",
+      "C. Chuy ể n   đ ổ i m ố i quan h ệ   có kèm thu ộ c tính.",
+      "* D. Chuy ể n   đ ổ i m ố i quan h ệ   ph ả n x ạ .",
+      "E. Không có ph ươ ng án   đ úng.",
+      "Câu   12   ( M ộ t   đ áp án )",
+      "Câu 112: Quy t ắ c chuy ể n   đ ổ i th ứ   n ă m t ừ   mô hình ER sang mô hình h ư ớ ng   đ ố i t ư ợ ng là:",
+      "A. Chuy ể n   đ ổ i m ố i quan h ệ   nh ị   nguyên is-a (is-an).",
+      "B. Chuy ể n   đ ổ i m ỗ i quan h ệ   nh ị   nguyên không thu ộ c tính.",
+      "C. Chuy ể n   đ ổ i m ố i quan h ệ   nh ị   nguyên có kèm thu ộ c tính.",
+      "D. Chuy ể n   đ ổ i m ố i quan h ệ   nh ị   nguyên ph ả n x ạ .",
+      "* E. Không có ph ươ ng án   đ úng.",
+      "Câu   13   ( M ộ t   đ áp án )",
+      "Câu 113: Quy t ắ c chuy ể n   đ ổ i th ứ   n ă m t ừ   mô hình ER sang mô hình h ư ớ ng   đ ố i t ư ợ ng là:",
+      "A. Chuy ể n   đ ổ i m ố i quan h ệ   is-a (is-an).",
+      "* B. Chuy ể n   đ ổ i m ố i quan h ệ   đ a nguyên.",
+      "C. Chuy ể n   đ ổ i m ố i quan h ệ   ph ả n x ạ .",
+      "D. Chuy ể n   đ ổ i m ố i quan h ệ   nh ị   nguyên.",
+      "E. Không có ph ươ ng án   đ úng.",
+      "Câu   14   ( M ộ t   đ áp án )",
+      "Câu 114: N ộ i dung c ủ a quy t ắ c chuy ể n   đ ổ i th ứ   nh ấ t t ừ   mô hình ER sang mô hình h ư ớ ng   đ ố i t ư ợ ng",
+      "là:",
+      "* A. N ế u t ậ p th ự c th ể   A là có m ố i quan h ệ   is-a v ớ i t ậ p th ự c th ể   B thì l ớ p A s ẽ   k ế   th ừ a t ấ t c ả   các",
+      "thu ộ c tính trong l ớ p B,   đ ồ ng th ờ i b ổ   sung các thu ộ c tính riêng c ủ a l ớ p A.   Đ ây chính là tính k ế",
+      "th ừ a trong mô hình d ữ   li ệ u h ư ớ ng   đ ố i t ư ợ ng.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   46/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 47,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "B. N ế u hai t ậ p th ự c th ể   A và B có m ố i quan h ệ   R (R không có thu ộ c tính), thì m ỗ i l ớ p A và B, ngoài",
+      "các thu ộ c tính trong t ậ p th ự c th ể   A và B, s ẽ   đư ợ c b ổ   sung thêm thu ộ c tính R (g ọ i là thu ộ c tính m ố i",
+      "quan h ệ ).",
+      "C. Xét m ộ t t ậ p th ự c th ể   A có m ố i quan h ệ   R vào chính t ậ p A. N ế u thông qua R m ỗ i   đ ố i t ư ợ ng thu ộ c",
+      "l ớ p A có quan h ệ   nhi ề u nh ấ t v ớ i m ộ t   đ ố i t ư ợ ng thu ộ c l ớ p A thì thu ộ c tính R trong l ớ p A s ẽ   đư ợ c",
+      "khai báo: <Tên thu ộ c tính R>: <L ớ p A>. Trong tr ư ờ ng h ợ p m ỗ i   đ ố i t ư ợ ng thu ộ c l ớ p A có th ể   quan",
+      "h ệ   v ớ i nhi ề u   đ ố i t ư ợ ng thu ộ c l ớ p A thì thu ộ c tính R có khai báo: <Tên thu ộ c tính R>: set(<L ớ p A>).",
+      "D. Không có ph ươ ng án   đ úng.",
+      "Câu   15   ( M ộ t   đ áp án )",
+      "Câu 115: N ộ i dung c ủ a quy t ắ c chuy ể n   đ ổ i th ứ   hai t ừ   mô hình ER sang mô hình h ư ớ ng   đ ố i t ư ợ ng là:",
+      "A. N ế u t ậ p th ự c th ể   A là có m ố i quan h ệ   is-a v ớ i t ậ p th ự c th ể   B thì l ớ p A s ẽ   k ế   th ừ a t ấ t c ả   các",
+      "thu ộ c tính trong l ớ p B,   đ ồ ng th ờ i b ổ   sung các thu ộ c tính riêng c ủ a l ớ p A.   Đ ây chính là tính k ế   th ừ a",
+      "trong mô hình d ữ   li ệ u h ư ớ ng   đ ố i t ư ợ ng.",
+      "* B. N ế u hai t ậ p th ự c th ể   A và B có m ố i quan h ệ   R (R không có thu ộ c tính), thì m ỗ i l ớ p A và B,",
+      "ngoài các thu ộ c tính trong t ậ p th ự c th ể   A và B, s ẽ   đư ợ c b ổ   sung thêm thu ộ c tính R (g ọ i là thu ộ c",
+      "tính m ố i quan h ệ ).",
+      "C. Xét m ộ t t ậ p th ự c th ể   A có m ố i quan h ệ   R vào chính t ậ p A. N ế u thông qua R m ỗ i   đ ố i t ư ợ ng thu ộ c",
+      "l ớ p A có quan h ệ   nhi ề u nh ấ t v ớ i m ộ t   đ ố i t ư ợ ng thu ộ c l ớ p A thì thu ộ c tính R trong l ớ p A s ẽ   đư ợ c",
+      "khai báo: <Tên thu ộ c tính R>: <L ớ p A>. Trong tr ư ờ ng h ợ p m ỗ i   đ ố i t ư ợ ng thu ộ c l ớ p A có th ể   quan",
+      "h ệ   v ớ i nhi ề u   đ ố i t ư ợ ng thu ộ c l ớ p A thì thu ộ c tính R có khai báo: <Tên thu ộ c tính R>: set(<L ớ p A>).",
+      "D. Không có ph ươ ng án   đ úng.",
+      "Câu   16   ( M ộ t   đ áp án )",
+      "Câu 116: N ộ i dung c ủ a quy t ắ c chuy ể n   đ ổ i th ứ   ba t ừ   mô hình ER sang mô hình h ư ớ ng   đ ố i t ư ợ ng là:",
+      "A. N ế u t ậ p th ự c th ể   A là có m ố i quan h ệ   is-a v ớ i t ậ p th ự c th ể   B thì l ớ p A s ẽ   k ế   th ừ a t ấ t c ả   các",
+      "thu ộ c tính trong l ớ p B,   đ ồ ng th ờ i b ổ   sung các thu ộ c tính riêng c ủ a l ớ p A.   Đ ây chính là tính k ế   th ừ a",
+      "trong mô hình d ữ   li ệ u h ư ớ ng   đ ố i t ư ợ ng.",
+      "B. N ế u hai t ậ p th ự c th ể   A và B có m ố i quan h ệ   R (R không có thu ộ c tính), thì m ỗ i l ớ p A và B, ngoài",
+      "các thu ộ c tính trong t ậ p th ự c th ể   A và B, s ẽ   đư ợ c b ổ   sung thêm thu ộ c tính R (g ọ i là thu ộ c tính m ố i",
+      "quan h ệ ).",
+      "* C. Xét m ộ t t ậ p th ự c th ể   A có m ố i quan h ệ   R vào chính t ậ p  :   . Trong tr ư ờ ng h ợ p m ỗ i   đ ố i t ư ợ ng",
+      "A. N ế u thông qua R m ỗ i   đ ố i t ư ợ ng thu ộ c l ớ p A có quan h ệ thu ộ c l ớ p A có th ể   quan h ệ   v ớ i nhi ề u",
+      "nhi ề u nh ấ t v ớ i m ộ t   đ ố i t ư ợ ng thu ộ c l ớ p A thì thu ộ c tính R  đ ố i t ư ợ ng thu ộ c l ớ p A thì thu ộ c tính R",
+      "trong l ớ p A s ẽ   đư ợ c khai báo: có khai báo:   : set( ).",
+      "D. Không có ph ươ ng án   đ úng.",
+      "Câu   17   ( M ộ t   đ áp án )",
+      "Câu 117: Cho l ư ợ c   đ ồ   ER trên ta ph ả i áp d ụ ng quy t ắ c s ố   m ấ y   đ ể   chuy ể n m ố i quan h ệ   is-a sang mô",
+      "hình h ư ớ ng   đ ố i t ư ợ ng:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   47/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 48,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Quy t ắ c s ố   1.",
+      "B. Quy t ắ c s ố   2.",
+      "C. Quy t ắ c s ố   3.",
+      "D. Quy t ắ c s ố   4.",
+      "Câu   18   ( M ộ t   đ áp án )",
+      "Câu 118: Cho l ư ợ c   đ ồ   ER trên sau khi áp d ụ ng quy t ắ c chuy ể n   đ ổ i mô hình ER sang mô hình h ư ớ ng",
+      "đ ố i t ư ợ ng ta s ẽ   đư ợ c k ế t qu ả :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   48/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p47_1"
+      }
+    ]
+  },
+  {
+    "page": 49,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. T ạ i l ớ p Nhân viên s ẽ   có thêm thu ộ c tính inherits: Nguoi.",
+      "B. Không có gì thay   đ ổ i   ở   l ư ợ c   đ ồ   hai l ớ p.",
+      "C. T ạ i l ớ p Nguoi có thêm thu ộ c tính inherits: Nhân viên.",
+      "D. T ạ i l ớ p Nhân viên s ẽ   có thêm thu ộ c tính inherits: Nguoi và t ạ i l ớ p Nguoi có thêm thu ộ c tính",
+      "inherits: Nhân viên.",
+      "Câu   19   ( M ộ t   đ áp án )",
+      "Câu 119: Cho l ư ợ c   đ ồ   ER trên sau khi áp d ụ ng quy t ắ c s ố   m ấ y   đ ể   chuy ể n m ố i quan h ệ   quanly sang",
+      "mô hình h ư ớ ng   đ ố i t ư ợ ng:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   49/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p48_1"
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Quy t ắ c s ố   1.",
+      "* B. Quy t ắ c s ố   2.",
+      "C. Quy t ắ c s ố   3.",
+      "D. Quy t ắ c s ố   4.",
+      "Câu   20   ( M ộ t   đ áp án )",
+      "Câu 120: Cho l ư ợ c   đ ồ   ER trên sau khi áp d ụ ng quy t ắ c chuy ể n   đ ổ i mô hình ER sang mô hình",
+      "h ư ớ ng   đ ố i t ư ợ ng ta s ẽ   đư ợ c k ế t qu ả :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   50/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p49_1"
+      }
+    ]
+  },
+  {
+    "page": 51,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. T ạ i l ớ p Tr ư ở ng khoa s ẽ   có thêm thu ộ c tính quanly: Khoa.",
+      "B. Không có gì thay   đ ổ i   ở   l ư ợ c   đ ồ   hai l ớ p.",
+      "C. T ạ i l ớ p Khoa có thêm thu ộ c tính quanly: Truongkhoa.",
+      "* D. T ạ i l ớ p Tr ư ở ng khoa có thêm thu ộ c tính quanly: Khoa và t ạ i l ớ p Khoa có thêm thu ộ c tính",
+      "quanly: Truongkhoa.",
+      "Câu   21   ( M ộ t   đ áp án )",
+      "Câu 121: Cho l ư ợ c   đ ồ   ER trên sau khi áp d ụ ng quy t ắ c s ố   m ấ y   đ ể   chuy ể n m ố i quan h ệ   quanly sang",
+      "mô hình h ư ớ ng   đ ố i t ư ợ ng:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   51/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p50_1"
+      }
+    ]
+  },
+  {
+    "page": 52,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Quy t ắ c s ố   1.",
+      "* B. Quy t ắ c s ố   2.",
+      "C. Quy t ắ c s ố   3.",
+      "D. Quy t ắ c s ố   4.",
+      "Câu   22   ( M ộ t   đ áp án )",
+      "Câu 122: Cho l ư ợ c   đ ồ   ER trên sau khi áp d ụ ng quy t ắ c chuy ể n   đ ổ i mô hình ER sang mô hình",
+      "h ư ớ ng   đ ố i t ư ợ ng ta s ẽ   đư ợ c k ế t qu ả :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   52/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p51_1"
+      }
+    ]
+  },
+  {
+    "page": 53,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. T ạ i l ớ p Giáo viên s ẽ   có thêm thu ộ c tính Thuoc: Khoa.",
+      "B. T ạ i l ớ p Giáo viên s ẽ   có thêm thu ộ c tính Thuoc: set(Khoa) và t ạ i l ớ p Khoa có thêm thu ộ c tính",
+      "Thuoc: set(Giaovien).",
+      "C. T ạ i l ớ p Khoa có thêm thu ộ c tính Thuoc: set(Giaovien).",
+      "* D. T ạ i l ớ p Giáo viên s ẽ   có thêm thu ộ c tính Thuoc: Khoa và t ạ i l ớ p Khoa có thêm thu ộ c tính",
+      "Thuoc: set(Giaovien).",
+      "Câu   23   ( M ộ t   đ áp án )",
+      "Câu 123: Cho l ư ợ c   đ ồ   ER trên sau khi áp d ụ ng quy t ắ c chuy ể n   đ ổ i mô hình ER sang mô hình",
+      "h ư ớ ng   đ ố i t ư ợ ng ta s ẽ   đư ợ c k ế t qu ả :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   53/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p52_1"
+      }
+    ]
+  },
+  {
+    "page": 54,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. T ạ i l ớ p Giáo viên s ẽ   có thêm thu ộ c tính Thuoc: set(Khoa).",
+      "B. T ạ i l ớ p Giáo viên s ẽ   có thêm thu ộ c tính Thuoc: set(Khoa) và t ạ i l ớ p Khoa có thêm thu ộ c tính",
+      "Thuoc: set(Giaovien).",
+      "C. T ạ i l ớ p Khoa có thêm thu ộ c tính Thuoc: set(Giaovien).",
+      "D. T ạ i l ớ p Giáo viên s ẽ   có thêm thu ộ c tính Thuoc: Khoa và t ạ i l ớ p Khoa có thêm thu ộ c tính Thuoc:",
+      "(Giaovien).",
+      "* E. Không có ph ươ ng án   đ úng.",
+      "Câu   24   ( M ộ t   đ áp án )",
+      "Câu 124: Cho l ư ợ c   đ ồ   ER trên sau khi áp d ụ ng quy t ắ c s ố   m ấ y   đ ể   chuy ể n m ố i quan h ệ   quanly",
+      "sang mô hình h ư ớ ng   đ ố i t ư ợ ng:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   54/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p53_1"
+      }
+    ]
+  },
+  {
+    "page": 55,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Quy t ắ c s ố   1.",
+      "* B. Quy t ắ c s ố   2.",
+      "C. Quy t ắ c s ố   3.",
+      "D. Quy t ắ c s ố   4.",
+      "Câu   25   ( M ộ t   đ áp án )",
+      "Câu 125: Cho l ư ợ c   đ ồ   ER trên sau khi áp d ụ ng quy t ắ c chuy ể n   đ ổ i mô hình ER sang mô hình h ư ớ ng",
+      "đ ố i t ư ợ ng ta s ẽ   đư ợ c k ế t qu ả :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   55/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p54_1"
+      }
+    ]
+  },
+  {
+    "page": 56,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. T ạ i l ớ p Giáo viên s ẽ   có thêm thu ộ c tính Giang: set(Mon).",
+      "* B. T ạ i l ớ p Giáo viên s ẽ   có thêm thu ộ c tính Giang: set(Mon) và t ạ i l ớ p Mon có thêm thu ộ c tính",
+      "Giang: Set(Giaovien).",
+      "C. T ạ i l ớ p Mon có thêm thu ộ c tính Giang: set(Giaovien).",
+      "D. T ạ i l ớ p Giáo viên s ẽ   có thêm thu ộ c tính Thuoc: Khoa và t ạ i l ớ p Khoa có thêm thu ộ c tính Thuoc:",
+      "(Giaovien).",
+      "E. Không có ph ươ ng án   đ úng.",
+      "Câu   26   ( M ộ t   đ áp án )",
+      "Câu 126: Cho l ư ợ c   đ ồ   ER trên sau khi áp d ụ ng quy t ắ c s ố   m ấ y   đ ể   chuy ể n m ố i quan h ệ   ph ả n x ạ",
+      "sang mô hình h ư ớ ng   đ ố i t ư ợ ng:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   56/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p55_1"
+      }
+    ]
+  },
+  {
+    "page": 57,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Quy t ắ c s ố   1.",
+      "B. Quy t ắ c s ố   2.",
+      "* C. Quy t ắ c s ố   3.",
+      "D. Quy t ắ c s ố   4.",
+      "Câu   27   ( M ộ t   đ áp án )",
+      "Câu 127: Cho l ư ợ c   đ ồ   ER trên sau khi áp d ụ ng quy t ắ c chuy ể n   đ ổ i mô hình ER sang mô hình h ư ớ ng",
+      "đ ố i t ư ợ ng ta s ẽ   đư ợ c k ế t qu ả :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   57/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p56_1"
+      }
+    ]
+  },
+  {
+    "page": 58,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. T ạ i l ớ p Giáo viên s ẽ   có thêm thu ộ c tính Giang1: set(Gvien_Khoa).",
+      "B. T ạ i l ớ p Giáo viên s ẽ   có thêm thu ộ c tính Giang1: set(Gvien_Khoa) và t ạ i l ớ p Khoa có thêm thu ộ c",
+      "tính Giang2: Set(Gvien_Khoa).",
+      "C. T ạ i l ớ p Khoa có thêm thu ộ c tính Giang2: set(Gvien_Khoa).",
+      "* D. T ạ i l ớ p Giáo viên s ẽ   có thêm thu ộ c tính Giang1: set(Gvien_Khoa) và t ạ i l ớ p Khoa có thêm thu ộ c",
+      "tính Giang2: Set(Gvien_Khoa). Và l ớ p Gvien_Khoa s ẽ   có thu ộ c tính là (ID_gvien_khoa: AllID,",
+      "Giang1: Giaovien, Giang2: Khoa, tongsotiet: integer).",
+      "E. Không có ph ươ ng án   đ úng.",
+      "Câu   28   ( M ộ t   đ áp án )",
+      "Câu 128: Cho l ư ợ c   đ ồ   ER trên sau khi áp d ụ ng quy t ắ c s ố   m ấ y   đ ể   chuy ể n m ố i quan h ệ   Gi ả ng sang",
+      "mô hình h ư ớ ng   đ ố i t ư ợ ng:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   58/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p57_1"
+      }
+    ]
+  },
+  {
+    "page": 59,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Quy t ắ c s ố   1.",
+      "B. Quy t ắ c s ố   2.",
+      "C. Quy t ắ c s ố   3.",
+      "* D. Quy t ắ c s ố   4.",
+      "Câu   29   ( M ộ t   đ áp án )",
+      "Câu 129: Cho l ư ợ c   đ ồ   ER trên, tên các th ự c th ể   có trong l ư ợ c   đ ồ   là:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   59/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p58_1"
+      }
+    ]
+  },
+  {
+    "page": 60,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Giaovien, Giang, Khoa.",
+      "* B. Giaovien, Khoa.",
+      "C. Giaovien, Khoa, Tongsotiet, Giang.",
+      "D. Không có ph ươ ng án nào   đ úng.",
+      "Câu   30   ( M ộ t   đ áp án )",
+      "Câu 130: Cho l ư ợ c   đ ồ   ER trên, Tongsotiet   đư ợ c g ọ i là:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   60/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p59_1"
+      }
+    ]
+  },
+  {
+    "page": 61,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Thu ộ c tính c ủ a liên k ế t Giang.",
+      "B. Thu ộ c tính c ủ a ki ể u th ự c th ể   Khoa và Giáo viên.",
+      "C. Thu ộ c tính không th ể   s ử   d ụ ng.",
+      "D. Không có ph ươ ng án nào   đ úng.",
+      "Câu   31   ( M ộ t   đ áp án )",
+      "Câu 131: Cho l ư ợ c   đ ồ   ER trên, sau khi chuy ể n   đ ổ i t ừ   mô hình ER sang mô hình quan h ệ   ta s ẽ   đư ợ c",
+      "nh ữ ng quan h ệ   nào:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   61/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p60_1"
+      }
+    ]
+  },
+  {
+    "page": 62,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Quan h ệ : Giáo viên, Khoa, Gvien_Khoa (sinh ra do liên k ế t Giang).",
+      "B. Quan h ệ : Giáo viên, Khoa.",
+      "C. Không th ể   chuy ể n   đ ổ i mô hình sang mô hình quan h ệ .",
+      "D. Không có ph ươ ng án nào   đ úng.",
+      "Câu   32   ( M ộ t   đ áp án )",
+      "Câu 132: Cho l ư ợ c   đ ồ   ER trên,   đ ể   chuy ể n   đ ổ i liên k ế t Gi ả ng sang mô hình quan h ệ   ta ph ả i th ự c",
+      "hi ệ n b ư ớ c chuy ể n   đ ổ i th ứ :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   62/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p61_1"
+      }
+    ]
+  },
+  {
+    "page": 63,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. 3.",
+      "B. 4.",
+      "* C. 5.",
+      "D. 6.",
+      "Câu   33   ( M ộ t   đ áp án )",
+      "Câu 133: Cho l ư ợ c   đ ồ   ER trên,   đ ể   chuy ể n   đ ổ i liên k ế t Thu ộ c sang mô hình quan h ệ   ta ph ả i th ự c",
+      "hi ệ n b ư ớ c chuy ể n   đ ổ i th ứ :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   63/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p62_1"
+      }
+    ]
+  },
+  {
+    "page": 64,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. 3.",
+      "* B. 4.",
+      "C. 5.",
+      "D. 6.",
+      "Câu   34   ( M ộ t   đ áp án )",
+      "Câu 134: Cho l ư ợ c   đ ồ   ER trên, chuy ể n   đ ổ i l ư ợ c   đ ồ   sang mô hình quan h ệ   ta   đư ợ c các quan h ệ :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   64/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p63_1"
+      }
+    ]
+  },
+  {
+    "page": 65,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Giáo viên, Giáo viên_thu ộ c_Khoa, Khoa.",
+      "B. Khoa, Giáo viên.",
+      "C. Khoa.",
+      "D. Giáo viên.",
+      "Câu   35   ( M ộ t   đ áp án )",
+      "Câu 135: Cho l ư ợ c   đ ồ   ER trên, chuy ể n   đ ổ i l ư ợ c   đ ồ   sang mô hình quan h ệ   ta   đư ợ c các thu ộ c tính",
+      "c ủ a quan h ệ   nh ư   sau:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   65/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p64_1"
+      }
+    ]
+  },
+  {
+    "page": 66,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Giáo viên(id_gv, hodem, ten, tuoi, id_k); Khoa(id_k, tenkhoa, sodienthoai).",
+      "B. Giáo viên(id_gv, hoten, tuoi); Khoa(id_k, tenkhoa, sodienthoai).",
+      "C. Gáo viên(id_gv, hoten, tuoi); Khoa(id_k, tenkhoa, sodienthoai, id_gv).",
+      "D. Không có ph ươ ng án   đ úng.",
+      "Câu   36   ( M ộ t   đ áp án )",
+      "Câu 136: Cho l ư ợ c   đ ồ   ER trên, chuy ể n   đ ổ i l ư ợ c   đ ồ   sang mô hình quan h ệ   ta   đư ợ c các thu ộ c tính",
+      "c ủ a quan h ệ   nh ư   sau:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   66/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p65_1"
+      }
+    ]
+  },
+  {
+    "page": 67,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Truongkhoa(id_tk, hodem, ten, tuoi); Khoa(id_k, tenkhoa, sodienthoai, id_tk).",
+      "B. Truongkhoa(id_tk, hoten, tuoi, id_khoa); Khoa(id_k, tenkhoa, sodienthoai, id_tk).",
+      "C. Truongkhoa(id_tk, hodem, ten, tuoi); Quanly(id_tk, id_khoa); Khoa(id_k, tenkhoa, sodienthoai,",
+      "id_tk).",
+      "D. Truongkhoa(id_tk, hodem, ten, tuoi, id_khoa), Khoa(id_k, tenkhoa, sodienthoai).",
+      "Câu   37   ( M ộ t   đ áp án )",
+      "Câu 137: Cho l ư ợ c   đ ồ   ER trên, chuy ể n   đ ổ i l ư ợ c   đ ồ   sang mô hình quan h ệ   ta áp d ụ ng b ư ớ c chuy ể n",
+      "đ ổ i th ứ :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   67/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p66_1"
+      }
+    ]
+  },
+  {
+    "page": 68,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. 3.",
+      "B. 4.",
+      "C. 5.",
+      "D. 7.",
+      "Câu   38   ( M ộ t   đ áp án )",
+      "Câu 138: H ạ t nhân c ủ a mô hình h ư ớ ng   đ ố i t ư ợ ng là:",
+      "* A. L ớ p.",
+      "B. Quan h ệ .",
+      "C. Th ự c th ể .",
+      "D. Liên k ế t.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   68/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p67_1"
+      }
+    ]
+  },
+  {
+    "page": 69,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu   39   ( M ộ t   đ áp án )",
+      "Câu 139: Trong mô hình h ư ớ ng   đ ố i t ư ợ ng, s ự   liên k ế t gi ữ a các l ớ p   đ ố i t ư ợ ng th ự c hi ệ n thông qua:",
+      "A. Liên k ế t.",
+      "B. K ế t nh ậ p.",
+      "C. K ế   th ừ a và s ự   ph ụ   thu ộ c.",
+      "* D. T ấ t c ả   các ph ươ ng án   đ ề u   đ úng.",
+      "Câu   40   ( M ộ t   đ áp án )",
+      "Câu 140: Trong mô hình h ư ớ ng   đ ố i t ư ợ ng, m ỗ i quan h ệ   gi ữ a các l ớ p   đư ợ c th ể   hi ệ n nh ư :",
+      "A. K ế   th ừ a.",
+      "B. S ự   tr ừ u t ư ợ ng.",
+      "C. Ph ươ ng th ứ c.",
+      "* D. Thu ộ c tính c ủ a l ớ p, g ọ i là thu ộ c tính quan h ệ .",
+      "Câu   41   ( M ộ t   đ áp án )",
+      "Câu 141: Trong mô hình h ư ớ ng   đ ố i t ư ợ ng, l ớ p A có thu ộ c tính m ố i quan h ệ   R v ớ i l ớ p B thì thu ộ c tính",
+      "m ố i quan h ệ   R có:",
+      "* A. Ki ể u d ữ   li ệ u là l ớ p B.",
+      "B. Ki ể u d ữ   li ệ u cha   đư ợ c xác   đ ị nh.",
+      "C. Ki ể u d ữ   li ệ u quan h ệ .",
+      "D. Ki ể u d ữ   li ệ u s ố   nguyên.",
+      "Câu   42   ( M ộ t   đ áp án )",
+      "Câu 142: Trong mô hình h ư ớ ng   đ ố i t ư ợ ng, l ớ p A có thu ộ c tính m ố i quan h ệ   R v ớ i l ớ p B, n ế u m ỗ i   đ ố i",
+      "t ư ợ ng thu ộ c l ớ p A có quan h ệ   v ớ i nhi ề u   đ ố i t ư ợ ng thu ộ c l ớ p B thì R   đư ợ c xem nh ư   thu ộ c tính:",
+      "* A.   Đ a tr ị .",
+      "B.   Đơ n tr ị .",
+      "C. Ph ứ c h ợ p.",
+      "D. Phát sinh.",
+      "Câu   43   ( M ộ t   đ áp án )",
+      "Câu 143: Trong mô hình h ư ớ ng   đ ố i t ư ợ ng, l ớ p A có thu ộ c tính m ố i quan h ệ   R v ớ i l ớ p B, và thu ộ c",
+      "tính R là thu ộ c tính   đ a tr ị   thì trong l ớ p A ta s ẽ   khai báo:",
+      "A. R: l ớ p B;",
+      "* B. R: set(l ớ p B);",
+      "C. R: set(l ớ p A);",
+      "D. R: l ớ p A;",
+      "Câu   44   ( M ộ t   đ áp án )",
+      "Câu 144: Trong mô hình h ư ớ ng   đ ố i t ư ợ ng,   đ ể   khai báo thu ộ c tính ph ứ c ta s ử   d ụ ng t ừ   khóa:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   69/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 70,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Set;",
+      "B. List;",
+      "C. Bag;",
+      "* D. Tuple;",
+      "Câu   45   ( M ộ t   đ áp án )",
+      "Câu 145: Trong mô hình h ư ớ ng   đ ố i t ư ợ ng,   đ ể   khai báo thu ộ c tính b ằ ng c ấ p ta khai báo nh ư   sau:",
+      "A. B ằ ng c ấ p: Tuple;",
+      "* B. B ằ ng c ấ p: Set;",
+      "C. B ằ ng c ấ p: List;",
+      "D. B ằ ng c ấ p: Bag;",
+      "Câu   46   ( M ộ t   đ áp án )",
+      "Câu 146: Trong mô hình h ư ớ ng   đ ố i t ư ợ ng, g ọ i C1 là siêu l ớ p (superclass) c ủ a l ớ p C2 có ngh ĩ a là:",
+      "* A. C1 là cha c ủ a l ớ p C2;",
+      "B. C1 là con c ủ a l ớ p C2;",
+      "C. C1 là anh em c ủ a l ớ p C2;",
+      "D. T ấ t c ả   đ ề u sai;",
+      "Câu   47   ( M ộ t   đ áp án )",
+      "Câu 147: Trong l ư ợ c   đ ồ   CSDL h ư ớ ng   đ ố i t ư ợ ng,   đ ể   mô t ả   quan h ệ   k ế   th ừ a (s ự   phân c ấ p l ớ p) ta s ử",
+      "d ụ ng:",
+      "* A. Cung nét dày d ạ ng m ũ i tên;",
+      "B. Cung nét m ỏ ng d ạ ng m ũ i tên;",
+      "C. Cung nét dày;",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   70/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p69_1"
+      }
+    ]
+  },
+  {
+    "page": 71,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "D. Cung nét m ỏ ng;",
+      "Câu   48   ( M ộ t   đ áp án )",
+      "Câu 148: Trong l ư ợ c   đ ồ   CSDL h ư ớ ng   đ ố i t ư ợ ng,   đ ể   mô t ả   m ỗ i quan h ệ   gi ữ a các l ớ p b ằ ng:",
+      "A. Cung nét dày d ạ ng m ũ i tên;",
+      "* B. Cung nét m ỏ ng d ạ ng m ũ i tên;",
+      "C. Cung nét dày;",
+      "D. Cung nét m ỏ ng;",
+      "Câu   49   ( M ộ t   đ áp án )",
+      "Câu 149: Trong l ư ợ c   đ ồ   CSDL h ư ớ ng   đ ố i t ư ợ ng, ki ể u ph ạ m vi   đư ợ c b ả o v ệ   đ ánh d ấ u b ằ ng d ấ u:",
+      "A. D ấ u +.",
+      "* B. D ấ u #.",
+      "C. D ấ u -.",
+      "D. D ấ u ~.",
+      "Câu   50   ( M ộ t   đ áp án )",
+      "Câu 150: Hãy cho bi ế t, hình v ẽ   trên mô ph ỏ ng cho:",
+      "* A. K ế   th ừ a b ộ i.",
+      "B. K ế   th ừ a   đơ n.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   71/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p70_1"
+      }
+    ]
+  },
+  {
+    "page": 72,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "C. Sai vì s ử   d ụ ng cung m ũ i tên.",
+      "D. T ấ t c ả   các ph ươ ng án   đ ề u sai.",
+      "Câu   51   ( M ộ t   đ áp án )",
+      "Câu 151: M ố i quan h ệ   k ế t t ậ p là m ộ t ki ể u k ế t h ợ p   đ ặ c bi ệ t   đư ợ c s ử   d ụ ng   đ ể :",
+      "* A. Mô hình hóa m ố i quan h ệ   t ổ ng th ể   – các thành ph ầ n c ủ a nó.",
+      "B. Mô hình hóa m ố i quan h ệ   phân bi ệ t   đ ộ c l ậ p gi ữ a hai l ớ p   đ ố i t ư ợ ng.",
+      "C. Mô hình hóa m ố i quan h ệ   cá th ể   – th ể   hi ệ n c ủ a hai l ớ p cha – con.",
+      "D. T ấ t c ả   các ph ươ ng án   đ ề u sai.",
+      "Câu   52   ( M ộ t   đ áp án )",
+      "Câu 152: K ế t t ậ p là m ộ t ki ể u k ế t h ợ p   đ ặ c bi ệ t, g ồ m có:",
+      "* A. K ế t t ậ p c ơ   s ở , k ế t t ậ p h ợ p thành.",
+      "B. K ế t t ậ p c ơ   s ở , k ế t t ậ p h ợ p thành, k ế t t ậ p ph ả n x ạ .",
+      "C. K ế t t ậ p ph ả n x ạ , k ế t t ậ p h ợ p thành.",
+      "D. K ế t t ậ p ph ả n x ạ , k ế t t ậ p h ợ p thành, k ế t t ậ p b ộ   ph ậ n.",
+      "Câu   53   ( M ộ t   đ áp án )",
+      "Câu 153: Cho l ư ợ c   đ ồ   ER nh ư   trên, sau khi th ự c hi ệ n chuy ể n   đ ổ i sang mô hình h ư ớ ng   đ ố i t ư ợ ng",
+      "b ằ ng quy t ắ c s ố   4 ta s ẽ   đư ợ c l ớ p Ng ư ờ i g ồ m các thu ộ c tính:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   72/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 73,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. id: allID, Hoten: String, Tuoi: Integer, Con: Set(Nguoi), Cha, Me: Nguoi.",
+      "B. id: allID, Hoten: String, Tuoi: Integer, Cha, Me: Nguoi.",
+      "C. id: allID, Hoten: String, Tuoi: Integer, Con: Set(Nguoi).",
+      "D. id: allID, Hoten: String, Tuoi: Integer.",
+      "Câu   54   ( M ộ t   đ áp án )",
+      "Câu 154: Cho l ư ợ c   đ ồ   ER nh ư   trên, sau khi th ự c hi ệ n chuy ể n   đ ổ i sang mô hình quan h ệ   ta s ẽ   đư ợ c",
+      "quan h ệ   Ng ư ờ i:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   73/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p72_1"
+      }
+    ]
+  },
+  {
+    "page": 74,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Nguoi(id, hoten, tuoi, id_cha, id_me).",
+      "B. Nguoi(id, hoten, tuoi, id_cha, id_me, id_con).",
+      "C. Nguoi(id, hoten, tuoi, id_cha).",
+      "D. Nguoi(id, hoten, tuoi).",
+      "Câu   55   ( M ộ t   đ áp án )",
+      "Câu 155: Cho l ư ợ c   đ ồ   ER nh ư   trên, sau khi th ự c hi ệ n chuy ể n   đ ổ i sang mô hình h ư ớ ng   đ ố i t ư ợ ng ta",
+      "s ẽ   đư ợ c các l ớ p:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   74/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p73_1"
+      }
+    ]
+  },
+  {
+    "page": 75,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Giáo viên, L ớ p, Môn h ọ c, L ị ch d ạ y.",
+      "B. Giáo viên, L ớ p, Môn h ọ c.",
+      "C. Giáo viên, L ị ch d ạ y, Môn h ọ c.",
+      "D. Giáo viên, L ị ch d ạ y, L ớ p.",
+      "Câu   56   ( M ộ t   đ áp án )",
+      "Câu 156: Cho l ư ợ c   đ ồ   ER nh ư   trên, sau khi th ự c hi ệ n chuy ể n   đ ổ i sang mô hình h ư ớ ng   đ ố i t ư ợ ng ta",
+      "s ẽ   áp d ụ ng quy t ắ c chuy ể n   đ ổ i th ứ :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   75/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p74_1"
+      }
+    ]
+  },
+  {
+    "page": 76,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. 5.",
+      "B. 4.",
+      "C. 3.",
+      "D. 2.",
+      "Câu   57   ( M ộ t   đ áp án )",
+      "Câu 157: Cho l ư ợ c   đ ồ   ER nh ư   trên, sau khi th ự c hi ệ n chuy ể n   đ ổ i sang mô hình h ư ớ ng   đ ố i t ư ợ ng ta",
+      "s ẽ   áp d ụ ng quy t ắ c chuy ể n   đ ổ i th ứ   5, quy t ắ c này làm phát sinh thêm m ộ t l ớ p m ớ i t ừ   quan h ệ   D ạ y",
+      "g ọ i là L ị ch D ạ y, L ị ch D ạ y s ẽ   g ồ m nh ữ ng thu ộ c tính gì?",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   76/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p75_1"
+      }
+    ]
+  },
+  {
+    "page": 77,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Th ờ i gian: String, Giang: Giaovien, Gomco: Monhoc, Botri: Lop.",
+      "B. Th ờ i gian: String, Gomco: Monhoc, Botri: Lop.",
+      "C. Giang: Giaovien, Gomco: Monhoc, Botri: Lop.",
+      "D. Th ờ i gian: String, Giang: Giaovien, Gomco: Monhoc.",
+      "Câu   58   ( M ộ t   đ áp án )",
+      "Câu 158: Cho l ư ợ c   đ ồ   ER nh ư   trên, quan h ệ   D ạ y   đư ợ c g ọ i là:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   77/120"
+    ],
+    "imageCount": 2,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p76_1"
+      },
+      {
+        "fn": 85,
+        "arg": "img_p76_2"
+      }
+    ]
+  },
+  {
+    "page": 78,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Quan h ệ   đ a nguyên.",
+      "B. Quan h ệ   nh ị   nguyên.",
+      "C. Quan h ệ   ph ứ c h ợ p.",
+      "D. Quan h ệ   đ a tr ị .",
+      "Câu   59   ( M ộ t   đ áp án )",
+      "Câu 159: Cho l ư ợ c   đ ồ   ER nh ư   trên, th ự c hi ệ n chuy ể n   đ ổ i sang mô hình quan h ệ   ta s ẽ   đư ợ c s ố   th ự c",
+      "th ể   là:",
+      "* A. 4.",
+      "B. 5.",
+      "C. 3.",
+      "D. 2.",
+      "Câu   60   ( M ộ t   đ áp án )",
+      "Câu 160: Cho l ư ợ c   đ ồ   ER nh ư   trên, th ự c hi ệ n chuy ể n   đ ổ i sang mô hình quan h ệ   s ẽ   phát sinh thêm",
+      "m ộ t quan h ệ   m ớ i là quan h ệ   L ị ch d ạ y, quan h ệ   này g ồ m nh ữ ng thu ộ c tính:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   78/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p77_1"
+      }
+    ]
+  },
+  {
+    "page": 79,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. id_gv, id_lop, id_monhoc.",
+      "* B. id_gv, id_lop, id_monhoc, thoigian.",
+      "C. id_lop, thoigian.",
+      "D. id_lop, id_gv, id_monhoc, thoigian, hoten, sotiet.",
+      "Câu   61   ( M ộ t   đ áp án )",
+      "Câu 161: Chuy ể n m ỗ i th ự c th ể   thành m ộ t quan h ệ   là vi ệ c?",
+      "A. Chuy ể n tên th ự c th ể   thành tên quan h ệ .",
+      "B. Chuy ể n các thu ộ c tính c ủ a th ự c th ể   thành thu ộ c tính c ủ a quan h ệ .",
+      "C. Chuy ể n thu ộ c tính   đ ị nh danh c ủ a th ự c th ể   thành thu ộ c tính khoá c ủ a quan h ệ .",
+      "* D. T ấ t c ả   các ý trên.",
+      "Câu   62   ( M ộ t   đ áp án )",
+      "Câu 162: V ớ i phi ế u giao hàng trên ta tìm   đư ợ c nh ữ ng th ự c th ể   nào?",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   79/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p78_1"
+      }
+    ]
+  },
+  {
+    "page": 80,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. DM_KHACH, DM_HANG.",
+      "B. MD_KHACH, DM_HANG, PHIEU_GIAO_HANG.",
+      "C. Không có   đ áp án   đ úng.",
+      "D. PHIEU_GIAO_HANG, DM_KHACH.",
+      "Câu   63   ( M ộ t   đ áp án )",
+      "Câu 163: Cho l ư ợ c   đ ồ   ER nh ư   trên, các quan h ệ   sinh ra t ạ i b ư ớ c chuy ể n   đ ổ i th ứ   nh ấ t t ừ   mô hình ER",
+      "sang mô hình quan h ệ   là:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   80/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p79_1"
+      }
+    ]
+  },
+  {
+    "page": 81,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Bác s ĩ , Chuyên khoa, B ệ nh nhân.",
+      "B. Bác s ĩ , Chuyên khoa, B ệ nh nhân, Li ệ u pháp   đ i ề u tr ị .",
+      "C. B ệ nh nhân, Bác S ĩ , Li ệ u pháp   đ i ề u tr ị .",
+      "D. T ấ t c ả   đ ề u   đ úng.",
+      "Câu   64   ( M ộ t   đ áp án )",
+      "Câu 164: Cho l ư ợ c   đ ồ   ER nh ư   trên, các quan h ệ   sinh ra sau khi th ự c hi ệ n b ả y b ư ớ c chuy ể n   đ ổ i t ừ",
+      "mô hình ER sang mô hình quan h ệ   là:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   81/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p80_1"
+      }
+    ]
+  },
+  {
+    "page": 82,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Bác s ĩ , Chuyên khoa, B ệ nh nhân.",
+      "* B. Bác s ĩ , Chuyên khoa, B ệ nh nhân, B ả ng theo dõi   đ i ề u tr ị .",
+      "C. B ệ nh nhân, Bác S ĩ , Li ệ u pháp   đ i ề u tr ị .",
+      "D. T ấ t c ả   đ ề u   đ úng.",
+      "Câu   65   ( M ộ t   đ áp án )",
+      "Câu 165: Cho l ư ợ c   đ ồ   ER nh ư   trên, các l ớ p   đ ố i t ư ợ ng sinh ra sau khi th ự c hi ệ n chuy ể n   đ ổ i t ừ   mô",
+      "hình ER sang mô hình h ư ớ ng   đ ố i t ư ợ ng là:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   82/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p81_1"
+      }
+    ]
+  },
+  {
+    "page": 83,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. L ớ p   đ ố i t ư ợ ng Bác s ĩ , L ớ p   đ ố i t ư ợ ng Chuyên khoa, L ớ p   đ ố i t ư ợ ng B ệ nh nhân.",
+      "* B. L ớ p   đ ố i t ư ợ ng Bác s ĩ , L ớ p   đ ố i t ư ợ ng Chuyên khoa, L ớ p   đ ố i t ư ợ ng B ệ nh nhân, L ớ p   đ ố i t ư ợ ng",
+      "B ả ng theo dõi   đ i ề u tr ị .",
+      "C. L ớ p B ệ nh nhân, L ớ p Bác S ĩ , L ớ p Li ệ u pháp   đ i ề u tr ị .",
+      "D. T ấ t c ả   đ ề u sai.",
+      "Câu   66   ( M ộ t   đ áp án )",
+      "Câu 166: Cho l ư ợ c   đ ồ   ER nh ư   trên, các l ớ p   đ ố i t ư ợ ng sinh ra sau khi th ự c hi ệ n chuy ể n   đ ổ i t ừ   mô",
+      "hình ER sang mô hình h ư ớ ng   đ ố i t ư ợ ng:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   83/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p82_1"
+      }
+    ]
+  },
+  {
+    "page": 84,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. L ớ p   đ ố i t ư ợ ng Bác s ĩ , L ớ p   đ ố i t ư ợ ng Chuyên khoa, L ớ p   đ ố i t ư ợ ng B ệ nh nhân.",
+      "* B. L ớ p   đ ố i t ư ợ ng Bác s ĩ , L ớ p   đ ố i t ư ợ ng Chuyên khoa, L ớ p   đ ố i t ư ợ ng B ệ nh nhân, L ớ p   đ ố i t ư ợ ng",
+      "B ả ng theo dõi   đ i ề u tr ị .",
+      "C. L ớ p B ệ nh nhân, L ớ p Bác S ĩ , L ớ p Li ệ u pháp   đ i ề u tr ị .",
+      "D. T ấ t c ả   đ ề u sai.",
+      "Câu   67   ( M ộ t   đ áp án )",
+      "Câu 167: Cho l ư ợ c   đ ồ   ER trên, l ư ợ c   đ ồ   quan h ệ   k ế t qu ả   sau khi th ự c hi ệ n chuy ể n   đ ổ i t ừ   ER sang là:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   84/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p83_1"
+      }
+    ]
+  },
+  {
+    "page": 85,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. Bác S ĩ (Mã bs, H ọ   đ êm, Tên, S ố   đ t,   Đ ị a ch ỉ , mã ck), B ệ nh nhân(Mã bn, H ọ   đ êm, tên,   đ ị a ch ỉ ,",
+      "Bác s ĩ   theo dõi), Chuyên khoa(mã ck, Tên ck), B ả ng   đ i ề u tr ị   (mã bn, mã bs, ngày   đ t, li ệ u pháp).",
+      "B. Bác S ĩ (Mã bs, H ọ   đ êm, Tên, S ố   đ t,   Đ ị a ch ỉ ), B ệ nh nhân(Mã bn, H ọ   đ êm, tên,   đ ị a ch ỉ ), Chuyên",
+      "khoa(mã ck, Tên ck), B ả ng   đ i ề u tr ị   (mã bn, mã bs, ngày   đ t, li ệ u pháp).",
+      "C. Bác S ĩ (Mã bs, H ọ   đ êm, Tên, S ố   đ t,   Đ ị a ch ỉ , mã ck), B ệ nh nhân(Mã bn, H ọ   đ êm, tên,   đ ị a ch ỉ ),",
+      "Chuyên khoa(mã ck, Tên ck), B ả ng   đ i ề u tr ị   (mã bn, mã bs, ngày   đ t, li ệ u pháp).",
+      "D. Không có ph ươ ng án   đ úng.",
+      "Câu   68   ( M ộ t   đ áp án )",
+      "Câu 168: Cho l ư ợ c   đ ồ   ER trên, k ế t qu ả   sau khi th ự c hi ệ n chuy ể n   đ ổ i t ừ   ER sang quan h ệ   là: Bác",
+      "S ĩ (Mã bs, H ọ   đ êm, Tên, S ố   đ t,   Đ ị a ch ỉ , mã ck), B ệ nh nhân(Mã bn, H ọ   đ êm, tên,   đ ị a ch ỉ , Bác s ĩ   theo",
+      "dõi), Chuyên khoa(mã ck, Tên ck), B ả ng   đ i ề u tr ị   (mã bn, mã bs, ngày   đ t, li ệ u pháp). Quan h ệ   B ả ng",
+      "đ i ề u tr ị   s ẽ   đư ợ c phát sinh t ạ i b ư ớ c chuy ể n   đ ổ i th ứ :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   85/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p84_1"
+      }
+    ]
+  },
+  {
+    "page": 86,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. 5.",
+      "B. 6.",
+      "C. 7.",
+      "D. 8.",
+      "Câu   69   ( M ộ t   đ áp án )",
+      "Câu 169: Cho l ư ợ c   đ ồ   ER trên, thu ộ c tính mã ck   đư ợ c thêm vào quan h ệ   Bác S ĩ   t ạ i b ư ớ c chuy ể n",
+      "đ ổ i th ứ :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   86/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p85_1"
+      }
+    ]
+  },
+  {
+    "page": 87,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. 4.",
+      "B. 5.",
+      "C. 6.",
+      "D. 7.",
+      "Câu   70   ( M ộ t   đ áp án )",
+      "Câu 170: Cho l ư ợ c   đ ồ   ER trên, thu ộ c tính Bác s ĩ   theo dõi   đư ợ c thêm vào quan h ệ   B ệ nh nhân t ạ i",
+      "b ư ớ c chuy ể n   đ ổ i th ứ :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   87/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p86_1"
+      }
+    ]
+  },
+  {
+    "page": 88,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. 4.",
+      "B. 5.",
+      "C. 6.",
+      "D. 8.",
+      "Câu   71   ( M ộ t   đ áp án )",
+      "Câu 171: Ngôn ng ữ   DDL là:",
+      "* A. Ngôn ng ữ   đ ị nh ngh ĩ a d ữ   li ệ u.",
+      "B. Ngôn ng ữ   truy v ấ n d ữ   li ệ u.",
+      "C. Ngôn ng ữ   đ ị nh ngh ĩ a c ấ u trúc.",
+      "D. T ấ t c ả   các ph ươ ng án   đ ề u   đ úng.",
+      "Câu   72   ( M ộ t   đ áp án )",
+      "Câu 172: M ộ t l ớ p m ớ i có th ể   đư ợ c   đ ị nh ngh ĩ a b ằ ng l ệ nh:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   88/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p87_1"
+      }
+    ]
+  },
+  {
+    "page": 89,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. (make-class ClassName [:superclasses ListOfSuperClasses] [:attributes ListOfAttributes]",
+      "[:methods ListOfMethodSpecs])",
+      "B. Ngôn ng ữ   truy v ấ n d ữ   li ệ u.",
+      "C. Ngôn ng ữ   đ ị nh ngh ĩ a c ấ u trúc.",
+      "D. T ấ t c ả   các ph ươ ng án   đ ề u sai.",
+      "Câu   73   ( M ộ t   đ áp án )",
+      "Câu 173: Ngôn ng ữ   DML là:",
+      "* A. Ngôn ng ữ   thao tác d ữ   li ệ u.",
+      "B. Ngôn ng ữ   truy v ấ n d ữ   li ệ u.",
+      "C. Ngôn ng ữ   đ ị nh ngh ĩ a c ấ u trúc.",
+      "D. Ngôn ng ữ   đ ị nh ngh ĩ a d ữ   li ệ u.",
+      "Câu   74   ( M ộ t   đ áp án )",
+      "Câu 174: Ngôn ng ữ   DML là:",
+      "* A. Ngôn ng ữ   cho phép kh ở i t ạ o, c ậ p nh ậ t, xóa các th ể   hi ệ n riêng l ẻ   c ủ a l ớ p.",
+      "B. Ngôn ng ữ   cho phép mô t ả   l ư ợ c   đ ồ   đ ố i v ớ i c ơ   s ở   d ữ   li ệ u h ư ớ ng   đ ố i t ư ợ ng.",
+      "C. Cho phép   đ ặ c t ả   các giao d ị ch,   đ i ề u khi ể n tính toàn v ẹ n ng ữ   ngh ĩ a, s ự   c ấ p phép và qu ả n lý truy",
+      "c ậ p các ph ươ ng th ứ c.",
+      "D. Ngôn ng ữ   đ ị nh ngh ĩ a c ấ u trúc.",
+      "Câu   75   ( M ộ t   đ áp án )",
+      "Câu 175: Ngôn ng ữ   DDL là:",
+      "A. Ngôn ng ữ   cho phép kh ở i t ạ o, c ậ p nh ậ t, xóa các th ể   hi ệ n riêng l ẻ   c ủ a l ớ p.",
+      "* B. Ngôn ng ữ   cho phép mô t ả   l ư ợ c   đ ồ   đ ố i v ớ i c ơ   s ở   d ữ   li ệ u h ư ớ ng   đ ố i t ư ợ ng.",
+      "C. Cho phép   đ ặ c t ả   các giao d ị ch,   đ i ề u khi ể n tính toàn v ẹ n ng ữ   ngh ĩ a, s ự   c ấ p phép và qu ả n lý truy",
+      "c ậ p các ph ươ ng th ứ c.",
+      "D. Ngôn ng ữ   đ ị nh ngh ĩ a c ấ u trúc.",
+      "Câu   76   ( M ộ t   đ áp án )",
+      "Câu 176: Ngôn ng ữ   DCL là:",
+      "A. Ngôn ng ữ   cho phép kh ở i t ạ o, c ậ p nh ậ t, xóa các th ể   hi ệ n riêng l ẻ   c ủ a l ớ p.",
+      "B. Ngôn ng ữ   cho phép mô t ả   l ư ợ c   đ ồ   đ ố i v ớ i c ơ   s ở   d ữ   li ệ u h ư ớ ng   đ ố i t ư ợ ng.",
+      "* C. Cho phép   đ ặ c t ả   các giao d ị ch,   đ i ề u khi ể n tính toàn v ẹ n ng ữ   ngh ĩ a, s ự   c ấ p phép và qu ả n lý",
+      "truy c ậ p các ph ươ ng th ứ c.",
+      "D. Ngôn ng ữ   đ ị nh ngh ĩ a c ấ u trúc.",
+      "Câu   77   ( M ộ t   đ áp án )",
+      "Câu 177: Ngôn ng ữ   DCL là:",
+      "A. Ngôn ng ữ   thao tác d ữ   li ệ u.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   89/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 90,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "B. Ngôn ng ữ   truy v ấ n d ữ   li ệ u.",
+      "* C. Ngôn ng ữ   đ i ề u khi ể n d ữ   li ệ u.",
+      "D. Ngôn ng ữ   đ ị nh ngh ĩ a d ữ   li ệ u.",
+      "Câu   78   ( M ộ t   đ áp án )",
+      "Câu 178: Reeloop là:",
+      "* A. Ngôn ng ữ   truy v ấ n h ư ớ ng   đ ố i t ư ợ ng.",
+      "B. H ệ   qu ả n tr ị   c ơ   s ở   d ữ   li ệ u h ư ớ ng   đ ố i t ư ợ ng.",
+      "C. Chu ẩ n c ủ a ngôn ng ữ   truy v ấ n h ư ớ ng   đ ố i t ư ợ ng.",
+      "D. Ngôn ng ữ   đ ị nh ngh ĩ a d ữ   li ệ u.",
+      "Câu   79   ( M ộ t   đ áp án )",
+      "Câu 179: H ệ   th ố ng O2 liên k ế t v ớ i th ế   gi ớ i CSDL b ằ ng các ch ứ c n ă ng:",
+      "A.   Đ ị nh danh   đ ố i t ư ợ ng.",
+      "B. Ki ể u tr ừ u t ư ợ ng.",
+      "C. S ự   đ óng gói.",
+      "D. Tính k ế   th ừ a và s ự   ràng bu ộ c.",
+      "* E. T ấ t c ả   các ph ươ ng án   đ ề u   đ úng.",
+      "Câu   80   ( M ộ t   đ áp án )",
+      "Câu 180: OQL là ngôn ng ữ :",
+      "A. Truy v ấ n   đ ố i t ư ợ ng.",
+      "B.   Đ ị nh ngh ĩ a   đ ố i t ư ợ ng.",
+      "C. Cho phép s ự   đ óng gói.",
+      "D. Th ể   hi ệ n tính k ế   th ừ a và s ự   ràng bu ộ c.",
+      "* E. T ấ t c ả   các ph ươ ng án   đ ề u   đ úng.",
+      "Câu   81   ( M ộ t   đ áp án )",
+      "Câu 181:   Đ ầ u vào c ủ a m ộ t truy v ấ n OQL là:",
+      "* A. M ộ t (ho ặ c nhi ề u h ơ n m ộ t) t ậ p h ợ p các th ể   hi ệ n c ủ a l ớ p   đư ợ c truy v ấ n ho ặ c các l ớ p trong   đ ồ",
+      "th ị   l ư ợ c   đ ồ   c ủ a l ớ p   đư ợ c truy v ấ n.",
+      "B. T ậ p h ợ p các l ớ p trong l ư ợ c   đ ồ   h ư ớ ng   đ ố i t ư ợ ng.",
+      "C. T ậ p h ợ p các   đ ố i t ư ợ ng   đ ộ c l ậ p trong l ư ợ c   đ ồ   h ư ớ ng   đ ố i t ư ợ ng.",
+      "D. M ộ t t ậ p h ợ p các th ể   hi ệ n thu ộ c l ớ p c ơ   s ở   hay m ộ t t ậ p h ợ p các th ể   hi ệ n thu ộ c các l ớ p trong   đ ồ",
+      "th ị   truy v ấ n.",
+      "Câu   82   ( M ộ t   đ áp án )",
+      "Câu 182:   Đ ầ u ra c ủ a m ộ t truy v ấ n OQL là:",
+      "A. M ộ t (ho ặ c nhi ề u h ơ n m ộ t) t ậ p h ợ p các th ể   hi ệ n c ủ a l ớ p   đư ợ c truy v ấ n ho ặ c các l ớ p trong   đ ồ   th ị",
+      "l ư ợ c   đ ồ   c ủ a l ớ p   đư ợ c truy v ấ n.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   90/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 91,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "B. T ậ p h ợ p các l ớ p trong l ư ợ c   đ ồ   h ư ớ ng   đ ố i t ư ợ ng.",
+      "C. T ậ p h ợ p các   đ ố i t ư ợ ng   đ ộ c l ậ p trong l ư ợ c   đ ồ   h ư ớ ng   đ ố i t ư ợ ng.",
+      "* D. M ộ t t ậ p h ợ p các th ể   hi ệ n thu ộ c l ớ p c ơ   s ở   hay m ộ t t ậ p h ợ p các th ể   hi ệ n thu ộ c các l ớ p trong   đ ồ",
+      "th ị   truy v ấ n.",
+      "Câu   83   ( M ộ t   đ áp án )",
+      "Câu 183: Cho các l ớ p   đ ố i t ư ợ ng trong l ư ợ c   đ ồ   h ư ớ ng   đ ố i t ư ợ ng nh ư   sau:",
+      "SELECT s.number FROM s IN Software",
+      "K ế t qu ả   c ủ a câu l ệ nh truy v ấ n này là:",
+      "* A. Tr ả   v ề   m ộ t t ậ p h ợ p các s ố   nguyên là th ể   hi ệ n c ủ a thu ộ c tính mã s ố   c ủ a các   đ ố i t ư ợ ng ph ầ n",
+      "m ề m s.",
+      "B. Tr ả   v ề   mã s ố   c ủ a   đ ố i t ư ợ ng s.",
+      "C. Tr ả   v ề   thu ộ c tính mã s ố   c ủ a l ớ p ph ầ n m ề m.",
+      "D. Tr ả   v ề   thu ộ c tính mã s ố   c ủ a   đ ố i t ư ợ ng s.",
+      "Câu   84   ( M ộ t   đ áp án )",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   91/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p90_1"
+      }
+    ]
+  },
+  {
+    "page": 92,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu 184: Cho các l ớ p   đ ố i t ư ợ ng trong l ư ợ c   đ ồ   h ư ớ ng   đ ố i t ư ợ ng nh ư   trên.",
+      "SELECT p",
+      "FROM p IN s.team, s IN Software",
+      "WHERE s.number = 111",
+      "K ế t qu ả   c ủ a câu l ệ nh truy v ấ n là:",
+      "A. Tr ả   v ề   m ộ t t ậ p h ợ p các s ố   nguyên là th ể   hi ệ n c ủ a thu ộ c tính mã s ố   c ủ a các   đ ố i t ư ợ ng ph ầ n",
+      "m ề m s.",
+      "* B. Tr ả   v ề   t ậ p h ợ p các   đ ố i t ư ợ ng p (ng ư ờ i l ậ p trình) tham gia trong ph ầ n m ề m có mã s ố   là 111.",
+      "C. Tr ả   v ề   t ậ p h ợ p các   đ ố i t ư ợ ng p có thu ộ c tính team c ủ a   đ ố i t ư ợ ng s.",
+      "D. Tr ả   v ề   thu ộ c tính mã s ố   c ủ a   đ ố i t ư ợ ng s.",
+      "Câu   85   ( M ộ t   đ áp án )",
+      "Câu 185:   Đ ể   truy c ậ p   đ ế n các thành ph ầ n d ữ   li ệ u c ủ a m ộ t   đ ố i t ư ợ ng trong CSDL h ư ớ ng   đ ố i t ư ợ ng",
+      "ph ả i thông qua:",
+      "* A. Bi ể u th ứ c   đư ờ ng d ẫ n.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   92/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p91_1"
+      }
+    ]
+  },
+  {
+    "page": 93,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "B. Tên l ớ p.",
+      "C. Tên   đ ố i t ư ợ ng.",
+      "D. Th ể   hi ệ n thu ộ c tính c ủ a   đ ố i t ư ợ ng.",
+      "Câu   86   ( M ộ t   đ áp án )",
+      "Câu 186: N ế u x là m ộ t   đ ố i t ư ợ ng, a là m ộ t thu ộ c tính c ủ a   đ ố i t ư ợ ng x, khi   đ ó bi ể u th ứ c   đư ờ ng d ẫ n",
+      "đ ể   truy c ậ p   đ ế n giá tr ị   thu ộ c tính a c ủ a   đ ố i t ư ợ ng x là:",
+      "* A. x.a",
+      "B. x::a",
+      "C. x->a",
+      "D. T ấ t c ả   các ph ươ ng án   đ ề u sai.",
+      "Câu   87   ( M ộ t   đ áp án )",
+      "Câu 187: N ế u x là m ộ t   đ ố i t ư ợ ng, r là m ộ t thu ộ c tính m ố i quan h ệ , khi   đ ó bi ể u th ứ c   đư ờ ng d ẫ n x.r",
+      "là:",
+      "* A. Th ể   hi ệ n k ế t n ố i c ủ a m ố i quan h ệ   khi truy v ấ n.",
+      "B. Th ể   hi ệ n truy xu ấ t   đ ế n thu ộ c tính r c ủ a x.",
+      "C. Th ể   hi ệ n s ự   truy xu ấ t t ừ   đ ố i t ư ợ ng thu ộ c l ớ p khác   đ ế n thu ộ c tính r.",
+      "D. T ấ t c ả   các ph ươ ng án   đ ề u sai.",
+      "Câu   88   ( M ộ t   đ áp án )",
+      "Câu 188: Cho truy v ấ n sau:",
+      "SELECT p.name, p.role(p,s);",
+      "FROM p IN Programmer, s IN p.works_on;",
+      "WHERE s.number = 111",
+      "Ý ngh ĩ a c ủ a bi ể u th ứ c p.name là:",
+      "* A. Tr ả   v ề   tên c ủ a   đ ố i t ư ợ ng p.",
+      "B. Tr ả   v ề   mã s ố   c ủ a ph ầ n m ề m.",
+      "C. Tr ả   v ề   giá tr ị   c ủ a hàm name.",
+      "D. Tr ả   v ề   t ậ p h ợ p các ph ầ n m ề m s mà nhà l ậ p trình p tham gia.",
+      "Câu   89   ( M ộ t   đ áp án )",
+      "Câu 189: Cho truy v ấ n sau:",
+      "SELECT p.name, p.role(p,s);",
+      "FROM p IN Programmer, s IN p.works_on;",
+      "WHERE s.number = 111",
+      "Ý ngh ĩ a c ủ a bi ể u th ứ c s.number:",
+      "A. Tr ả   v ề   tên c ủ a   đ ố i t ư ợ ng p.",
+      "* B. Tr ả   v ề   mã s ố   c ủ a ph ầ n m ề m s.",
+      "C. Tr ả   v ề   giá tr ị   c ủ a hàm name.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   93/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 94,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "D. Tr ả   v ề   t ậ p h ợ p các ph ầ n m ề m s mà nhà l ậ p trình p tham gia.",
+      "Câu   90   ( M ộ t   đ áp án )",
+      "Câu 190: Cho truy v ấ n sau:",
+      "SELECT p.name, p.role(p,s);",
+      "FROM p IN Programmer, s IN p.works_on;",
+      "WHERE s.number = 111",
+      "Ý ngh ĩ a c ủ a bi ể u th ứ c p.role(p,s) là:",
+      "A. Tr ả   v ề   tên c ủ a   đ ố i t ư ợ ng p.",
+      "B. Tr ả   v ề   mã s ố   c ủ a ph ầ n m ề m s.",
+      "* C. Tr ả   v ề   giá tr ị   c ủ a hàm role nói lên vai trò c ủ a nhà l ậ p trình p trong ph ầ n m ề m s.",
+      "D. Tr ả   v ề   t ậ p h ợ p các ph ầ n m ề m s mà nhà l ậ p trình p tham gia.",
+      "Câu   91   ( M ộ t   đ áp án )",
+      "Câu 191: Cho truy v ấ n sau: SELECT p.name, p.role(p,s); FROM p IN Programmer, s IN p.works_on;",
+      "WHERE s.number = 111. Ý ngh ĩ a c ủ a bi ể u th ứ c p.work_on là:",
+      "A. Tr ả   v ề   tên c ủ a   đ ố i t ư ợ ng p.",
+      "B. Tr ả   v ề   mã s ố   c ủ a ph ầ n m ề m s.",
+      "C. Tr ả   v ề   giá tr ị   c ủ a hàm role nói lên vai trò c ủ a nhà l ậ p trình p trong ph ầ n m ề m s.",
+      "* D. Tr ả   v ề   t ậ p h ợ p các ph ầ n m ề m s mà nhà l ậ p trình p tham gia.",
+      "Câu   92   ( M ộ t   đ áp án )",
+      "Câu 192: OQL   đư ợ c chia thành:",
+      "* A. 2 lo ạ i.",
+      "B. 3 lo ạ i.",
+      "C. 4 lo ạ i.",
+      "D. 5 lo ạ i.",
+      "Câu   93   ( M ộ t   đ áp án )",
+      "Câu 193: OQL   đư ợ c chia thành:",
+      "* A. Truy v ấ n trên m ộ t l ớ p   đ ố i t ư ợ ng và truy v ấ n n ố i nhi ề u l ớ p trên m ộ t c ấ u trúc phân l ớ p.",
+      "B. Truy v ấ n trên m ộ t l ớ p   đ ố i t ư ợ ng và truy v ấ n trên nhi ề u l ớ p   đ ộ c l ậ p.",
+      "C. Truy v ấ n trên các l ớ p   đ ố i t ư ợ ng và truy v ấ n trên các th ể   hi ệ n c ủ a l ớ p   đ ố i t ư ợ ng.",
+      "D. T ấ t c ả   đ ề u sai.",
+      "Câu   94   ( M ộ t   đ áp án )",
+      "Câu 194: Cho cú pháp câu l ệ nh Select nh ư   sau:",
+      "SELECT E(e) FROM e IN E WHERE C(e).",
+      "Trong cú pháp l ệ nh trên thì e là:",
+      "* A. Th ể   hi ệ n c ủ a l ớ p.",
+      "B. Bi ể u th ứ c   đư ờ ng d ẫ n.",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   94/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 95,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "C. Hàm c ủ a l ớ p.",
+      "D. T ậ p các l ớ p.",
+      "Câu   95   ( M ộ t   đ áp án )",
+      "Câu 195: Cho cú pháp câu l ệ nh Select nh ư   sau:",
+      "SELECT E(e) FROM e IN E WHERE C(e).",
+      "Trong cú pháp l ệ nh trên thì E là:",
+      "A. Th ể   hi ệ n c ủ a l ớ p.",
+      "* B. Bi ể u th ứ c   đư ờ ng d ẫ n. Ho ặ c hàm c ủ a l ớ p.",
+      "C. T ấ t c ả   đ ề u sai.",
+      "D. T ậ p các l ớ p.",
+      "Câu   96   ( M ộ t   đ áp án )",
+      "Câu 196: Cho cú pháp câu l ệ nh Select nh ư   sau:",
+      "SELECT E(e) FROM e IN E WHERE C(e).",
+      "Trong cú pháp trên thì m ệ nh   đ ề   From ch ỉ   ra:",
+      "A. Th ể   hi ệ n c ủ a l ớ p.",
+      "B. Bi ể u th ứ c   đư ờ ng d ẫ n. Ho ặ c hàm c ủ a l ớ p.",
+      "* C. T ậ p h ợ p các   đ ố i t ư ợ ng truy v ấ n theo bi ể u th ứ c   đư ờ ng d ẫ n E.",
+      "D. T ậ p các l ớ p.",
+      "Câu   97   ( M ộ t   đ áp án )",
+      "Câu 197: Cho cú pháp câu l ệ nh Select nh ư   sau:",
+      "SELECT E(e) FROM e IN E WHERE C(e).",
+      "Trong cú pháp trên thì m ệ nh   đ ề   Where ch ỉ   ra:",
+      "A. Th ể   hi ệ n c ủ a l ớ p.",
+      "B. Bi ể u th ứ c   đư ờ ng d ẫ n. Ho ặ c hàm c ủ a l ớ p.",
+      "C. T ậ p h ợ p các   đ ố i t ư ợ ng truy v ấ n theo bi ể u th ứ c   đư ờ ng d ẫ n E.",
+      "* D.   Đ i ề u ki ệ n truy v ấ n.",
+      "Câu   98   ( M ộ t   đ áp án )",
+      "Câu 198: Cho các l ớ p nh ư   trên: Câu truy v ấ n   đ ể   hi ể n th ị   tên nhóm, s ố   đ i ệ n tho ạ i và tên nhà qu ả n lý",
+      "c ủ a các nhóm l ậ p trình c ủ a công ty là:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   95/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 96,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. SELECT g.name, g.phone_no, g.manager.name FROM g In Group;",
+      "B. SELECT g.name, g.phone_no, manager.name FROM g In Group;",
+      "C. SELECT g.name, g.phone_no, g.manager.name FROM g In Programer.",
+      "D. T ấ t c ả   đ ề u sai.",
+      "Câu   99   ( M ộ t   đ áp án )",
+      "Câu 199: Cho các l ớ p nh ư   trên, hãy cho bi ế t câu l ệ nh truy v ấ n sau:",
+      "SELECT g.name, g.phone_no, g.manager.name",
+      "FROM g In Group;",
+      "Sai   ở   đ âu:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   96/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p95_1"
+      }
+    ]
+  },
+  {
+    "page": 97,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. g.manager.name",
+      "B. g in Group",
+      "C. g.phone_no",
+      "* D. Câu l ệ nh truy v ấ n   đ úng không sai.",
+      "Câu   100   ( M ộ t   đ áp án )",
+      "Câu 200: Cho các l ớ p nh ư   trên, hãy cho bi ế t câu l ệ nh truy v ấ n sau:",
+      "SELECT p.name, p.group.name, p.phone_no",
+      "FROM p IN Group",
+      "WHERE p.floor = 2;",
+      "Sai   ở :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   97/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p96_1"
+      }
+    ]
+  },
+  {
+    "page": 98,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. g.manager.name",
+      "* B. p IN Group",
+      "C. g.phone_no",
+      "D. Câu l ệ nh truy v ấ n   đ úng không sai.",
+      "Câu   101   ( M ộ t   đ áp án )",
+      "Câu 201: Cho các l ớ p nh ư   trên: Câu truy v ấ n   đ ể   hi ể n th ị   tên, s ố   đ i ệ n tho ạ i và tên nhóm c ủ a nh ữ ng",
+      "nhà l ậ p trình làm vi ệ c   ở   t ầ ng 2 là:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   98/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p97_1"
+      }
+    ]
+  },
+  {
+    "page": 99,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. SELECT p.name, p.group.name, p.phone_no FROM p IN Programmer WHERE p.floor = 2;",
+      "B. SELECT p.name, group.name, p.phone_no FROM p IN Programmer WHERE p.floor = 2;",
+      "C. SELECT p.name, programmer.group.name, p.phone_no FROM p IN Group WHERE p.floor = 2;",
+      "D. T ấ t c ả   đ ề u sai.",
+      "Câu   102   ( M ộ t   đ áp án )",
+      "Câu 202: Cho các l ớ p nh ư   trên, hãy cho bi ế t câu l ệ nh truy v ấ n sau:",
+      "SELECT p.name, group.name, p.phone_no",
+      "FROM p IN Programmer",
+      "WHERE p.floor = 2;",
+      "Sai   ở :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   99/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p98_1"
+      }
+    ]
+  },
+  {
+    "page": 100,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. group.name",
+      "B. p IN Group",
+      "C. g.phone_no",
+      "D. Câu l ệ nh truy v ấ n   đ úng không sai.",
+      "Câu   103   ( M ộ t   đ áp án )",
+      "Câu 203: Cho các l ớ p nh ư   trên: Câu truy v ấ n li ệ t kê tên, s ố   đ i ệ n tho ạ i c ủ a các nhà l ậ p trình có mã",
+      "s ố   l ớ n h ơ n 111 và thu ộ c nhóm phân tích:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   100/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p99_1"
+      }
+    ]
+  },
+  {
+    "page": 101,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. SELECT p.name, p.phone_no FROM p IN Programmer; WHERE (p.group.name = ‘Analysis ʼ )",
+      "AND (p.number > 111);",
+      "B. SELECT p.name, p.phone_no FROM p IN Programmer; WHERE (p.name = ‘Analysis ʼ ) AND",
+      "(p.number > 111);",
+      "C. SELECT p.name, p.phone_no FROM p IN Programmer; WHERE (p.name = ‘Analysis ʼ ) AND",
+      "(p.group > 111);",
+      "D. T ấ t c ả   đ ề u sai.",
+      "Câu   104   ( M ộ t   đ áp án )",
+      "Câu 204: Cho các l ớ p nh ư   trên, cho câu l ệ nh truy v ấ n:",
+      "SELECT p.name, p.phone_no",
+      "FROM p IN Programmer;",
+      "WHERE (p.group.name = ‘Analysis ʼ )",
+      "AND (p.number > 111);",
+      "Câu l ệ nh sai   ở :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   101/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p100_1"
+      }
+    ]
+  },
+  {
+    "page": 102,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Sai t ạ i p.name;",
+      "B. Sai   ở   p IN Programmer;",
+      "C. Sai   ở   p.phone_no",
+      "* D. T ấ t c ả   đ ề u sai.",
+      "Câu   105   ( M ộ t   đ áp án )",
+      "Câu 205: Trong truy v ấ n OQL cho phép truy v ấ n t ố i   đ a:",
+      "A. 1 l ớ p   đ ố i t ư ợ ng",
+      "B. 2 l ớ p   đ ố i t ư ợ ng",
+      "C. 3 l ớ p   đ ố i t ư ợ ng",
+      "* D. Nhi ề u l ớ p   đ ố i t ư ợ ng tùy theo s ự   phân c ấ p l ớ p.",
+      "Câu   106   ( M ộ t   đ áp án )",
+      "Câu 206: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên.   Đ ể   hi ể n th ị   mã s ố , tên nhóm c ủ a các nhà l ậ p trình tham",
+      "gia trong d ự   án ph ầ n m ề m s ố   101 và vai trò c ủ a h ọ   trong d ự   án   đ ó ta ch ọ n câu l ệ nh:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   102/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p101_1"
+      }
+    ]
+  },
+  {
+    "page": 103,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. SELECT p.number, p.name, p.group.name, p.role(p, s) FROM p IN Programmer, s IN Software",
+      "WHERE (s.number = 101) AND (s IN p.works_on);",
+      "B. SELECT p.number, p.name, p.group.name, p.role(p, s) FROM p IN Programmer, s IN Software",
+      "WHERE (p.number = 101) AND (s IN p.works_on);",
+      "C. SELECT p.number, p.name, p.group, p.role(p, s) FROM p IN Programmer, s IN Software WHERE",
+      "(s.number = 101) AND (s IN p.works_on);",
+      "D. SELECT p.number, p.name, p.group.name, role(p, s) FROM p IN Programmer, s IN Software",
+      "WHERE (s.number = 101) AND (s IN p.works_on);",
+      "Câu   107   ( M ộ t   đ áp án )",
+      "Câu 207: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên. Và câu l ệ nh OQL nh ư   sau:",
+      "SELECT p.number, p.name, p.group, p.role(p, s)",
+      "FROM p IN Programmer, s",
+      "IN Software",
+      "WHERE (s.number = 101)",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   103/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p102_1"
+      }
+    ]
+  },
+  {
+    "page": 104,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "AND (s IN p.works_on);",
+      "câu l ệ nh sai   ở :",
+      "A. Câu l ệ nh không sai",
+      "* B. Sai t ạ i p.group",
+      "C. Sai t ạ i p IN Programmer",
+      "D. Sai t ạ i s IN Software.",
+      "Câu   108   ( M ộ t   đ áp án )",
+      "Câu 208: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên. Và câu l ệ nh OQL nh ư   sau:",
+      "SELECT p.number, p.name, p.group, p.role(p, s)",
+      "FROM p IN Programmer, s",
+      "IN Software",
+      "WHERE (s.number = 101)",
+      "AND (s IN p.works_on);",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   104/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p103_1"
+      }
+    ]
+  },
+  {
+    "page": 105,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu l ệ nh này s ẽ   hi ể n th ị   mã s ố , tên, tên nhóm các nhà l ậ p trình tham gia trong d ự   án ph ầ n m ề m",
+      "s ố   101 và vai trò c ủ a h ọ   trong d ự   án. Tuy nhiên câu l ệ nh này b ị   l ỗ i t ạ i p.group c ầ n s ử a l ạ i là:",
+      "A. Câu l ệ nh không sai",
+      "* B. p.group.name",
+      "C. p IN Software",
+      "D. s IN Programmer.",
+      "Câu   109   ( M ộ t   đ áp án )",
+      "Câu 209: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên. Và câu l ệ nh OQL nh ư   sau:",
+      "SELECT p.name, p.phone_no, p.group.name",
+      "FROM p IN Programmer, s",
+      "IN Software",
+      "WHERE (p.number = 111)",
+      "AND NOT(s IN p.works_on);",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   105/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p104_1"
+      }
+    ]
+  },
+  {
+    "page": 106,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu l ệ nh này s ẽ   hi ể n th ị   tên, s ố   đ i ệ n tho ạ i, tên nhóm c ủ a các nhà l ậ p trình không làm vi ệ c   ở   d ự   án",
+      "ph ầ n m ề m s ố   111. Tuy nhiên câu l ệ nh này b ị   l ỗ i t ạ i:",
+      "A. T ấ t c ả   các ph ươ ng án",
+      "* B. p.number = 111",
+      "C. s IN p.work_on",
+      "D. s IN Software.",
+      "Câu   110   ( M ộ t   đ áp án )",
+      "Câu 210: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên. Và câu l ệ nh OQL nh ư   sau:",
+      "SELECT p.name, p.phone_no, p.group.name",
+      "FROM p IN Programmer, s IN Software",
+      "WHERE (p.number = 111)",
+      "AND NOT(s IN p.works_on);",
+      "Câu l ệ nh này s ẽ   hi ể n th ị   tên, s ố   đ i ệ n tho ạ i, tên nhóm c ủ a các nhà l ậ p trình không làm vi ệ c   ở   d ự   án",
+      "ph ầ n m ề m s ố   111. Tuy nhiên câu l ệ nh này b ị   l ỗ i t ạ i   đ i ề u ki ệ n Where c ầ n s ử a l ạ i là:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   106/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p105_1"
+      }
+    ]
+  },
+  {
+    "page": 107,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. Không có ph ươ ng án   đ úng",
+      "* B. s.number = 111",
+      "C. s IN s.work_on",
+      "D. s IN Group.",
+      "Câu   111   ( M ộ t   đ áp án )",
+      "Câu 211: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên.   Đ ể   hi ể n th ị   tên, s ố   đ i ệ n tho ạ i, tên nhóm, c ủ a các nhà l ậ p",
+      "trình không làm vi ệ c   ở   d ự   án ph ầ n m ề m s ố   111. Ta ch ọ n ph ươ ng án nào trong các ph ươ ng án sau:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   107/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p106_1"
+      }
+    ]
+  },
+  {
+    "page": 108,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. SELECT p.name, p.phone_no, p.group.name FROM p IN Programmer, s IN Software WHERE",
+      "(s.number = 111) AND NOT(s IN p.works_on);",
+      "B. SELECT p.name, p.phone_no, p.group.name FROM p IN Programmer, s IN Software WHERE",
+      "(p.number = 111) AND NOT(s IN p.works_on);",
+      "C. SELECT p.name, p.phone_no, s.group.name FROM p IN Programmer, s IN Software WHERE",
+      "(p.number = 111) AND NOT(s IN p.works_on);",
+      "D. SELECT p.name, p.phone_no, p.group.name FROM p IN Programmer, s IN Software WHERE",
+      "(p.number = 111) AND NOT(s IN s.works_on);",
+      "Câu   112   ( M ộ t   đ áp án )",
+      "Câu 212: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên. Li ệ t kê mã s ố , tên, kinh phí c ủ a các d ự   án ph ầ n m ề m sau",
+      "n ă m 1997 do nhà l ậ p trình có mã s ố   111 qu ả n lý. Ta ch ọ n ph ươ ng án nào trong các ph ươ ng án sau:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   108/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p107_1"
+      }
+    ]
+  },
+  {
+    "page": 109,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. SELECT s.number, s.name, s.budget FROM s IN Software, p IN Programmer WHERE",
+      "(p.number = 111) AND (p IN s.team) AND (role(p,s) = ‘Manage ʼ ) AND (year(s.date) >1997);",
+      "B. SELECT p.number, s.name, s.budget FROM s IN Software, p IN Programmer WHERE (p.number",
+      "= 111) AND (p IN s.team) AND (role(p,s) = ‘Manage ʼ ) AND (year(s.date) >1997);",
+      "C. SELECT s.number, p.name, s.budget FROM s IN Software, p IN Programmer WHERE (p.number",
+      "= 111) AND (p IN s.team) AND (role(p,s) = ‘Manage ʼ ) AND (year(s.date) >1997);",
+      "D. SELECT s.number, s.name, p.budget FROM s IN Software, p IN Programmer WHERE (p.number",
+      "= 111) AND (p IN s.team) AND (role(p,s) = ‘Manage ʼ ) AND (year(s.date) >1997);",
+      "Câu   113   ( M ộ t   đ áp án )",
+      "Câu 213: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên. Li ệ t kê mã s ố , tên, kinh phí c ủ a các d ự   án ph ầ n m ề m sau",
+      "n ă m 1997 do nhà l ậ p trình có mã s ố   111 qu ả n lý. Ta có câu l ệ nh OQL sau:",
+      "SELECT s.number, s.name, s.budget",
+      "FROM s IN Software, p IN Programmer",
+      "WHERE (s.number = 111) AND (p IN s.team) AND (role(p,s) = ‘Manage ʼ ) AND (year(s.date) >1997);",
+      "Tuy nhiên câu l ệ nh trên b ị   l ỗ i t ạ i:",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   109/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p108_1"
+      }
+    ]
+  },
+  {
+    "page": 110,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. s.name",
+      "* B. s.number=111",
+      "C. p IN s.team",
+      "D. role(p,s)= ‘Manage ʼ",
+      "Câu   114   ( M ộ t   đ áp án )",
+      "Câu 214: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên. Li ệ t kê mã s ố , tên, kinh phí c ủ a các d ự   án ph ầ n m ề m",
+      "sau n ă m 1997 do nhà l ậ p trình có mã s ố   111 qu ả n lý. Ta có câu l ệ nh OQL sau:",
+      "SELECT s.number, s.name, s.budget",
+      "FROM s IN Software, p IN Programmer",
+      "WHERE (p.number = 111) AND (p IN s.team) AND",
+      "(role(p) = ‘Manage ʼ ) AND (year(s.date) >1997);",
+      "Tuy nhiên câu l ệ nh trên b ị   l ỗ i t ạ i:",
+      "A. s.name",
+      "B. p.number=111",
+      "C. p IN s.team",
+      "* D. role(p)= ‘Manage ʼ",
+      "Câu   115   ( M ộ t   đ áp án )",
+      "Câu 215: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên. Li ệ t kê mã s ố , tên, kinh phí c ủ a các d ự   án ph ầ n m ề m sau",
+      "n ă m 1997 do nhà l ậ p trình có mã s ố   111 qu ả n lý. Ta có câu l ệ nh OQL sau:",
+      "SELECT s.number, s.name, s.budget",
+      "FROM s IN Software, p IN Programmer",
+      "WHERE (p.number = 111) AND (s IN s.team) AND",
+      "(role(p,s) = ‘Manage ʼ ) AND (year(s.date) >1997);",
+      "Tuy nhiên câu l ệ nh trên b ị   l ỗ i t ạ i:",
+      "A. s.name",
+      "B. p.number=111",
+      "* C. s IN s.team",
+      "D. role(p,s)= ‘Manage ʼ",
+      "Câu   116   ( M ộ t   đ áp án )",
+      "Câu 216: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên. Li ệ t kê mã s ố , tên, kinh phí c ủ a các d ự   án ph ầ n m ề m sau",
+      "n ă m 1997 do nhà l ậ p trình có mã s ố   111 qu ả n lý. Ta có câu l ệ nh OQL sau:",
+      "SELECT s.number, s.name, s.budget",
+      "FROM s IN Software, p IN Programmer",
+      "WHERE (p.number = 111) AND (p IN s.team) AND",
+      "(role(p,s) = ‘Manage ʼ ) AND (year(p.date) >1997);",
+      "Tuy nhiên câu l ệ nh trên b ị   l ỗ i t ạ i:",
+      "* A. year(p.date)>1997",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   110/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 111,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "B. p.number=111",
+      "C. p IN s.team",
+      "D. role(p,s)= ‘Manage ʼ",
+      "Câu   117   ( M ộ t   đ áp án )",
+      "Câu 217: Hãy cho bi ế t   đ ặ c tr ư ng c ủ a OQL:",
+      "A. OQL h ỗ   tr ợ   ki ể u phong phú h ơ n.",
+      "B. OQL có th ể   tích h ợ p v ớ i các tính n ă ng c ủ a ngôn ng ữ   l ậ p trình h ư ớ ng   đ ố i t ư ợ ng nh ư   Smalltalk,",
+      "C++, Java",
+      "C. Truy v ấ n trên t ấ t c ả   các th ể   hi ệ n thu ộ c l ớ p ch ỉ   ra trong   đ ồ   th ị   truy v ấ n",
+      "* D. T ấ t c ả   các ph ươ ng án",
+      "Câu   118   ( M ộ t   đ áp án )",
+      "Câu 218: Cho l ớ p Giao viên nh ư   sau:",
+      "Class GIAOVIEN",
+      "properties",
+      "OID: ID;",
+      "Hoten: String;",
+      "Tuoi: Integer;",
+      "Sothich: Set(String);",
+      "Thuoc: KHOA;",
+      "Giang: Set(MONHOC);",
+      "Diachi:",
+      "Tuple(Sonha:",
+      "Integer;",
+      "Duong:",
+      "String;",
+      "Thanhpho: String);",
+      "operations",
+      ".......",
+      "End GIAOVIEN.",
+      "OID   đư ợ c g ọ i là thu ộ c tính:",
+      "* A.   Đ ị nh danh.",
+      "B. Khóa",
+      "C. Thu ộ c tính   đ a tr ị",
+      "D. Thu ộ c tính m ỗ i quan h ệ",
+      "Câu   119   ( M ộ t   đ áp án )",
+      "Câu 219: Cho l ớ p Giao viên nh ư   sau:",
+      "Class GIAOVIEN",
+      "properties",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   111/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 112,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "OID: ID;",
+      "Hoten: String;",
+      "Tuoi: Integer;",
+      "Sothich: Set(String);",
+      "Thuoc: KHOA;",
+      "Giang: Set(MONHOC);",
+      "Diachi:",
+      "Tuple(Sonha:",
+      "Integer;",
+      "Duong:",
+      "String;",
+      "Thanhpho: String);",
+      "operations",
+      ".......",
+      "End GIAOVIEN.",
+      "Sothich   đư ợ c g ọ i là thu ộ c tính:",
+      "A.   Đ ị nh danh.",
+      "B. Khóa",
+      "* C. Thu ộ c tính   đ a tr ị",
+      "D. Thu ộ c tính m ỗ i quan h ệ",
+      "Câu   120   ( M ộ t   đ áp án )",
+      "Câu 220: Cho l ớ p Giao viên nh ư   sau:",
+      "Class GIAOVIEN",
+      "properties",
+      "OID: ID;",
+      "Hoten: String;",
+      "Tuoi: Integer;",
+      "Sothich: Set(String);",
+      "Thuoc: KHOA;",
+      "Giang: Set(MONHOC);",
+      "Diachi:",
+      "Tuple(Sonha:",
+      "Integer;",
+      "Duong:",
+      "String;",
+      "Thanhpho: String);",
+      "operations",
+      ".......",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   112/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 113,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "End GIAOVIEN.",
+      "Thuoc   đư ợ c g ọ i là thu ộ c tính:",
+      "A.   Đ ị nh danh.",
+      "B. Khóa",
+      "C. Thu ộ c tính   đ a tr ị",
+      "* D. Thu ộ c tính m ỗ i quan h ệ",
+      "Câu   121   ( M ộ t   đ áp án )",
+      "Câu 221: Cho l ớ p Giao viên nh ư   sau:",
+      "Class GIAOVIEN",
+      "properties",
+      "OID: ID;",
+      "Hoten: String;",
+      "Tuoi: Integer;",
+      "Sothich: Set(String);",
+      "Thuoc: KHOA;",
+      "Giang: Set(MONHOC);",
+      "Diachi:",
+      "Tuple(Sonha:",
+      "Integer;",
+      "Duong:",
+      "String;",
+      "Thanhpho: String);",
+      "operations",
+      ".......",
+      "End GIAOVIEN.",
+      "Diachi   đư ợ c g ọ i là thu ộ c tính:",
+      "A.   Đ ị nh danh.",
+      "* B. Ph ứ c h ợ p",
+      "C. Thu ộ c tính   đ a tr ị",
+      "D. Thu ộ c tính m ỗ i quan h ệ",
+      "Câu   122   ( M ộ t   đ áp án )",
+      "Câu 222: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên. Câu l ệ nh truy v ấ n sau:",
+      "SELECT p.Name",
+      "FROM p in SV_TOTNGHIEP WHERE p.DiemTB >= 7",
+      "Làm nhi ệ m v ụ :",
+      "* A. Li ệ t kê tên nh ữ ng sinh viên   đ ã t ố t nghi ệ p có   đ i ể m trung bình >=7",
+      "B. Li ệ t kê tên nh ữ ng sinh viên   đ ã t ố t nghi ệ p",
+      "C. Li ệ t kê tên nh ữ ng sinh viên có trong b ả ng SV_T ố t nghi ệ p và có   đ i ể m trung bình >=7",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   113/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 114,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "D. Câu l ệ nh sai cú pháp",
+      "Câu   123   ( M ộ t   đ áp án )",
+      "Câu 223: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên. Câu l ệ nh truy v ấ n sau:",
+      "SELECT Name",
+      "FROM p in SV_TOTNGHIEP WHERE p.DiemTB >= 7",
+      "Câu l ệ nh trên sai   ở :",
+      "A. Không có l ỗ i sai",
+      "* B. Sai   ở   Select Name",
+      "C. Sai   ở   p in SV_TOTNGHIÊP",
+      "D. Sai   ở   m ệ nh   đ ề   Where",
+      "Câu   124   ( M ộ t   đ áp án )",
+      "Câu 224: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên.   Đ ể   hi ể n th ị   ra tên nh ữ ng sinh viên   đ ã t ố t nghi ệ p v ớ i",
+      "đ i ể m trung bình >=8 ta ch ọ n câu l ệ nh nào?",
+      "* A. SELECT p.Name FROM p in SV_TOTNGHIEP WHERE p.DiemTB >= 7",
+      "B. SELECT s.Name FROM p in SV_TOTNGHIEP WHERE p.DiemTB >= 7",
+      "C. SELECT Name FROM p in SV_TOTNGHIEP WHERE DiemTB >= 7",
+      "D. SELECT Name FROM SV_TOTNGHIEP WHERE p.DiemTB >= 7",
+      "Câu   125   ( M ộ t   đ áp án )",
+      "Câu 225: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên.   Đ ể   hi ể n th ị   ra tên nh ữ ng sinh viên   đ ã t ố t nghi ệ p mà",
+      "tr ư ở ng khoa qu ả n lý sinh viên   đ ó là Le An ta ch ọ n câu l ệ nh:",
+      "* A. SELECT p.Name FROM p in SV_TOTNGHIEP WHERE p.Khoa.Truongkhoa.Hoten = ‘Le An ʼ",
+      "B. SELECT p.Name FROM p in SV_TOTNGHIEP WHERE p.Khoa.Hoten = ‘Le An'",
+      "C. SELECT p.Name FROM p in SV_TOTNGHIEP WHERE p.Khoa.Truongkhoa = ‘Le An ʼ",
+      "D. SELECT p.Name FROM p in SV_TOTNGHIEP WHERE p.Truongkhoa.Hoten = ‘Le An ʼ",
+      "Câu   126   ( M ộ t   đ áp án )",
+      "Câu 226: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên.   Đ ể   li ệ t kê ra tên nh ữ ng giáo viên có s ở   thích là Xem TV",
+      "ta ch ọ n câu l ệ nh:",
+      "* A. SELECT p.Name FROM p in GIAOVIEN WHERE ‘xem TV ʼ   in p.Sothich",
+      "B. SELECT Name FROM p in GIAOVIEN WHERE ‘xem TV ʼ   in p.Sothich",
+      "C. SELECT p.Name FROM GIAOVIEN WHERE ‘xem TV ʼ   in p.Sothich",
+      "D. SELECT p.Name FROM p in GIAOVIEN WHERE Sothich = ‘xem TV ʼ",
+      "Câu   127   ( M ộ t   đ áp án )",
+      "Câu 227: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên. Cho câu l ệ nh truy v ấ n li ệ t kê t ấ t c ả   tên giáo viên có s ở",
+      "thích là xem tivi nh ư   sau:",
+      "SELECT p.Name",
+      "FROM p in GIAOVIEN",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   114/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 115,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "WHERE ‘xem TV ʼ   in p.Sothich",
+      "Hãy cho bi ế t câu l ệ nh trên sai   ở   đ âu?",
+      "A. Sai   ở   m ệ nh   đ ề   Where",
+      "B. Sai   ở   m ệ nh   đ ề   From",
+      "C. Sai   ở   m ệ nh   đ ề   Select",
+      "* D. Câu l ệ nh trên   đ úng",
+      "Câu   128   ( M ộ t   đ áp án )",
+      "Câu 228: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên. Cho câu l ệ nh truy v ấ n li ệ t kê tên c ủ a nh ữ ng sinh viên   đ ã",
+      "t ố t nghi ệ p mà tu ổ i c ủ a sinh viên   đ ó l ớ n h ơ n tu ổ i c ủ a giáo viên h ư ớ ng d ẫ n:",
+      "SELECT p.Name",
+      "FROM p in SV_TOTNGHIEP,",
+      "WHERE p.Tuoi > f.Tuoi",
+      "Hãy cho bi ế t câu l ệ nh trên sai   ở :",
+      "A. Sai   ở   m ệ nh   đ ề   Where",
+      "* B. Sai   ở   m ệ nh   đ ề   From",
+      "C. Sai   ở   m ệ nh   đ ề   Select",
+      "D. Câu l ệ nh trên   đ úng",
+      "Câu   129   ( M ộ t   đ áp án )",
+      "Câu 229: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên. Cho câu l ệ nh truy v ấ n li ệ t kê tên c ủ a nh ữ ng sinh viên   đ ã",
+      "t ố t nghi ệ p mà tu ổ i c ủ a sinh viên   đ ó l ớ n h ơ n tu ổ i c ủ a giáo viên h ư ớ ng d ẫ n SELECT p.Name FROM",
+      "p in SV_TOTNGHIEP, WHERE p.Tuoi > f.Tuoi Câu l ệ nh truy v ấ n sai t ạ i m ệ nh   đ ề   From c ầ n s ử a là:",
+      "* A. FROM p in SV_TOTNGHIEP, f in p.GVhuongdan",
+      "B. FROM SV_TOTNGHIEP, GVhuongdan",
+      "C. FROM p in SV_TOTNGHIEP, f in GVhuongdan",
+      "D. FROM SV_TOTNGHIEP,",
+      "Câu   130   ( M ộ t   đ áp án )",
+      "Câu 230: Cho các l ớ p   đ ố i t ư ợ ng nh ư   trên. Cho câu l ệ nh truy v ấ n",
+      "SELECT p.Name",
+      "FROM p in SV_TOTNGHIEP, f in p.GVhuongdan",
+      "WHERE p.Tuoi > f.",
+      "Tuoi K ế t qu ả   c ủ a câu l ệ nh truy v ấ n trên là:",
+      "* A. Li ệ t kê tên nh ữ ng sinh viên   đ ã t ố t nghi ệ p mà có tu ổ i l ớ n h ơ n tu ổ i c ủ a giáo viên h ư ớ ng d ẫ n",
+      "B. Li ệ t kê nh ữ ng sinh viên   đ ã t ố t nghi ệ p mà có tu ổ i nh ỏ   h ơ n tu ổ i c ủ a giáo viên h ư ớ ng d ẫ n",
+      "C. Li ệ t kê tên c ủ a nh ữ ng giáo viên mà có tu ổ i nh ỏ   h ơ n tu ổ i c ủ a sinh viên mình h ư ớ ng d ẫ n",
+      "Câu   131   ( M ộ t   đ áp án )",
+      "Câu 231: Cho l ư ợ c   đ ồ   ER nh ư   trên.   Đ ể   chuy ể n   đ ổ i m ố i quan h ệ   ph ả n x ạ   nh ư   trên ta s ử   d ụ ng quy",
+      "t ắ c chuy ể n   đ ổ i th ứ :",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   115/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 116,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "A. 1",
+      "B. 2",
+      "C. 3",
+      "* D. 4",
+      "Câu   132   ( M ộ t   đ áp án )",
+      "Câu 232: S ự   d ư   th ừ a d ữ   li ệ u là?",
+      "* A. M ộ t d ữ   li ệ u nào   đ ó   đư ợ c l ư u tr ữ   đ i l ư u tr ữ   l ạ i   ở   nhi ề u n ơ i trong cùng m ộ t CSDL.",
+      "B. Là l ư u tr ữ   nh ữ ng d ữ   li ệ u không liên quan gì   đ ế n h ệ   th ố ng.",
+      "C. Là các file   đư ợ c t ạ o b ở i nhi ề u l ậ p trình viên khác nhau nên có nhi ề u n ộ i dung b ị   l ặ p l ạ i.",
+      "D. T ấ t c ả   các ý trên",
+      "Câu   133   ( M ộ t   đ áp án )",
+      "Câu 233: Ki ế n trúc c ủ a m ộ t h ệ   c ơ   s ở   d ữ   li ệ u g ồ m m ấ y m ứ c?",
+      "* A. 3",
+      "B. 2",
+      "C. 1",
+      "D. 4",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   116/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p115_1"
+      }
+    ]
+  },
+  {
+    "page": 117,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "Câu   134   ( M ộ t   đ áp án )",
+      "Câu 234: M ứ c khung nhìn trong ki ế n trúc c ơ   s ở   d ữ   li ệ u là m ứ c c ủ a?",
+      "* A. Ng ư ờ i s ử   d ụ ng (user)",
+      "B. Ng ư ờ i l ậ p trình",
+      "C. Ng ư ờ i thi ế t k ế   h ệ   th ố ng",
+      "D. C ủ a t ấ t c ả",
+      "Câu   135   ( M ộ t   đ áp án )",
+      "Câu 235: T ậ p h ợ p các th ự c th ể   hay các   đ ố i t ư ợ ng có cùng   đ ặ c tính   đư ợ c g ọ i là?",
+      "* A. L ớ p",
+      "B.   Đ ố i t ư ợ ng",
+      "C. Th ự c th ể",
+      "D. Ph ươ ng th ứ c",
+      "Câu   136   ( M ộ t   đ áp án )",
+      "Câu 236:   Đ ể   xây d ự ng mô hình th ự c th ể   liên k ế t ta s ử   d ụ ng các khái ni ệ m nào?",
+      "* A. Th ự c th ể   - thu ộ c tính - quan h ệ",
+      "B. B ả ng - tr ư ờ ng - liên k ế t b ả ng",
+      "C. Th ự c th ể   - tr ư ờ ng - quan h ệ",
+      "D. B ả ng - thu ộ c tính khoá - quan h ệ",
+      "Câu   137   ( M ộ t   đ áp án )",
+      "Câu 237: Th ự c th ể   là gì?",
+      "A. Là m ộ t l ớ p các   đ ố i t ư ợ ng c ụ   th ể",
+      "B. Là nh ữ ng khái ni ệ m có cùng   đ ặ c tr ư ng mà ta quan tâm.",
+      "C. Là m ộ t t ậ p h ợ p các   đ ố i t ư ợ ng   đư ợ c nghiên c ứ u trong CSDL",
+      "* D. T ấ t c ả   các ý trên.",
+      "Câu   138   ( M ộ t   đ áp án )",
+      "Câu 238: Có m ấ y lo ạ i thu ộ c tính trong th ự c th ể ?",
+      "A. 3",
+      "B. 2",
+      "* C. 4",
+      "D. 5",
+      "Câu   139   ( M ộ t   đ áp án )",
+      "Câu 239: Thu ộ c tính “ đ ị nh danh” trong mô hình th ự c th ể   liên k ế t   đư ợ c hi ể u là?",
+      "* A. Thu ộ c tính khoá",
+      "B. Thu ộ c tính có nhi ề u giá tr ị",
+      "C. Nh ư   nh ữ ng thu ộ c tính khác",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   117/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 118,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "D. Thu ộ c tính tên g ọ i",
+      "Câu   140   ( M ộ t   đ áp án )",
+      "Câu 240: L ớ p là gì?",
+      "* A. T ậ p h ợ p các th ự c th ể   hay các   đ ố i t ư ợ ng có cùng   đ ặ c tính.",
+      "B. Là t ậ p h ợ p các   đ ố i t ư ợ ng gi ố ng h ệ t nhau.",
+      "C. Là nh ữ ng   đ ố i t ư ợ ng có chung m ộ t m ụ c   đ ích.",
+      "D. T ấ t c ả   các ý trên   đ ề u   đ úng.",
+      "Câu   141   ( M ộ t   đ áp án )",
+      "Câu 241: Ph ươ ng th ứ c   đư ợ c hi ể u là?",
+      "A. Nh ữ ng tác   đ ộ ng c ủ a l ớ p và   đ ố i t ư ợ ng vào h ệ   th ố ng.",
+      "B. Hình th ứ c mà l ớ p   đ ó   đ ố i x ử   v ớ i h ệ   th ố ng.",
+      "* C. Là nh ữ ng ch ươ ng trình con c ủ a h ệ   th ố ng",
+      "D. Là các   đ o ạ n ‘ ʼ code ʼ ʼ   c ủ a ch ươ ng trình",
+      "Câu   142   ( M ộ t   đ áp án )",
+      "Câu 242: Gi ả   s ử   m ộ t l ớ p   đư ợ c khai báo nh ư   hình trên. Các thành ph ầ n: id_sv, hoten, ngaysinh.",
+      "Đư ợ c hi ể u là?",
+      "* A. Thu ộ c tính",
+      "B. Ph ươ ng th ứ c",
+      "C. Th ự c th ể",
+      "D. Hành vi",
+      "Câu   143   ( M ộ t   đ áp án )",
+      "Câu 243: Tính   đ óng gói   đư ợ c hi ể u là?",
+      "* A. Code và d ữ   li ệ u   đư ợ c gói v ớ i nhau trong cùng m ộ t l ớ p",
+      "B. Các   đ ố i t ư ợ ng   đư ợ c gói v ớ i nhau trong cùng m ộ t l ớ p",
+      "C. Toàn b ộ   ch ươ ng trình t ạ o thành m ộ t gói th ố ng nh ấ t",
+      "D. Code và d ữ   li ệ u t ạ o thành m ộ t kh ố i th ố ng nh ấ t. N ế u dùng d ữ   li ệ u thì ph ả i s ử   d ụ ng code và",
+      "ng ư ợ c l ạ i.",
+      "Câu   144   ( M ộ t   đ áp án )",
+      "Câu 244: Tính k ế   th ừ a   đư ợ c hi ể u là?",
+      "A. Code và d ữ   li ệ u k ế   th ừ a nhau t ừ   l ớ p c ũ   sang l ớ p m ớ i",
+      "* B. Có th ể   k ế   th ừ a code và d ữ   li ệ u t ừ   l ớ p c ũ   sang l ớ p m ớ i.",
+      "C. Có th ể   k ế   th ừ a ph ươ ng th ứ c t ừ   l ớ p c ũ   sang l ớ p m ớ i.",
+      "D. Có th ể   k ế   th ừ a d ữ   li ệ u t ừ   l ớ p c ũ   sang l ớ p m ớ i",
+      "Câu   145   ( M ộ t   đ áp án )",
+      "Câu 245: V ớ i phi ế u giao hàng trên. L ớ p Hàng g ồ m nh ữ ng thu ộ c tính nào?",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   118/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 119,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "* A. HANG(mã_hàng, tên_hàng,   đơ n_v ị ,   đơ n_giá, s ố _l ư ợ ng)",
+      "B. HANG(mã_hàng, tên_hàng,   đơ n_v ị )",
+      "C. HANG(mã_hàng, tên_hàng,   đơ n_v ị ,   đơ n_giá, s ố _l ư ợ ng, thành_ti ề n)",
+      "D. Không có   đ áp án   đ úng",
+      "Câu   146   ( M ộ t   đ áp án )",
+      "Câu 246: V ớ i phi ế u giao hàng trên. L ớ p Phi ế u_giao_hàng g ồ m các thu ộ c tính nào?",
+      "* A. Không có   đ áp án   đ úng.",
+      "B. S ố _phi ế u, tên_khách, tên_hàng, S ố _l ư ợ ng,   đơ n_giá.",
+      "C. S ố _phi ế u, tên_khách, tên_hàng, S ố _l ư ợ ng,   đơ n_giá, thành_ti ề n.",
+      "D. S ố _phi ế u, tên_khách, tên_hàng, S ố _l ư ợ ng,   đơ n_giá,   đ ị a_ch ỉ _khách, thành_ti ề n.",
+      "Câu   147   ( M ộ t   đ áp án )",
+      "Câu 247: N ế u l ớ p Cây_ ă n_qu ả   và l ớ p Cây_bóng_mát g ộ p thành m ộ t l ớ p m ớ i l ấ y tên là Cây. L ớ p Cây",
+      "có   đ ầ y   đ ủ   các tính ch ấ t c ũ ng nh ư   thu ộ c tính c ủ a 2 l ớ p trên. L ớ p Cây   đ ã s ử   d ụ ng tính ch ấ t nào?",
+      "* A. Khái quát hoá",
+      "B. K ế   th ừ a",
+      "C. K ế   th ừ a và khái quát hoá",
+      "D. Không có   đ áp án   đ úng",
+      "Câu   148   ( M ộ t   đ áp án )",
+      "Câu 248: N ế u l ớ p Cây   đư ợ c t ạ o thành t ừ   các ph ươ ng th ứ c c ủ a l ớ p cây_ ă n_qu ả   và l ớ p",
+      "Cây_bóng_mát thì L ớ p Cây   đ ã s ử   d ụ ng tính ch ấ t nào c ủ a h ư ớ ng   đ ố i t ư ợ ng?",
+      "* A. K ế   th ừ a",
+      "B. Khái quát hoá",
+      "C. Nâng c ấ p",
+      "D.   Đ a hình",
+      "Câu   149   ( M ộ t   đ áp án )",
+      "Câu 249: Tính   đ óng gói   đư ợ c hi ể u là?",
+      "* A. Thu ộ c tính và ph ươ ng th ứ c luôn   đ i kèm v ớ i nhau.",
+      "B.   Đ i v ớ i thu ộ c tính nào thì ph ả o có ph ươ ng th ứ c   đ ấ y",
+      "C. Ph ươ ng th ứ c có th ẻ   có có th ể   không không ph ụ   thu ộ c vào thu ộ c tính",
+      "D. Thu ộ c tính ph ả i nêu rõ thu ộ c tính   đ ó thu ộ c ki ể u gi ữ   li ệ u gì.",
+      "Câu   150   ( M ộ t   đ áp án )",
+      "Câu 250: Encapsulation.   Đư ợ c hi ể u là?",
+      "* A. Tính   đ óng gói",
+      "B. Tính k ế   th ừ a",
+      "C. Tính   đ a hình",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   119/120"
+    ],
+    "imageCount": 0,
+    "imageOps": []
+  },
+  {
+    "page": 120,
+    "lines": [
+      "10/8/26, 4:31 PM   EduQuiz - Cơ sở dữ liệu hướng đối tượng",
+      "D. S ự   ph ụ   thu ộ c",
+      "Câu   151   ( M ộ t   đ áp án )",
+      "Câu 251: Inheritance. Có ngh ĩ a là?",
+      "* A. Tính k ế   th ừ a",
+      "B. Tính   đ a hình",
+      "C. S ự   ph ụ   thu ộ c",
+      "D. Tính   đ óng gói",
+      "Câu   152   ( M ộ t   đ áp án )",
+      "Câu 252: H ệ   c ơ   s ở   d ữ   li ệ u g ồ m có m ấ y ph ầ n?",
+      "A. 1",
+      "B. 2",
+      "* C. 3",
+      "D. 4",
+      "EduQuiz - N ề n t ả ng thi tr ắ c nghi ệ m online t ố t nh ấ t",
+      "https://eduquiz.vn/de-thi/co-so-du-lieu-huong-doi-tuong-99188   120/120"
+    ],
+    "imageCount": 1,
+    "imageOps": [
+      {
+        "fn": 85,
+        "arg": "img_p119_1"
+      }
+    ]
+  }
+]
