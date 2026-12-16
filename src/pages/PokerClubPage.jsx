@@ -175,7 +175,7 @@ export default function PokerClubPage({
         </div>
 
         {claimFeedback && (
-          <div className="py-3 px-5 rounded-2xl bg-amber-500/25 border-2 border-amber-400 text-amber-200 text-sm sm:text-base font-black animate-bounce max-w-lg mx-auto shadow-xl">
+          <div className="py-3 px-5 rounded-2xl bg-amber-500/25 border-2 border-amber-400 text-amber-200 text-sm sm:text-base font-black animate-pop max-w-lg mx-auto shadow-xl">
             🐔 Bạn gà hết tiền rồi mới đi nhận xu à :))) (+500 Xu vào ví!)
           </div>
         )}

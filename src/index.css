@@ -6,7 +6,25 @@
   html, body {
     -webkit-tap-highlight-color: transparent;
     text-rendering: optimizeSpeed;
+    font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
   }
+  h1, h2, h3, h4 {
+    font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.02em;
+  }
+  :focus-visible {
+    outline: 2px solid #d97706;
+    outline-offset: 2px;
+  }
+  a {
+    text-underline-offset: 3px;
+  }
+}
+
+/* Subtle dot pattern for hero & headers */
+.bg-grid-pattern {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+  background-size: 20px 20px;
 }
 
 /* Custom scrollbar - Siêu mượt, không giật lag (Zero Scroll Lag) */

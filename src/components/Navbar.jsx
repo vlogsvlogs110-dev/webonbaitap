@@ -61,7 +61,11 @@ export default function Navbar({
 
   const isMaNguonMo = activeSubject?.id === 'ma-nguon-mo';
   const isDataMining = activeSubject?.id === 'data-mining';
-  const getSubjectEmoji = (id) => (id === 'data-mining' ? '⛏️' : id === 'ma-nguon-mo' ? '🐧' : '☁️');
+  const renderSubjectIcon = (id, className = 'w-4 h-4') => {
+    if (id === 'data-mining') return <Database className={className} />;
+    if (id === 'ma-nguon-mo') return <Terminal className={className} />;
+    return <Cloud className={className} />;
+  };
 
   // Close dropdowns when clicking outside
   useEffect(() => {
@@ -146,18 +150,12 @@ export default function Navbar({
             >
               <div className={`w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform ${
                 isDataMining
-                  ? 'bg-gradient-to-tr from-amber-600 to-orange-500 shadow-amber-500/20'
+                  ? 'bg-amber-600 shadow-amber-600/20'
                   : isMaNguonMo
-                  ? 'bg-gradient-to-tr from-emerald-600 to-teal-500 shadow-emerald-500/20'
-                  : 'bg-gradient-to-tr from-indigo-600 to-violet-500 shadow-indigo-500/20'
+                  ? 'bg-emerald-600 shadow-emerald-600/20'
+                  : 'bg-blue-600 shadow-blue-600/20'
               }`}>
-                {isDataMining ? (
-                  <Database className="w-5 h-5" />
-                ) : isMaNguonMo ? (
-                  <Terminal className="w-5 h-5" />
-                ) : (
-                  <Cloud className="w-5 h-5" />
-                )}
+                {renderSubjectIcon(activeSubject?.id, 'w-5 h-5')}
               </div>
               <div className="hidden xs:block">
                 <div className={`text-xs sm:text-sm font-extrabold tracking-tight leading-none ${
@@ -190,7 +188,7 @@ export default function Navbar({
                   }`}
                   title="Nhấn để đổi môn học"
                 >
-                  <span className="text-sm">{getSubjectEmoji(activeSubject?.id)}</span>
+                  <span className="shrink-0">{renderSubjectIcon(activeSubject?.id, 'w-3.5 h-3.5')}</span>
                   <span className="max-w-[100px] sm:max-w-none truncate">{activeSubject?.shortName}</span>
                   <span className="hidden sm:inline-block px-1.5 py-0.5 rounded-md text-[10px] font-mono bg-white/60 dark:bg-black/30 opacity-90">
                     {activeSubject?.totalQuestions}c
@@ -227,7 +225,7 @@ export default function Navbar({
                           }`}
                         >
                           <div className="flex items-center gap-2.5">
-                            <span className="text-base">{getSubjectEmoji(sub.id)}</span>
+                            <span className="shrink-0 text-slate-600 dark:text-slate-300">{renderSubjectIcon(sub.id, 'w-4 h-4')}</span>
                             <div>
                               <div className="font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
                                 <span>{sub.name}</span>
@@ -541,7 +539,7 @@ export default function Navbar({
                       }`}
                     >
                       <div className="flex items-center gap-1.5 truncate">
-                        <span>{getSubjectEmoji(sub.id)}</span>
+                        <span className="shrink-0">{renderSubjectIcon(sub.id, 'w-3.5 h-3.5')}</span>
                         <span className="truncate">{sub.shortName}</span>
                       </div>
                       <span className="text-[10px] opacity-80 font-mono ml-1">({sub.totalQuestions})</span>

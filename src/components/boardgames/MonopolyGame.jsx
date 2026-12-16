@@ -1040,7 +1040,7 @@ export default function MonopolyGame({ currentUser, onBack, onOpenMatchmaking = 
                 disabled={turn !== 0 || isRolling || !!winner}
                 className={`px-6 py-3 rounded-2xl font-black text-sm shadow-2xl flex items-center gap-2 transition active:scale-95 ${
                   turn === 0 && !isRolling
-                    ? 'bg-gradient-to-r from-emerald-500 to-teal-400 text-slate-950 hover:brightness-110 animate-bounce'
+                    ? 'bg-gradient-to-r from-emerald-500 to-teal-400 text-slate-950 hover:brightness-110 animate-pop'
                     : 'bg-slate-800/90 text-slate-400 cursor-not-allowed'
                 }`}
               >
@@ -1115,7 +1115,7 @@ export default function MonopolyGame({ currentUser, onBack, onOpenMatchmaking = 
       {winner && (
         <div className="fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
           <div className="w-full max-w-sm rounded-3xl bg-slate-900 border-2 border-emerald-400 p-6 text-center space-y-4 animate-pop">
-            <div className="text-5xl animate-bounce">👑</div>
+            <div className="text-5xl animate-pop">👑</div>
             <h3 className="text-2xl font-black text-emerald-400">TỶ PHÚ CHIẾN THẮNG!</h3>
             <p className="text-white font-bold">{winner.avatar} {winner.name} chiến thắng với {winner.money}K!</p>
             <button onClick={handleResetGame} className="w-full py-3 rounded-2xl bg-emerald-500 text-slate-950 font-black">

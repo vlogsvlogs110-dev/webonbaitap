@@ -43,7 +43,7 @@ export default function LiveSpectatorModal({
     { type: 'firework', name: 'Pháo Hoa', emoji: '🎆', desc: 'Nổ pháo hoa rực sáng', color: 'from-amber-500 to-purple-600', text: 'Bắn pháo hoa ăn mừng rực rỡ! 🎆' },
     { type: 'crown', name: 'Vương Miện', emoji: '👑', desc: 'Trao ngôi vị Thủ Khoa', color: 'from-amber-400 to-yellow-600', text: 'Trao vương miện Thủ Khoa xuất sắc! 👑' },
     { type: 'boba', name: 'Trà Sữa', emoji: '🧋', desc: 'Tiếp sức ngọt ngào', color: 'from-amber-600 to-orange-700', text: 'Mời bạn ly trà sữa full topping! 🧋' },
-    { type: 'rocket', name: 'Tên Lửa', emoji: '🚀', desc: 'Phóng vút về đích', color: 'from-indigo-500 to-cyan-500', text: 'Phóng tên lửa Super Chat tăng tốc! 🚀' },
+    { type: 'rocket', name: 'Tên Lửa', emoji: '🚀', desc: 'Phóng vút về đích', color: 'from-blue-500 to-cyan-500', text: 'Phóng tên lửa Super Chat tăng tốc! 🚀' },
     { type: 'diamond', name: 'Kim Cương', emoji: '💎', desc: 'Kim cương VIP lấp lánh', color: 'from-cyan-400 to-blue-600', text: 'Tặng kim cương VIP triệu đô! 💎' }
   ];
 
@@ -319,7 +319,7 @@ export default function LiveSpectatorModal({
             {!liveData ? (
               isTargetAdmin ? (
                 <div className="py-12 text-center space-y-4 animate-fade-in p-6 rounded-3xl bg-gradient-to-b from-amber-950/40 to-slate-900/80 border border-amber-500/40 shadow-xl">
-                  <div className="w-16 h-16 rounded-2xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-3xl mx-auto shadow-lg shadow-amber-500/20 animate-bounce">
+                  <div className="w-16 h-16 rounded-2xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-3xl mx-auto shadow-lg shadow-amber-500/20 animate-pop">
                     👑
                   </div>
                   <div className="space-y-1.5 max-w-md mx-auto">
@@ -383,7 +383,7 @@ export default function LiveSpectatorModal({
                 <div className="p-3.5 rounded-2xl bg-gradient-to-r from-rose-500/10 via-amber-500/10 to-indigo-500/10 border border-rose-300/40 dark:border-rose-800/40 space-y-2 mt-2 shadow-sm">
                   <div className="flex items-center justify-between">
                     <span className="text-xs font-black text-rose-500 dark:text-rose-400 uppercase tracking-wide flex items-center gap-1.5">
-                      <Gift className="w-4 h-4 text-rose-500 animate-bounce" />
+                      <Gift className="w-4 h-4 text-rose-500 animate-pop" />
                       <span>Tặng quà bay qua màn hình {targetUser.name}:</span>
                     </span>
                     <span className="text-[11px] text-slate-400 font-semibold">1-Click bay quà</span>
@@ -496,7 +496,7 @@ export default function LiveSpectatorModal({
                 <div className="p-3.5 rounded-2xl bg-gradient-to-r from-rose-500/10 via-amber-500/10 to-indigo-500/10 border border-rose-300/40 dark:border-rose-800/40 space-y-2 mt-2 shadow-sm">
                   <div className="flex items-center justify-between">
                     <span className="text-xs font-black text-rose-500 dark:text-rose-400 uppercase tracking-wide flex items-center gap-1.5">
-                      <Gift className="w-4 h-4 text-rose-500 animate-bounce" />
+                      <Gift className="w-4 h-4 text-rose-500 animate-pop" />
                       <span>Tặng quà bay qua màn hình {targetUser.name}:</span>
                     </span>
                     <span className="text-[11px] text-slate-400 font-semibold">1-Click bay quà</span>
@@ -563,7 +563,7 @@ export default function LiveSpectatorModal({
                       {msg.isGift ? (
                         // Card quà tặng Super Chat kiểu YouTube Live
                         <div className="mt-1 p-2 rounded-xl bg-gradient-to-r from-amber-500/20 via-rose-500/20 to-purple-500/20 border border-amber-400/40 text-amber-900 dark:text-amber-200 font-bold shadow-sm flex items-center gap-2">
-                          <span className="text-2xl shrink-0 animate-bounce">{msg.giftEmoji || '💐'}</span>
+                          <span className="text-2xl shrink-0 animate-pop">{msg.giftEmoji || '💐'}</span>
                           <div className="min-w-0">
                             <span className="text-[10px] font-black uppercase text-amber-500 tracking-wider block">
                               ĐÃ TẶNG: {msg.giftName || 'QUÀ TẶNG'}

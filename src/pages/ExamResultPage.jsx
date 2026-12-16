@@ -85,12 +85,12 @@ export default function ExamResultPage({
       {/* Result Hero Banner */}
       <div className="text-center bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-soft-lg p-6 sm:p-10 space-y-6">
         
-        <div className={`w-20 h-20 rounded-3xl mx-auto flex items-center justify-center shadow-lg ${
+        <div className={`w-20 h-20 rounded-3xl mx-auto flex items-center justify-center shadow-lg animate-pop ${
           grade.isPassed 
             ? 'bg-emerald-500 text-white shadow-emerald-500/25' 
             : 'bg-rose-500 text-white shadow-rose-500/25'
         }`}>
-          <Trophy className="w-10 h-10 animate-bounce" />
+          <Trophy className="w-10 h-10" />
         </div>
 
         <div className="space-y-3">
@@ -126,9 +126,9 @@ export default function ExamResultPage({
         {/* Detailed Stats Row */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-slate-100 dark:border-slate-800 text-center">
           
-          <div className="p-3 rounded-2xl bg-indigo-50 dark:bg-indigo-950/40">
+          <div className="p-3 rounded-2xl bg-blue-50 dark:bg-blue-950/40">
             <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Số câu đúng</span>
-            <div className="text-xl sm:text-2xl font-bold text-indigo-600 dark:text-indigo-400 mt-0.5">
+            <div className="text-xl sm:text-2xl font-bold text-blue-700 dark:text-blue-300 mt-0.5 tabular-nums">
               {correct} / {total}
             </div>
           </div>

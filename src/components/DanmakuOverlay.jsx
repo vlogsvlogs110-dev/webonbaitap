@@ -109,7 +109,7 @@ export default function DanmakuOverlay({ currentUser }) {
           </div>
           <div className="min-w-0 pr-2">
             <div className="flex items-center gap-1.5 text-xs text-amber-200 font-extrabold uppercase tracking-wider">
-              <Gift className="w-3.5 h-3.5 animate-bounce" />
+              <Gift className="w-3.5 h-3.5 animate-pop" />
               <span>{activeGiftBanner.sender.name} ĐÃ TẶNG QUÀ!</span>
             </div>
             <p className="text-sm sm:text-base font-black text-white drop-shadow-md truncate">

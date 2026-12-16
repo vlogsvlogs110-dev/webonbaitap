@@ -284,7 +284,7 @@ export default function KnowledgeSidebar({
             setIsOpen(true);
             sound.playClick();
           }}
-          className="fixed right-0 top-[55%] -translate-y-1/2 z-30 bg-gradient-to-b from-indigo-600 to-purple-600 text-white shadow-2xl rounded-l-2xl py-3 px-2 sm:px-2.5 flex flex-col items-center gap-1.5 hover:translate-x-[-4px] active:scale-95 transition-all group border-l border-t border-b border-indigo-400/40"
+          className="fixed right-0 top-[55%] -translate-y-1/2 z-30 bg-slate-900 dark:bg-slate-800 text-white shadow-2xl rounded-l-2xl py-3 px-2 sm:px-2.5 flex flex-col items-center gap-1.5 hover:translate-x-[-4px] active:scale-95 transition-all group border-l border-t border-b border-amber-500/40"
           title="Mở Sổ tay Kiến thức tổng hợp (kiểu Word - có thể thu vào cất đi)"
         >
           <BookOpen className="w-5 h-5 group-hover:scale-110 transition-transform" />
@@ -300,7 +300,7 @@ export default function KnowledgeSidebar({
         <div className="fixed inset-y-0 right-0 z-50 w-full sm:w-[580px] md:w-[680px] lg:w-[740px] bg-white dark:bg-slate-900 border-l border-slate-200 dark:border-slate-800 shadow-2xl flex flex-col transition-all duration-300 animate-slide-left">
           
           {/* Top Header */}
-          <div className="px-5 py-3.5 bg-gradient-to-r from-indigo-900 via-slate-900 to-indigo-950 text-white flex items-center justify-between border-b border-slate-800">
+          <div className="px-5 py-3.5 bg-slate-900 text-white flex items-center justify-between border-b border-slate-800">
             <div className="flex items-center gap-2.5 min-w-0">
               <span className="p-2 rounded-xl bg-indigo-600/30 text-indigo-300 border border-indigo-500/40 shrink-0">
                 <BookOpen className="w-5 h-5" />

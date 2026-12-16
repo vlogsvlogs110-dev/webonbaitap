@@ -138,7 +138,7 @@ export default function RickRollModal({
         {/* Fun Header Bar */}
         <div className="bg-gradient-to-r from-amber-500 via-rose-500 to-purple-600 text-white px-5 py-3.5 flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <span className="text-2xl animate-bounce">🕺</span>
+            <span className="text-2xl animate-pop">🕺</span>
             <div>
               <div className="text-xs font-black tracking-wider uppercase bg-black/30 px-2 py-0.5 rounded-full inline-block">
                 🎉 EASTER EGG: BẠN ĐÃ BỊ RICK ROLL!
@@ -218,7 +218,7 @@ export default function RickRollModal({
 
               <div className="p-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700">
                 <span className="text-[11px] font-bold text-slate-400 block uppercase">Số câu đúng</span>
-                <span className="text-2xl sm:text-3xl font-black text-indigo-600 dark:text-indigo-400">
+                <span className="text-2xl sm:text-3xl font-black text-blue-700 dark:text-blue-300 tabular-nums">
                   {correct}
                 </span>
                 <span className="text-[10px] text-slate-400 block">/ {total} câu</span>

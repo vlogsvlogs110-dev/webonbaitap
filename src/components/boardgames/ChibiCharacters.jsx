@@ -18,7 +18,7 @@ export function ChibiAvatar({ variant = 'player', size = 48, isSpeaking = false,
       style={{ width: size, height: size }}
       className={`relative rounded-2xl bg-gradient-to-br ${cfg.bg} p-1 shadow-lg border-2 shrink-0 transition-transform duration-300 ${
         isTurn ? 'border-amber-300 ring-4 ring-amber-400/50 scale-110' : 'border-white/40'
-      } ${isSpeaking ? 'animate-bounce' : ''}`}
+      } ${isSpeaking ? 'animate-pop' : ''}`}
     >
       <svg viewBox="0 0 64 64" className="w-full h-full drop-shadow">
         {/* Thân áo */}

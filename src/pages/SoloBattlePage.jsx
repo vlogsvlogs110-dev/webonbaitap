@@ -1043,7 +1043,7 @@ export default function SoloBattlePage({
         {/* Header Banner */}
         <div className="text-center space-y-3">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-gradient-to-r from-amber-500/15 via-rose-500/15 to-purple-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30">
-            <Flame className="w-4 h-4 text-amber-500 animate-bounce" />
+            <Flame className="w-4 h-4 text-amber-500 animate-pop" />
             <span>ĐẤU TRƯỜNG TRẮC NGHIỆM ĐỐI KHÁNG 1VS1 & NHIỀU NGƯỜI CHƠI</span>
             <Sparkles className="w-4 h-4 text-rose-500" />
           </div>
@@ -1116,9 +1116,9 @@ export default function SoloBattlePage({
 
         {/* Accordion: Visual Connection Guide */}
         {showHowToConnect && (
-          <div className="p-6 rounded-3xl bg-indigo-50/70 dark:bg-indigo-950/40 border-2 border-indigo-300 dark:border-indigo-800 space-y-4 animate-pop">
-            <h3 className="text-base font-black text-indigo-900 dark:text-indigo-200 flex items-center gap-2">
-              <Radio className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />
+          <div className="p-6 rounded-3xl bg-blue-50/70 dark:bg-blue-950/30 border-2 border-blue-200 dark:border-blue-800 space-y-4 animate-pop">
+            <h3 className="text-base font-black text-slate-900 dark:text-white flex items-center gap-2">
+              <Radio className="w-5 h-5 text-blue-600 dark:text-blue-400" />
               <span>Hướng Dẫn Kết Nối Thi Đấu 2 Người & Nhiều Người:</span>
             </h3>
 
@@ -1206,7 +1206,7 @@ export default function SoloBattlePage({
                   <div>
                     <div className="flex items-center gap-3">
                       <div className={`w-12 h-12 rounded-2xl flex items-center justify-center text-white shadow-md ${
-                        isDm ? 'bg-gradient-to-tr from-amber-600 to-orange-500' : isMnm ? 'bg-gradient-to-tr from-emerald-600 to-teal-500' : 'bg-gradient-to-tr from-indigo-600 to-violet-500'
+                        isDm ? 'bg-gradient-to-tr from-amber-600 to-orange-500' : isMnm ? 'bg-gradient-to-tr from-emerald-600 to-teal-500' : 'bg-gradient-to-tr from-sky-600 to-violet-500'
                       }`}>
                         {isDm ? <span className="text-xl">⛏️</span> : isMnm ? <Terminal className="w-6 h-6" /> : <Cloud className="w-6 h-6" />}
                       </div>
@@ -1463,7 +1463,7 @@ export default function SoloBattlePage({
 
                       <button
                         onClick={handleCreateOnlineRoom}
-                        className="w-full py-3.5 rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-500 hover:to-violet-500 text-white font-black text-sm sm:text-base shadow-xl shadow-indigo-600/30 flex items-center justify-center gap-2 hover:scale-[1.02] active:scale-95 transition"
+                        className="w-full py-3.5 rounded-2xl bg-amber-600 hover:bg-amber-500 text-white font-black text-sm sm:text-base shadow-xl shadow-amber-600/25 flex items-center justify-center gap-2 hover:scale-[1.01] active:scale-95 transition"
                       >
                         <Plus className="w-5 h-5" />
                         <span>TẠO PHÒNG ĐẤU NHÓM NGAY</span>
@@ -1822,8 +1822,8 @@ export default function SoloBattlePage({
                         onClick={() => handleHostChangeCount('all')}
                         className={`py-2 px-2 rounded-xl text-xs font-bold transition flex items-center justify-center gap-1 ${
                           roomQuestionCount >= (getStoredQuestions(selectedSubjectId)?.length || 200)
-                            ? 'bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-md ring-2 ring-purple-500/40'
-                            : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-purple-700 dark:text-purple-300 hover:border-purple-400 disabled:opacity-60'
+                            ? 'bg-amber-600 text-white shadow-md ring-2 ring-amber-500/40'
+                            : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-amber-700 dark:text-amber-300 hover:border-amber-400 disabled:opacity-60'
                         }`}
                       >
                         <span>Toàn bộ ({getStoredQuestions(selectedSubjectId)?.length || 272}c)</span>
@@ -2172,8 +2172,8 @@ export default function SoloBattlePage({
               onClick={handleStartBattle}
               className={`w-full py-4 rounded-2xl font-black text-base sm:text-lg text-white shadow-xl transition-all flex items-center justify-center gap-3 ${
                 isMaNguonMo
-                  ? 'bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-700 hover:from-emerald-500 shadow-emerald-600/30'
-                  : 'bg-gradient-to-r from-indigo-600 via-purple-600 to-violet-700 hover:from-indigo-500 shadow-indigo-600/30'
+                  ? 'bg-emerald-600 hover:bg-emerald-500 shadow-emerald-600/25'
+                  : 'bg-amber-600 hover:bg-amber-500 shadow-amber-600/25'
               }`}
             >
               <Swords className="w-6 h-6 animate-pulse" />
@@ -2436,7 +2436,7 @@ export default function SoloBattlePage({
                       <div className="w-full h-1.5 rounded-full bg-slate-700 overflow-hidden flex">
                         <div 
                           className={`h-full transition-all duration-500 ${
-                            isMe ? 'bg-gradient-to-r from-emerald-400 to-teal-300' : 'bg-gradient-to-r from-indigo-400 to-cyan-400'
+                            isMe ? 'bg-emerald-500' : 'bg-sky-500'
                           }`}
                           style={{ width: `${pProgressPercent}%` }}
                         />
@@ -3049,7 +3049,7 @@ export default function SoloBattlePage({
         <div className="p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-amber-600 via-rose-600 to-indigo-800 text-white text-center shadow-2xl relative overflow-hidden">
           <div className="relative z-10 space-y-3">
             <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-3xl bg-white/20 backdrop-blur-md flex items-center justify-center mx-auto shadow-2xl">
-              <Trophy className="w-8 h-8 sm:w-10 sm:h-10 text-amber-300 animate-bounce" />
+              <Trophy className="w-8 h-8 sm:w-10 sm:h-10 text-amber-300 animate-pop" />
             </div>
 
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold bg-white/20 uppercase tracking-wider">

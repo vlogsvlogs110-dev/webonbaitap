@@ -48,12 +48,12 @@ export default function QuestionCard({
       {/* Header bar */}
       <div className="px-5 sm:px-8 py-4 bg-slate-50/70 dark:bg-slate-800/40 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between gap-4">
         
-        <div className="flex items-center gap-2 min-w-0">
+        <div className="flex items-center gap-2 min-w-0 flex-wrap sm:flex-nowrap">
           <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold tracking-wide uppercase bg-indigo-100 text-indigo-700 dark:bg-indigo-950/80 dark:text-indigo-300 shrink-0">
             Câu {currentIndex + 1} / {totalQuestions}
           </span>
-          <span className="text-xs text-slate-400 dark:text-slate-500 font-mono hidden sm:inline shrink-0">
-            (Mã: #{question.id})
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold tracking-wide bg-amber-500/15 text-amber-800 dark:text-amber-300 border border-amber-400/30 shrink-0">
+            <span>Đề gốc: #{question.originalNumber || question.originalNum || question.id}</span>
           </span>
           {question.part && (
             <span className="text-xs text-indigo-600 dark:text-indigo-400 font-medium truncate hidden md:inline">
@@ -120,15 +120,15 @@ export default function QuestionCard({
       {/* Question Body */}
       <div className="p-5 sm:p-8 space-y-6">
         
-        <div className="text-lg sm:text-xl font-semibold text-slate-900 dark:text-slate-100 leading-relaxed">
+        <div className="text-lg sm:text-xl font-semibold text-slate-900 dark:text-slate-100 leading-relaxed whitespace-pre-line">
           {question.question}
         </div>
 
         {/* Question Illustration Image (if available) */}
         {question.image && (
-          <div className="my-4 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-950/70 p-3 sm:p-4 flex flex-col items-center">
+          <div className="my-4 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 bg-slate-100/70 dark:bg-slate-950/70 p-3 sm:p-4 flex flex-col items-center">
             <div 
-              className="relative group cursor-zoom-in max-w-full overflow-hidden rounded-xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm"
+              className="relative group cursor-zoom-in max-w-full overflow-hidden rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-2 sm:p-3 shadow-sm"
               onClick={() => setIsImageZoomed(true)}
               title="Click để phóng to ảnh xem rõ chi tiết"
             >

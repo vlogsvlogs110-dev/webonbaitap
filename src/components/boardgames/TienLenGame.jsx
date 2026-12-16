@@ -387,7 +387,7 @@ export default function TienLenGame({ currentUser, onBack }) {
             {/* Hiệu ứng nổ chữ CHẶT HEO */}
             {chatHeoFlash && (
               <div className="absolute inset-0 z-40 flex items-center justify-center pointer-events-none">
-                <div className="px-8 py-4 rounded-3xl bg-gradient-to-r from-rose-600 via-amber-500 to-rose-600 text-white font-black text-2xl sm:text-4xl shadow-[0_0_50px_rgba(244,63,94,0.9)] border-4 border-yellow-300 animate-bounce flex items-center gap-3">
+                <div className="px-8 py-4 rounded-3xl bg-gradient-to-r from-rose-600 via-amber-500 to-rose-600 text-white font-black text-2xl sm:text-4xl shadow-[0_0_50px_rgba(244,63,94,0.9)] border-4 border-yellow-300 animate-pop flex items-center gap-3">
                   <Flame className="w-8 h-8 fill-yellow-300 text-yellow-300" />
                   <span>CHẶT HEO!!!</span>
                 </div>
@@ -557,7 +557,7 @@ export default function TienLenGame({ currentUser, onBack }) {
             disabled={turn !== 0 || !validation.valid}
             className={`px-6 py-2.5 rounded-2xl font-black text-xs sm:text-sm shadow-xl flex items-center gap-1.5 transition active:scale-95 ${
               turn === 0 && validation.valid
-                ? 'bg-gradient-to-r from-emerald-400 via-teal-400 to-emerald-500 text-slate-950 shadow-emerald-500/40 hover:brightness-110 animate-bounce'
+                ? 'bg-gradient-to-r from-emerald-400 via-teal-400 to-emerald-500 text-slate-950 shadow-emerald-500/40 hover:brightness-110 animate-pop'
                 : 'bg-slate-800 text-slate-500 border border-slate-700 cursor-not-allowed'
             }`}
           >
@@ -611,7 +611,7 @@ export default function TienLenGame({ currentUser, onBack }) {
       {isGameOver && (
         <div className="fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4 animate-fade-in">
           <div className="w-full max-w-md rounded-3xl bg-slate-900 border-2 border-amber-500/80 p-6 text-center shadow-2xl space-y-5 animate-pop">
-            <div className="text-5xl animate-bounce">🏆</div>
+            <div className="text-5xl animate-pop">🏆</div>
             <h3 className="text-2xl font-black text-amber-400">VÁN ĐẤU HOÀN TẤT!</h3>
             <div className="space-y-2 bg-slate-950/80 p-4 rounded-2xl border border-slate-800 text-left">
               {ranks.map((playerIdx, rankPos) => {

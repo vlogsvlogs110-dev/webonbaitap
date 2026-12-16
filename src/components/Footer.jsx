@@ -8,14 +8,14 @@ export default function Footer({ setCurrentPage }) {
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           
           <div className="flex items-center gap-2">
-            <div className="w-7 h-7 rounded-lg bg-indigo-600 flex items-center justify-center text-white">
+            <div className="w-7 h-7 rounded-lg bg-amber-600 flex items-center justify-center text-white">
               <Cloud className="w-4 h-4" />
             </div>
             <span className="font-semibold text-sm text-slate-800 dark:text-slate-200">
-              Ôn Thi Cloud Computing
+              EduQuiz HUBT
             </span>
             <span className="text-xs text-slate-400 dark:text-slate-500">
-              • Bản 1.0.0
+              • Data Mining, Mã nguồn mở & Cloud
             </span>
           </div>
 

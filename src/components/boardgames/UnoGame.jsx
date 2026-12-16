@@ -256,7 +256,7 @@ export default function UnoGame({ currentUser, onBack }) {
                   </div>
                 </div>
                 {hands[idx].length === 1 && (
-                  <span className="px-1.5 py-0.5 rounded bg-rose-600 text-white text-[9px] font-black animate-bounce">UNO!</span>
+                  <span className="px-1.5 py-0.5 rounded bg-rose-600 text-white text-[9px] font-black animate-pop">UNO!</span>
                 )}
               </div>
             );
@@ -314,7 +314,7 @@ export default function UnoGame({ currentUser, onBack }) {
                   setStatusMsg(`📣 ${playerName} HÔ TO: UNÔ!!!`);
                 }}
                 className={`px-4 py-1.5 rounded-xl font-black text-xs shadow-lg transition active:scale-95 ${
-                  unoCalled ? 'bg-emerald-500 text-slate-950' : 'bg-gradient-to-r from-rose-500 to-amber-500 text-white animate-bounce'
+                  unoCalled ? 'bg-emerald-500 text-slate-950' : 'bg-gradient-to-r from-rose-500 to-amber-500 text-white animate-pop'
                 }`}
               >
                 {unoCalled ? '✓ ĐÃ HÔ UNO!' : '📣 HÔ UNO!'}
@@ -379,7 +379,7 @@ export default function UnoGame({ currentUser, onBack }) {
       {winner && (
         <div className="fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
           <div className="bg-slate-900 border-2 border-amber-400 rounded-3xl p-6 max-w-sm w-full text-center space-y-4 animate-pop">
-            <div className="text-5xl animate-bounce">🏆</div>
+            <div className="text-5xl animate-pop">🏆</div>
             <h3 className="text-2xl font-black text-amber-400">{winner} CHIẾN THẮNG!</h3>
             <p className="text-xs text-slate-300">Chúc mừng nhà vô địch UNO!</p>
             <button onClick={handleReset} className="w-full py-3 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black">

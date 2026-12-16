@@ -32,6 +32,7 @@ export default function PracticePage({
   activeSubject
 }) {
   const [filterMode, setFilterMode] = useState('all'); // 'all' | 'unanswered' | 'wrong' | 'bookmarked'
+  const [selectedPart, setSelectedPart] = useState('all');
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
   const [isScoreReportOpen, setIsScoreReportOpen] = useState(false);
@@ -72,8 +73,17 @@ export default function PracticePage({
     return copy;
   }, [questions, isShuffled, shuffleCounter]);
 
-  // Lọc câu hỏi theo chế độ được chọn
+  const availableParts = useMemo(() => {
+    const seen = new Set();
+    questions.forEach((q) => {
+      if (q.part) seen.add(q.part);
+    });
+    return Array.from(seen);
+  }, [questions]);
+
+  // Lọc câu hỏi theo chế độ & phần kiến thức được chọn
   const filteredQuestions = displayQuestions.filter((q) => {
+    if (selectedPart !== 'all' && q.part !== selectedPart) return false;
     const isAnswered = !!practiceAnswers[q.id];
     const isWrong = !!wrongQuestionsMap[q.id];
     const isBookmarked = bookmarks.includes(q.id);
@@ -102,7 +112,7 @@ export default function PracticePage({
     if (currentIndex >= filteredQuestions.length && filteredQuestions.length > 0) {
       setCurrentIndex(0);
     }
-  }, [filterMode, filteredQuestions.length]);
+  }, [filterMode, selectedPart, filteredQuestions.length]);
 
   const currentQuestion = filteredQuestions[currentIndex] || null;
   const currentAnswer = currentQuestion ? practiceAnswers[currentQuestion.id] : null;
@@ -253,6 +263,25 @@ export default function PracticePage({
               <Bookmark className="w-3.5 h-3.5" />
               <span>Đã lưu ({bookmarks.length})</span>
             </button>
+
+            {availableParts.length > 0 && (
+              <select
+                value={selectedPart}
+                onChange={(e) => {
+                  setSelectedPart(e.target.value);
+                  setCurrentIndex(0);
+                }}
+                className="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 max-w-[200px] sm:max-w-[260px] truncate"
+                title="Lọc theo phần kiến thức"
+              >
+                <option value="all">Tất cả các phần ({questions.length})</option>
+                {availableParts.map((partName) => (
+                  <option key={partName} value={partName}>
+                    {partName}
+                  </option>
+                ))}
+              </select>
+            )}
           </div>
 
           {/* Action buttons: Chấm điểm & Danh sách */}
@@ -374,13 +403,13 @@ export default function PracticePage({
       {/* Progress Bar */}
       {filteredQuestions.length > 0 && (
         <div className="space-y-1.5">
-          <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 font-medium px-1">
+          <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 font-medium px-1 tabular-nums">
             <span>Tiến độ: Câu {currentIndex + 1} / {filteredQuestions.length}</span>
             <span>{progressPercent}%</span>
           </div>
           <div className="w-full h-2.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
             <div 
-              className="h-full bg-gradient-to-r from-indigo-500 to-purple-600 rounded-full transition-all duration-300"
+              className="h-full bg-amber-600 rounded-full transition-all duration-300"
               style={{ width: `${progressPercent}%` }}
             />
           </div>

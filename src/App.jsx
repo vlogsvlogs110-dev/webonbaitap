@@ -111,7 +111,6 @@ export default function App() {
 
   useEffect(() => {
     if (hasUnseenUpdate()) {
-      setIsUpdateModalOpen(true);
       setHasUnseenVersion(true);
     }
   }, []);

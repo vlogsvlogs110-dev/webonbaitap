@@ -149,7 +149,7 @@ export default function ExamPage({
       {/* Progress Line */}
       <div className="w-full h-2 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
         <div 
-          className="h-full bg-gradient-to-r from-indigo-500 to-purple-600 transition-all duration-300"
+          className="h-full bg-amber-600 transition-all duration-300"
           style={{ width: `${(answeredCount / totalQuestions) * 100}%` }}
         />
       </div>

@@ -7,7 +7,7 @@ const CARD_TYPES = {
   DEFUSE: { type: 'DEFUSE', name: 'Gỡ Bom', emoji: '🔧', desc: 'Vô hiệu hóa Mèo Nổ!', color: 'from-emerald-500 to-teal-600' },
   SKIP: { type: 'SKIP', name: 'Bỏ Lượt', emoji: '🏃', desc: 'Không phải rút bài lượt này', color: 'from-sky-500 to-blue-600' },
   ATTACK: { type: 'ATTACK', name: 'Tấn Công', emoji: '⚔️', desc: 'Ép người kế rút 2 lượt!', color: 'from-rose-500 to-red-600' },
-  SEE_FUTURE: { type: 'SEE_FUTURE', name: 'Tiên Tri', emoji: '🔮', desc: 'Xem trước 3 lá trên cùng', color: 'from-purple-500 to-indigo-600' },
+  SEE_FUTURE: { type: 'SEE_FUTURE', name: 'Tiên Tri', emoji: '🔮', desc: 'Xem trước 3 lá trên cùng', color: 'from-rose-500 to-indigo-600' },
   SHUFFLE: { type: 'SHUFFLE', name: 'Xáo Bài', emoji: '🌪️', desc: 'Xáo trộn toàn bộ xấp bài', color: 'from-amber-500 to-orange-600' },
   CAT: { type: 'CAT', name: 'Mèo Béo', emoji: '🐱', desc: 'Lá mèo vô hại giữ cho vui', color: 'from-slate-600 to-slate-700' },
   BOMB: { type: 'BOMB', name: 'MÈO NỔ!', emoji: '💣', desc: 'BÙM! Nổ tung ngay lập tức!', color: 'from-red-700 to-black' }
@@ -259,7 +259,7 @@ export default function ExplodingKittensGame({ currentUser, onBack }) {
             disabled={turn !== 0 || !alive[0] || !!winner}
             className="w-36 h-48 rounded-3xl bg-gradient-to-br from-rose-600 via-red-700 to-slate-900 border-4 border-amber-400/70 shadow-2xl flex flex-col items-center justify-center gap-2 hover:scale-105 active:scale-95 transition disabled:opacity-50 group"
           >
-            <span className="text-5xl group-hover:animate-bounce">💣</span>
+            <span className="text-5xl group-hover:animate-pop">💣</span>
             <div className="text-sm font-black text-white uppercase">RÚT BÀI</div>
             <div className="text-[10px] font-mono text-amber-300 bg-black/50 px-2.5 py-0.5 rounded-full">
               Còn {gameState.deck.length} lá ({bombsCount} Bom)
@@ -335,7 +335,7 @@ export default function ExplodingKittensGame({ currentUser, onBack }) {
       {winner && (
         <div className="fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
           <div className="bg-slate-900 border-2 border-rose-500 rounded-3xl p-6 max-w-sm w-full text-center space-y-4 animate-pop">
-            <div className="text-5xl animate-bounce">🏆</div>
+            <div className="text-5xl animate-pop">🏆</div>
             <h3 className="text-2xl font-black text-amber-400">{winner.avatar} {winner.name} SỐNG SÓT!</h3>
             <p className="text-xs text-slate-300">Chiến thắng vang dội trong Mèo Nổ!</p>
             <button onClick={handleReset} className="w-full py-3 rounded-2xl bg-rose-600 hover:bg-rose-500 text-white font-black">

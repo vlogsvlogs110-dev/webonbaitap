@@ -153,7 +153,7 @@ export default function ScoreReportModal({
         {/* Header */}
         <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
           <div className="flex items-center gap-2.5">
-            <div className="w-10 h-10 rounded-2xl bg-amber-500 text-white flex items-center justify-center shadow-md shadow-amber-500/30 shrink-0 text-xl animate-bounce">
+            <div className="w-10 h-10 rounded-2xl bg-amber-500 text-white flex items-center justify-center shadow-md shadow-amber-500/30 shrink-0 text-xl">
               🕺
             </div>
             <div>
@@ -224,7 +224,7 @@ export default function ScoreReportModal({
           {/* Video Control Bar */}
           <div className="bg-gradient-to-r from-amber-500 via-rose-500 to-purple-600 px-3.5 sm:px-4 py-2 text-white flex items-center justify-between text-xs font-bold gap-2">
             <div className="flex items-center gap-2 truncate">
-              <span className="text-base sm:text-lg animate-bounce shrink-0">🕺</span>
+              <span className="text-base sm:text-lg animate-pop shrink-0">🕺</span>
               <span className="truncate">RICK ASTLEY - NEVER GONNA GIVE YOU UP</span>
             </div>
 

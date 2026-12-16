@@ -210,7 +210,7 @@ export default function ExamConfigPage({
         {/* Submit button */}
         <button
           onClick={handleStart}
-          className="w-full py-4 rounded-2xl bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-700 hover:to-purple-700 text-white font-bold text-base sm:text-lg shadow-xl shadow-indigo-500/20 active:scale-[0.99] transition flex items-center justify-center gap-2"
+          className="w-full py-4 rounded-2xl bg-amber-600 hover:bg-amber-700 text-white font-bold text-base sm:text-lg shadow-xl shadow-amber-600/20 active:scale-[0.99] transition flex items-center justify-center gap-2"
         >
           <Shuffle className="w-5 h-5" />
           <span>Bắt đầu làm bài thi ({selectedCount} câu)</span>

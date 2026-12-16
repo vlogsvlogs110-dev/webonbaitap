@@ -312,7 +312,7 @@ export default function SplendorGame({ currentUser, onBack }) {
       {winner && (
         <div className="fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
           <div className="bg-slate-900 border-2 border-emerald-400 rounded-3xl p-6 max-w-sm w-full text-center space-y-4 animate-pop">
-            <div className="text-5xl animate-bounce">👑</div>
+            <div className="text-5xl animate-pop">👑</div>
             <h3 className="text-2xl font-black text-emerald-400">{winner.avatar} {winner.name} CHIẾN THẮNG!</h3>
             <p className="text-xs text-slate-300">Đã đạt {winner.points} điểm Uy tín trong Buôn Ngọc (Splendor)!</p>
             <button onClick={handleReset} className="w-full py-3 rounded-2xl bg-emerald-500 text-slate-950 font-black">

@@ -87,7 +87,7 @@ export default function AuthModal({ isOpen, onClose, onAuthSuccess }) {
         style={{ transform: 'translateZ(0)' }}
       >
         {/* Header */}
-        <div className="p-6 bg-gradient-to-r from-indigo-600 via-indigo-700 to-violet-700 text-white relative">
+        <div className="p-6 bg-slate-900 border-b border-slate-800 text-white relative">
           <button
             onClick={onClose}
             className="absolute top-4 right-4 p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition"

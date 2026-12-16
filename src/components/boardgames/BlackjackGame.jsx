@@ -232,7 +232,7 @@ export default function BlackjackGame({ currentUser, onBack }) {
               ) : (
                 <button
                   onClick={handleNewRound}
-                  className="px-8 py-3.5 rounded-2xl bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-black text-sm shadow-xl hover:brightness-110 active:scale-95 transition"
+                  className="px-8 py-3.5 rounded-2xl bg-gradient-to-r from-sky-500 to-purple-600 text-white font-black text-sm shadow-xl hover:brightness-110 active:scale-95 transition"
                 >
                   Chơi Ván Tiếp Theo ➔
                 </button>

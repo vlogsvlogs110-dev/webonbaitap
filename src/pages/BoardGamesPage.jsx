@@ -220,8 +220,8 @@ export default function BoardGamesPage({
               <span>EDUQUIZ ARCADE • 23+ TRÒ CHƠI GIẢI TRÍ</span>
             </div>
 
-            <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight">
-              <span className="bg-gradient-to-r from-amber-300 via-rose-300 to-indigo-300 bg-clip-text text-transparent">
+            <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight text-white">
+              <span className="text-amber-300">
                 Bài Tiến Lên, Ma Sói
               </span>{' '}
               &amp; Board Game Club
@@ -241,7 +241,7 @@ export default function BoardGamesPage({
             </button>
             <button
               onClick={() => setActiveGameId('ma-soi')}
-              className="px-5 py-3.5 rounded-2xl bg-gradient-to-r from-purple-500 to-indigo-600 hover:brightness-110 text-white font-black text-xs sm:text-sm shadow-xl shadow-purple-500/30 flex items-center gap-2 transition active:scale-95"
+              className="px-5 py-3.5 rounded-2xl bg-rose-600 hover:bg-rose-500 text-white font-black text-xs sm:text-sm shadow-xl shadow-rose-600/25 flex items-center gap-2 transition active:scale-95"
             >
               <span>🐺 Chơi Ma Sói</span>
             </button>
@@ -329,7 +329,7 @@ export default function BoardGamesPage({
               }}
               className={`px-3.5 py-2 rounded-2xl text-xs font-bold whitespace-nowrap transition flex items-center gap-1.5 ${
                 selectedCategory === cat.id
-                  ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-md'
+                  ? 'bg-gradient-to-r from-sky-600 to-purple-600 text-white shadow-md'
                   : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
@@ -514,7 +514,7 @@ export default function BoardGamesPage({
                       setDetailModalGame(null);
                       setMatchmakingGame(g);
                     }}
-                    className="px-4 py-2.5 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 hover:brightness-110 text-white font-black text-xs sm:text-sm shadow-lg flex items-center gap-1.5 transition active:scale-95"
+                    className="px-4 py-2.5 rounded-xl bg-gradient-to-r from-sky-600 to-purple-600 hover:brightness-110 text-white font-black text-xs sm:text-sm shadow-lg flex items-center gap-1.5 transition active:scale-95"
                   >
                     <Swords className="w-4 h-4" />
                     <span>Ghép Trận Online</span>
@@ -566,7 +566,7 @@ export default function BoardGamesPage({
 
             {feedbackSent ? (
               <div className="py-8 text-center space-y-2">
-                <CheckCircle2 className="w-12 h-12 text-emerald-500 mx-auto animate-bounce" />
+                <CheckCircle2 className="w-12 h-12 text-emerald-500 mx-auto animate-pop" />
                 <div className="font-black text-slate-900 dark:text-white">Đã ghi nhận góp ý của bạn!</div>
                 <p className="text-xs text-slate-500">Admin sẽ ưu tiên cập nhật game bạn yêu cầu sớm nhất.</p>
               </div>
@@ -585,7 +585,7 @@ export default function BoardGamesPage({
                 />
                 <button
                   type="submit"
-                  className="w-full py-3 rounded-2xl bg-gradient-to-r from-indigo-600 to-rose-600 hover:brightness-110 text-white font-black text-xs flex items-center justify-center gap-1.5 shadow-lg"
+                  className="w-full py-3 rounded-2xl bg-gradient-to-r from-sky-600 to-rose-600 hover:brightness-110 text-white font-black text-xs flex items-center justify-center gap-1.5 shadow-lg"
                 >
                   <Send className="w-4 h-4" />
                   <span>Gửi đề xuất cho Admin</span>

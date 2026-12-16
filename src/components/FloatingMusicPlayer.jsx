@@ -42,7 +42,7 @@ export default function FloatingMusicPlayer({ currentPage, onOpenSoundSettings }
           }`}
           title="Mở thanh điều khiển nhạc"
         >
-          <Music className={`w-4 h-4 ${isPlaying ? 'animate-bounce' : ''}`} />
+          <Music className={`w-4 h-4 ${isPlaying ? 'animate-pop' : ''}`} />
           <span className="text-xs font-bold pr-1">{isPlaying ? 'Nhạc Xổ: Bật' : 'Nhạc Xổ: Tắt'}</span>
         </button>
       </div>

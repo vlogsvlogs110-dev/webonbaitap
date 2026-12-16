@@ -102,7 +102,7 @@ export default function BauCuaGame({ currentUser, onBack }) {
             <span>{coins.toLocaleString('vi-VN')} Xu</span>
           </div>
           {coins === 0 && totalBet === 0 && (
-            <button onClick={() => { sound.playStreak(); setCoins(1000); }} className="px-3 py-1.5 rounded-xl bg-emerald-500 text-slate-950 text-xs font-black animate-bounce">
+            <button onClick={() => { sound.playStreak(); setCoins(1000); }} className="px-3 py-1.5 rounded-xl bg-emerald-500 text-slate-950 text-xs font-black animate-pop">
               +1.000 Xu Free
             </button>
           )}

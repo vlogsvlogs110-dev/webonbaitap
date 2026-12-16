@@ -19,7 +19,7 @@ import { ChibiAvatar } from './ChibiCharacters';
 
 const ROLES = {
   WEREWOLF: { id: 'WEREWOLF', name: 'Ma Sói', team: 'wolf', emoji: '🐺', color: 'from-rose-600 to-red-900', desc: 'Mỗi đêm cùng đồng bọn cắn 1 dân làng. Ban ngày giả danh người tốt!' },
-  SEER: { id: 'SEER', name: 'Tiên Tri', team: 'village', emoji: '🔮', color: 'from-purple-600 to-indigo-900', desc: 'Mỗi đêm soi 1 người để biết chính xác là Ma Sói hay Phe Dân.' },
+  SEER: { id: 'SEER', name: 'Tiên Tri', team: 'village', emoji: '🔮', color: 'from-rose-600 to-indigo-900', desc: 'Mỗi đêm soi 1 người để biết chính xác là Ma Sói hay Phe Dân.' },
   GUARD: { id: 'GUARD', name: 'Bảo Vệ', team: 'village', emoji: '🛡️', color: 'from-sky-500 to-blue-800', desc: 'Mỗi đêm che chắn cho 1 người (không được bảo vệ 1 người 2 đêm liên tiếp).' },
   WITCH: { id: 'WITCH', name: 'Phù Thủy', team: 'village', emoji: '🧙‍♀️', color: 'from-emerald-600 to-teal-900', desc: 'Biết ai bị Sói cắn đêm nay! Có 1 Bình Cứu và 1 Bình Độc cực mạnh.' },
   HUNTER: { id: 'HUNTER', name: 'Thợ Săn', team: 'village', emoji: '🏹', color: 'from-amber-600 to-orange-900', desc: 'Khi bị chết (cắn hoặc treo cổ), được quyền bắn chết 1 kẻ khác theo cùng!' },
@@ -535,7 +535,7 @@ export default function WerewolfGame({ currentUser, onBack }) {
                     <button
                       onClick={() => handleNightStepOne(selectedTarget)}
                       disabled={selectedTarget === null}
-                      className="px-6 py-2.5 rounded-2xl bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-black text-xs shadow-xl disabled:opacity-40"
+                      className="px-6 py-2.5 rounded-2xl bg-gradient-to-r from-sky-500 to-purple-600 text-white font-black text-xs shadow-xl disabled:opacity-40"
                     >
                       {selectedTarget !== null ? `Xác nhận chọn ${players[selectedTarget]?.name}` : 'Hãy chọn 1 người ở trên'}
                     </button>
