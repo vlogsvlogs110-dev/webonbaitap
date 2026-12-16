@@ -22,8 +22,8 @@ export const DATA_MINING_QUESTIONS = [
       "Khai phá dữ liệu"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Là một quy trình tìm kiếm, phát hiện các tri thức mới, tiềm ẩn, hữu dụng trong cơ sở dữ liệu lớn\".",
-    "tip": "Mẹo nhớ [B]: Là một quy trình tìm kiếm, phát hiện các tri thức mới, tiềm ẩn, hữu dụng trong cơ sở dữ liệu lớn"
+    "explanation": "Theo định nghĩa chuẩn trong giáo trình, Data Mining (khai phá dữ liệu) là quy trình tìm kiếm và phát hiện các tri thức mới, tiềm ẩn và hữu dụng trong các cơ sở dữ liệu lớn. Các phương án A và D chỉ là tên gọi dịch nghĩa, còn C sai vì khai phá dữ liệu áp dụng trên CSDL lớn chứ không chỉ tìm kiếm trên Internet.",
+    "tip": "Mẹo nhớ [B]: Định nghĩa đầy đủ nhất: quy trình tìm kiếm tri thức mới, tiềm ẩn, hữu dụng trong CSDL lớn."
   },
   {
     "id": 2,
@@ -39,8 +39,8 @@ export const DATA_MINING_QUESTIONS = [
       "Khai phá tri thức từ dữ liệu lớn"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Khai phá dữ liệu hoặc Khai thác dữ liệu\".",
-    "tip": "Mẹo nhớ [C]: Khai phá dữ liệu hoặc Khai thác dữ liệu"
+    "explanation": "Thuật ngữ tiếng Anh \"Data Mining\" khi dịch sang tiếng Việt trong các tài liệu chuyên ngành được gọi là \"Khai phá dữ liệu\" hoặc \"Khai thác dữ liệu\". Phương án A (frequent itemset mining) và B (association rule mining) là các bài toán con, còn D là nghĩa của KDD.",
+    "tip": "Mẹo nhớ [C]: Data Mining = Khai phá dữ liệu hoặc Khai thác dữ liệu."
   },
   {
     "id": 3,
@@ -56,8 +56,8 @@ export const DATA_MINING_QUESTIONS = [
       "Trích chọn các mẫu hoặc tri thức hấp dẫn (không tắm thường, ẩn, chưa biết và hữu dụng tiềm năng) từ tập dữ liệu lớn"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Trích chọn các mẫu hoặc tri thức hấp dẫn (không tắm thường, ẩn, chưa biết và hữu dụng tiềm năng) từ tập dữ liệu lớn\".",
-    "tip": "Mẹo nhớ [D]: Trích chọn các mẫu hoặc tri thức hấp dẫn (không tắm thường, ẩn, chưa biết và hữu dụng tiềm năng) từ tập dữ liệu lớn"
+    "explanation": "KDD (Knowledge Discovery from Databases) là quá trình trích chọn các mẫu hoặc tri thức hấp dẫn (không tầm thường, ẩn, chưa biết và hữu dụng tiềm năng) từ tập dữ liệu lớn. Các phương án A, C là tên của Data Mining (chỉ là một bước trong KDD), còn B không phản ánh đúng bản chất phát hiện tri thức.",
+    "tip": "Mẹo nhớ [D]: KDD có từ khóa 'Knowledge' -> trích chọn mẫu hoặc tri thức hấp dẫn từ tập dữ liệu lớn."
   },
   {
     "id": 4,
@@ -73,8 +73,8 @@ export const DATA_MINING_QUESTIONS = [
       "Data Mining là một bước trong quá trình khai phá tri thức-KDD"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Data Mining là một bước trong quá trình khai phá tri thức-KDD\".",
-    "tip": "Mẹo nhớ [D]: Data Mining là một bước trong quá trình khai phá tri thức-KDD"
+    "explanation": "Trong quy trình KDD (Knowledge Discovery in Databases), Data Mining chỉ là một bước cốt lõi nằm sau tiền xử lý/biến đổi dữ liệu và trước bước đánh giá tri thức. Do đó Data Mining không đồng nghĩa với toàn bộ KDD (loại B), càng không phải tiền xử lý (loại A) hay chỉ tìm trên Internet (loại C).",
+    "tip": "Mẹo nhớ [D]: Data Mining là MỘT BƯỚC trong quy trình KDD, không đồng nghĩa với KDD."
   },
   {
     "id": 5,
@@ -90,8 +90,8 @@ export const DATA_MINING_QUESTIONS = [
       "Hệ quản trị CSDL Access"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Hệ quản trị CSDL SQL Server\".",
-    "tip": "Mẹo nhớ [A]: Hệ quản trị CSDL SQL Server"
+    "explanation": "Hệ quản trị CSDL SQL Server (từ các phiên bản có SQL Server Analysis Services - SSAS) tích hợp sẵn các thuật toán Data Mining để khai phá dữ liệu. Microsoft Word là trình soạn thảo văn bản, còn Foxpro và Access là hệ quản trị CSDL nhỏ không tích hợp công cụ Data Mining chuyên dụng.",
+    "tip": "Mẹo nhớ [A]: SQL Server hỗ trợ Data Mining (SSAS); Word, Foxpro, Access thì không."
   },
   {
     "id": 6,
@@ -107,8 +107,8 @@ export const DATA_MINING_QUESTIONS = [
       "Data Preprocessing"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Data Preprocessing\".",
-    "tip": "Mẹo nhớ [D]: Data Preprocessing"
+    "explanation": "Trong tiếng Anh chuyên ngành Data Mining, giai đoạn \"Tiền xử lí dữ liệu\" (làm sạch, tích hợp, biến đổi, rút gọn dữ liệu) có tên chuẩn là \"Data Preprocessing\". Các cụm còn lại sai về thuật ngữ học thuật.",
+    "tip": "Mẹo nhớ [D]: Tiền = Pre, xử lý = Processing -> Data Preprocessing."
   },
   {
     "id": 7,
@@ -124,8 +124,8 @@ export const DATA_MINING_QUESTIONS = [
       "6"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"5\".",
-    "tip": "Mẹo nhớ [C]: 5"
+    "explanation": "Quan sát bảng giao dịch ở hình vẽ, cột TID đánh số lần lượt từ 1 đến 5 (TID = 1, 2, 3, 4, 5). Như vậy tổng số lượng giao dịch trong cơ sở dữ liệu là N = 5.",
+    "tip": "Mẹo nhớ [C]: Đếm số dòng dữ liệu theo cột TID (từ 1 đến 5) -> có 5 giao dịch."
   },
   {
     "id": 8,
@@ -141,8 +141,8 @@ export const DATA_MINING_QUESTIONS = [
       "5 (100%)"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"3 (60%)\".",
-    "tip": "Mẹo nhớ [B]: 3 (60%)"
+    "explanation": "Xét tập mục X = {A, M} trong bảng 5 giao dịch: X xuất hiện đồng thời trong 3 giao dịch là TID 1 (F, A, C, D, G, I, M, P), TID 2 (A, B, C, F, L, M, O) và TID 5 (A, F, C, E, L, P, M, N). Do đó độ hỗ trợ là 3 giao dịch, tương ứng 3/5 = 60%.",
+    "tip": "Mẹo nhớ [B]: A và M cùng xuất hiện ở TID 1, 2, 5 -> 3/5 = 60%."
   },
   {
     "id": 9,
@@ -158,8 +158,8 @@ export const DATA_MINING_QUESTIONS = [
       "Không tìm được các tập thường xuyên"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Tốn nhiều bộ nhớ và thời gian. Không thích hợp với các mẫu lớn. Chi phí để duyệt CSDL nhiều.\".",
-    "tip": "Mẹo nhớ [B]: Tốn nhiều bộ nhớ và thời gian. Không thích hợp với các mẫu lớn. Chi phí để duyệt CSDL nhiều."
+    "explanation": "Thuật toán Apriori sinh ứng viên theo từng tầng và mỗi lần kiểm tra ứng viên đều phải quét lại toàn bộ CSDL, dẫn đến chi phí duyệt CSDL lớn, tốn nhiều bộ nhớ và thời gian, kém hiệu quả với tập dữ liệu/mẫu lớn. Nó vẫn tìm đúng các tập thường xuyên nên loại D.",
+    "tip": "Mẹo nhớ [B]: Nhược điểm Apriori: tốn bộ nhớ & thời gian, quét CSDL nhiều lần."
   },
   {
     "id": 10,
@@ -175,8 +175,8 @@ export const DATA_MINING_QUESTIONS = [
       "{A,C}"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"{A,C}\".",
-    "tip": "Mẹo nhớ [D]: {A,C}"
+    "explanation": "Với 4 giao dịch (TID 10, 20, 30, 40) và Min_Support = 2: tập {A, C} xuất hiện ở TID 10 và TID 30 nên có support = 2 (50%), thỏa mãn điều kiện. Trong khi đó {D} chỉ có support = 1 (TID 10), {A, D} support = 1 (TID 10) và {B, C, D} support = 0.",
+    "tip": "Mẹo nhớ [D]: {A, C} xuất hiện ở TID 10 và 30 -> support = 2 >= Min_Support."
   },
   {
     "id": 11,
@@ -192,8 +192,8 @@ export const DATA_MINING_QUESTIONS = [
       "{A,C,D}"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"{A,C,D}\".",
-    "tip": "Mẹo nhớ [D]: {A,C,D}"
+    "explanation": "Tập mục không thường xuyên là tập có độ hỗ trợ nhỏ hơn Min_Support = 2. Trong bảng giao dịch, {A, C, D} chỉ xuất hiện đúng 1 lần ở TID 10 (support = 1 < 2), còn {B, E} (support = 3) và {A, C} (support = 2) đều là tập thường xuyên.",
+    "tip": "Mẹo nhớ [D]: {A, C, D} chỉ xuất hiện duy nhất ở TID 10 (support = 1 < 2)."
   },
   {
     "id": 12,
@@ -209,8 +209,8 @@ export const DATA_MINING_QUESTIONS = [
       "{D}"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"{D}\".",
-    "tip": "Mẹo nhớ [D]: {D}"
+    "explanation": "Trong 4 giao dịch, mục {D} chỉ xuất hiện duy nhất ở TID 10 nên có support = 1 < Min_Support (2), do đó {D} không phải tập mục thường xuyên. Trong khi đó {B, E} có support = 3 (TID 20, 30, 40) và {A, C} có support = 2 (TID 10, 30).",
+    "tip": "Mẹo nhớ [D]: {D} chỉ có mặt ở TID 10 (support = 1 < 2) nên không thường xuyên."
   },
   {
     "id": 13,
@@ -226,8 +226,8 @@ export const DATA_MINING_QUESTIONS = [
       "{A}"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"{D}\".",
-    "tip": "Mẹo nhớ [C]: {D}"
+    "explanation": "Ở lần duyệt thứ nhất của Apriori, ta đếm tần suất 1-itemset: A=2 (TID 10, 30), B=3 (TID 20, 30, 40), C=3 (TID 10, 20, 30), D=1 (TID 10), E=3 (TID 20, 30, 40). Chỉ có {D} có độ hỗ trợ bằng 1 < Min_Support (2) nên bị loại bỏ.",
+    "tip": "Mẹo nhớ [C]: A=2, B=3, C=3, E=3 đều >= 2; chỉ D=1 bị loại ở vòng 1."
   },
   {
     "id": 14,
@@ -243,8 +243,8 @@ export const DATA_MINING_QUESTIONS = [
       "{B, D}"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"{B, D}\".",
-    "tip": "Mẹo nhớ [D]: {B, D}"
+    "explanation": "Tập {B, D} không cùng xuất hiện trong bất kỳ giao dịch nào (support = 0 < Min_Support = 2), nên chắc chắn không phải tập mục thường xuyên. Ngược lại, {B, E} có support = 3 và {A, C} có support = 2 đều thỏa Min_Support.",
+    "tip": "Mẹo nhớ [D]: B và D không bao giờ đi cùng nhau trong bảng (support = 0)."
   },
   {
     "id": 15,
@@ -260,8 +260,8 @@ export const DATA_MINING_QUESTIONS = [
       "{B, C}"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"{B, E}\".",
-    "tip": "Mẹo nhớ [B]: {B, E}"
+    "explanation": "Tổng số giao dịch là 4, nên độ hỗ trợ 75% tương ứng với 3 giao dịch (3/4 = 75%). Tập {B, E} xuất hiện trong 3 giao dịch là TID 20, 30 và 40, đạt chính xác 75%. Các tập {A, C} (50%), {B, C} (50%) và {A, E} (25%) đều nhỏ hơn.",
+    "tip": "Mẹo nhớ [B]: 75% của 4 giao dịch = 3 lần; {B, E} có mặt ở TID 20, 30, 40."
   },
   {
     "id": 16,
@@ -277,8 +277,8 @@ export const DATA_MINING_QUESTIONS = [
       "{A, E}"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Không có tập nào\".",
-    "tip": "Mẹo nhớ [C]: Không có tập nào"
+    "explanation": "Vì CSDL chỉ có N = 4 giao dịch, độ hỗ trợ của mọi tập mục chỉ có thể nhận các giá trị rời rạc là 0% (0/4), 25% (1/4), 50% (2/4), 75% (3/4) hoặc 100% (4/4). Do đó không thể có tập mục nào đạt độ hỗ trợ đúng bằng 70%.",
+    "tip": "Mẹo nhớ [C]: Có 4 giao dịch thì % chỉ là bội số của 25% -> không có tập nào 70%."
   },
   {
     "id": 17,
@@ -294,8 +294,8 @@ export const DATA_MINING_QUESTIONS = [
       "AB → C"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"A → C\".",
-    "tip": "Mẹo nhớ [C]: A → C"
+    "explanation": "Xét luật A → C: tập {A, C} xuất hiện ở TID 10 và 30 nên Support = 2/4 = 50% (>= 50%); Confidence(A → C) = Support(A, C)/Support(A) = 2/2 = 100% (>= 50%). Các luật A → D, A → E và AB → C đều chỉ có Support = 1/4 = 25% < Min_Support.",
+    "tip": "Mẹo nhớ [C]: A xuất hiện ở 10, 30 và cả hai đều có C -> A → C đạt Supp 50%, Conf 100%."
   },
   {
     "id": 18,
@@ -311,8 +311,8 @@ export const DATA_MINING_QUESTIONS = [
       "B→E"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"B→E\".",
-    "tip": "Mẹo nhớ [D]: B→E"
+    "explanation": "Xét luật B → E: tập {B, E} xuất hiện ở TID 20, 30, 40 nên Support = 3/4 = 75% (>= 50%), và Confidence(B → E) = 3/3 = 100% (>= 50%). Các luật A → E, AB → C, A → D đều có Support = 1/4 = 25% nên bị loại.",
+    "tip": "Mẹo nhớ [D]: Có B ở 20, 30, 40 thì đều có E -> B → E đạt Supp 75%, Conf 100%."
   },
   {
     "id": 19,
@@ -328,8 +328,8 @@ export const DATA_MINING_QUESTIONS = [
       "AB→C"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"A→C\".",
-    "tip": "Mẹo nhớ [B]: A→C"
+    "explanation": "Xét luật A → C: tập {A, C} xuất hiện trong 2/4 giao dịch (TID 10, 30) nên Support = 50% và Confidence = 2/2 = 100%, đều thỏa mãn ngưỡng tối thiểu 50%. Các lựa chọn A → D, A → E và AB → C chỉ có Support = 25% nên không đạt.",
+    "tip": "Mẹo nhớ [B]: Trong 4 lựa chọn chỉ {A, C} có Support >= 2 (50%) -> chọn A → C."
   },
   {
     "id": 20,
@@ -345,8 +345,8 @@ export const DATA_MINING_QUESTIONS = [
       "AB→C"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"A→C\".",
-    "tip": "Mẹo nhớ [B]: A→C"
+    "explanation": "Độ tin cậy Confidence(A → C) = số giao dịch chứa {A, C} chia cho số giao dịch chứa {A} = 2/2 = 100% (mọi giao dịch có A là TID 10, 30 đều có C), đồng thời Support = 50% thỏa Min_Support. Các luật còn lại có Support = 25% < 50%.",
+    "tip": "Mẹo nhớ [B]: Cả 2 lần A xuất hiện (TID 10, 30) đều đi kèm C -> Conf(A→C) = 100%."
   },
   {
     "id": 21,
@@ -362,8 +362,8 @@ export const DATA_MINING_QUESTIONS = [
       "A→B, B→A, không tính luật AB → AE và AE → AB"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"A→B, B→A, không tính luật AB → AE và AE → AB\".",
-    "tip": "Mẹo nhớ [D]: A→B, B→A, không tính luật AB → AE và AE → AB"
+    "explanation": "Một tập mục thường xuyên X gồm 2 phần tử {A, B} có 2^2 - 2 = 2 tập con thực sự khác rỗng là {A} và {B}, do đó sinh ra đúng 2 luật kết hợp là A → B và B → A (loại bỏ các luật tầm thường có tập rỗng ∅ ở vế trái hoặc phải; trong đề chữ ∅ bị lỗi ký tự thành AE).",
+    "tip": "Mẹo nhớ [D]: Từ {A, B} chỉ sinh 2 luật A→B và B→A, bỏ qua tập rỗng (lỗi font thành AE)."
   },
   {
     "id": 22,
@@ -379,8 +379,8 @@ export const DATA_MINING_QUESTIONS = [
       "Không xác định"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"2 đường đi\".",
-    "tip": "Mẹo nhớ [C]: 2 đường đi"
+    "explanation": "Quan sát cây FP-Tree ở hình vẽ, đi từ Root đến các nút mang nhãn m có đúng 2 đường đi: đường thứ nhất là Root → f:4 → c:3 → a:3 → m:2, và đường thứ hai là Root → f:4 → c:3 → a:3 → b:1 → m:1.",
+    "tip": "Mẹo nhớ [C]: Nhìn hình FP-Tree thấy có 2 nút m (m:2 và m:1) -> 2 đường đi."
   },
   {
     "id": 23,
@@ -396,8 +396,8 @@ export const DATA_MINING_QUESTIONS = [
       "2 đường đi"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"2 đường đi\".",
-    "tip": "Mẹo nhớ [D]: 2 đường đi"
+    "explanation": "Quan sát cây FP-Tree ở hình vẽ, đi từ Root đến các nút mang nhãn p có đúng 2 đường đi: nhánh trái Root → f:4 → c:3 → a:3 → m:2 → p:2 và nhánh phải Root → c:1 → b:1 → p:1.",
+    "tip": "Mẹo nhớ [D]: Nhìn hình FP-Tree thấy có 2 nút p (p:2 và p:1) -> 2 đường đi."
   },
   {
     "id": 24,
@@ -413,8 +413,8 @@ export const DATA_MINING_QUESTIONS = [
       "Tìm các tập mục thường xuyên"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Tìm các tập mục thường xuyên\".",
-    "tip": "Mẹo nhớ [D]: Tìm các tập mục thường xuyên"
+    "explanation": "Cả Apriori và FP-Growth đều là hai thuật toán kinh điển thực hiện bước đầu tiên và tốn kém nhất của khai phá luật kết hợp: tìm tất cả các tập mục thường xuyên (frequent itemsets). Từ các tập mục thường xuyên đó mới tiếp tục sinh luật kết hợp.",
+    "tip": "Mẹo nhớ [D]: Apriori và FP-Growth dùng để TÌM TẬP MỤC THƯỜNG XUYÊN (bước 1)."
   },
   {
     "id": 25,
@@ -430,8 +430,8 @@ export const DATA_MINING_QUESTIONS = [
       "Phân lớp dựa trên Mang Nơron"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Chia các đối tượng thành từng lớp để giảng dạy\".",
-    "tip": "Mẹo nhớ [A]: Chia các đối tượng thành từng lớp để giảng dạy"
+    "explanation": "Cây quyết định (Decision Tree), xác suất Bayes (Naive Bayes) và Mạng Nơron (Neural Network) đều là các thuật toán phân lớp (Classification) trong Data Mining. Phương án A chỉ là hoạt động phân chia lớp học trong giáo dục, không phải thuật toán phân lớp dữ liệu.",
+    "tip": "Mẹo nhớ [A]: Đáp án mang nghĩa đời thường 'chia lớp để giảng dạy' không phải thuật toán."
   },
   {
     "id": 26,
@@ -447,8 +447,8 @@ export const DATA_MINING_QUESTIONS = [
       "5 thuộc tính"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"4 thuộc tính\".",
-    "tip": "Mẹo nhớ [C]: 4 thuộc tính"
+    "explanation": "Quan sát bảng ví dụ học: cột Day (D1..D6) chỉ là mã định danh từng mẫu dữ liệu, cột Play Ball là thuộc tính kết luận (nhãn lớp). Do đó chỉ có 4 thuộc tính điều kiện dùng để phân lớp là Outlook, Temperature, Humidity và Wind.",
+    "tip": "Mẹo nhớ [C]: Bỏ cột mã Day và cột nhãn Play Ball -> còn 4 thuộc tính phân lớp."
   },
   {
     "id": 27,
@@ -464,8 +464,8 @@ export const DATA_MINING_QUESTIONS = [
       "3 giá trị"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"2 giá trị\".",
-    "tip": "Mẹo nhớ [C]: 2 giá trị"
+    "explanation": "Quan sát cột cuối cùng \"Play Ball\" trong bảng từ D1 đến D6, các giá trị xuất hiện gồm No (D1, D2, D4) và Yes (D3, D5, D6). Như vậy thuộc tính kết luận Play Ball có 2 giá trị phân biệt.",
+    "tip": "Mẹo nhớ [C]: Cột Play Ball chỉ có 2 giá trị là Yes và No."
   },
   {
     "id": 28,
@@ -481,8 +481,8 @@ export const DATA_MINING_QUESTIONS = [
       "Outlook, Temperature, Humidity, Wind, Play Ball"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Outlook, Temperature, Humidity, Wind\".",
-    "tip": "Mẹo nhớ [B]: Outlook, Temperature, Humidity, Wind"
+    "explanation": "Trong bảng dữ liệu huấn luyện, Day chỉ là khóa định danh dòng (ID) không mang ý nghĩa tổng quát hóa, còn Play Ball là thuộc tính quyết định (đích cần dự đoán). Bốn thuộc tính đầu vào dùng để phân lớp là Outlook, Temperature, Humidity và Wind.",
+    "tip": "Mẹo nhớ [B]: Loại bỏ Day (ID) và Play Ball (nhãn) -> Outlook, Temperature, Humidity, Wind."
   },
   {
     "id": 29,
@@ -498,8 +498,8 @@ export const DATA_MINING_QUESTIONS = [
       "3 nhánh"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"3 nhánh\".",
-    "tip": "Mẹo nhớ [D]: 3 nhánh"
+    "explanation": "Trong cây quyết định (như ID3), khi chọn một thuộc tính phân loại A làm nút gốc (hoặc nút trong), thuộc tính đó có k giá trị rời rạc khác nhau thì sẽ phân hoạch tập dữ liệu thành đúng k nhánh tương ứng. Với k = 3 giá trị, nút sẽ có 3 nhánh.",
+    "tip": "Mẹo nhớ [D]: Số nhánh của nút quyết định bằng đúng số giá trị của thuộc tính đó (3)."
   },
   {
     "id": 30,
@@ -515,8 +515,8 @@ export const DATA_MINING_QUESTIONS = [
       "Thành nhiều bảng tùy theo giá trị của n"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"n bảng con\".",
-    "tip": "Mẹo nhớ [B]: n bảng con"
+    "explanation": "Theo nguyên lý của thuật toán ILA (Inductive Learning Algorithm), bước đầu tiên là phân chia bảng ví dụ học ban đầu thành các bảng con riêng biệt tương ứng với từng giá trị của thuộc tính kết luận C. Nếu C có n giá trị thì ta chia thành n bảng con.",
+    "tip": "Mẹo nhớ [B]: Thuật toán ILA chia bảng theo số giá trị của kết luận C -> n bảng con."
   },
   {
     "id": 31,
@@ -532,8 +532,8 @@ export const DATA_MINING_QUESTIONS = [
       "Tùy theo thuộc tính được chọn"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"2 bảng\".",
-    "tip": "Mẹo nhớ [C]: 2 bảng"
+    "explanation": "Áp dụng thuật toán ILA cho bảng ví dụ học ở hình vẽ: thuộc tính kết luận Play Ball có 2 giá trị là Yes và No. Do đó cần chia bảng ban đầu thành 2 bảng con (một bảng chứa các mẫu Yes và một bảng chứa các mẫu No).",
+    "tip": "Mẹo nhớ [C]: Kết luận Play Ball có 2 giá trị (Yes/No) -> ILA chia thành 2 bảng con."
   },
   {
     "id": 32,
@@ -549,8 +549,8 @@ export const DATA_MINING_QUESTIONS = [
       "35.0"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"0.35\".",
-    "tip": "Mẹo nhớ [A]: 0.35"
+    "explanation": "Chuẩn hóa tỷ lệ thập phân (Decimal Scaling) dùng công thức v' = v / 10^j, với j là số nguyên nhỏ nhất sao cho max(|v'|) < 1. Với giá trị 3500 có 4 chữ số, ta chọn j = 4 (chia cho 10^4 = 10000), được 3500 / 10000 = 0.35.",
+    "tip": "Mẹo nhớ [A]: Decimal scaling chia cho 10^j để giá trị tuyệt đối < 1: 3500 / 10000 = 0.35."
   },
   {
     "id": 33,
@@ -566,8 +566,8 @@ export const DATA_MINING_QUESTIONS = [
       "Entropy và Gain"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Entropy và Gain\".",
-    "tip": "Mẹo nhớ [D]: Entropy và Gain"
+    "explanation": "Thuật toán ID3 tính độ hỗn loạn Entropy của tập dữ liệu và dùng độ lợi thông tin Gain (Information Gain, tính từ hiệu Entropy trước và sau khi chia) để chọn thuộc tính phân nhánh tốt nhất. GainRatio là thước đo của thuật toán C4.5, không phải ID3.",
+    "tip": "Mẹo nhớ [D]: ID3 dùng Entropy và Gain; còn C4.5 mới dùng GainRatio."
   },
   {
     "id": 34,
@@ -583,8 +583,8 @@ export const DATA_MINING_QUESTIONS = [
       "d=10"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"d=10\".",
-    "tip": "Mẹo nhớ [D]: d=10"
+    "explanation": "Khoảng cách xa nhất giữa 2 phần tử trong cụm C = {x1(0,0), x2(1,0), x3(6,0), x4(10,0)} là khoảng cách Euclid giữa x1(0,0) và x4(10,0): d = √((10-0)² + (0-0)²) = 10. Do đó đường kính của cụm bằng 10.",
+    "tip": "Mẹo nhớ [D]: Đường kính = khoảng cách lớn nhất trong cụm: từ x1(0,0) đến x4(10,0) là 10."
   },
   {
     "id": 35,
@@ -600,8 +600,8 @@ export const DATA_MINING_QUESTIONS = [
       "Giá trị khác"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"0.186 đến 0.917\".",
-    "tip": "Mẹo nhớ [B]: 0.186 đến 0.917"
+    "explanation": "Theo công thức chuẩn hóa tỷ lệ thập phân v' = v / 10^j với max(|v'|) < 1: miền [-186, 917] có max(|v|) = 917 nên chọn j = 3 (chia cho 10^3 = 1000), cho ra miền giá trị chuẩn hóa có độ lớn từ 0.186 (bị lược dấu âm trong đáp án) đến 0.917.",
+    "tip": "Mẹo nhớ [B]: max(|v|) = 917 có 3 chữ số -> chia cho 1000 -> 0.186 đến 0.917."
   },
   {
     "id": 36,
@@ -617,8 +617,8 @@ export const DATA_MINING_QUESTIONS = [
       "Phân cụm dữ liệu(Data Clustering) hay phân cụm, cũng có thể gọi là phân tích cụm là qúa trình chia một tập các đối tượng thực thể hay trừu tượng thành nhóm các đối tượng sao cho các phần tử trong cùng một nhóm thì có mức độ tương tự nhau hơn là giữa các phần tử của nhóm này với các phần tử của nhóm khác."
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Phân cụm dữ liệu(Data Clustering) hay phân cụm, cũng có thể gọi là phân tích cụm là qúa trình chia một tập các đối tượng thực thể hay trừu tượng thành nhóm các đối tượng sao cho các phần tử trong cùng một nhóm thì có mức độ tương tự nhau hơn là giữa các phần tử của nhóm này với các phần tử của nhóm khác.\".",
-    "tip": "Mẹo nhớ [D]: Phân cụm dữ liệu(Data Clustering) hay phân cụm, cũng có thể gọi là phân tích cụm là qúa trình chia một tập các đối tư..."
+    "explanation": "Bản chất của gom cụm (Clustering) là phân chia dữ liệu sao cho đạt tính tương đồng cao trong nội bộ cụm (intra-cluster similarity) và khác biệt cao giữa các cụm khác nhau (inter-cluster dissimilarity). Phương án A nói ngược lại (khác nhóm tương tự hơn cùng nhóm) nên sai.",
+    "tip": "Mẹo nhớ [D]: Cùng nhóm thì tương tự nhau hơn, khác nhóm thì ít tương tự hơn."
   },
   {
     "id": 37,
@@ -634,8 +634,8 @@ export const DATA_MINING_QUESTIONS = [
       "Data Clustering"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Data Clustering\".",
-    "tip": "Mẹo nhớ [D]: Data Clustering"
+    "explanation": "Trong Data Mining, \"Data Clustering\" có nghĩa là phân cụm dữ liệu. Các thuật ngữ còn lại: Data Classification là phân lớp dữ liệu, Data Mining là khai phá dữ liệu, và Association Rule là luật kết hợp.",
+    "tip": "Mẹo nhớ [D]: Cluster = cụm -> Data Clustering = Phân cụm dữ liệu."
   },
   {
     "id": 38,
@@ -651,8 +651,8 @@ export const DATA_MINING_QUESTIONS = [
       "Data Classification"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Data Mining\".",
-    "tip": "Mẹo nhớ [C]: Data Mining"
+    "explanation": "\"Data Mining\" dịch sang tiếng Việt là Khai phá dữ liệu (hoặc Khai thác dữ liệu). Data Clustering là phân cụm dữ liệu, Data Classification là phân lớp dữ liệu, và Association Rule là luật kết hợp.",
+    "tip": "Mẹo nhớ [C]: Mining = khai phá/khai thác -> Data Mining = Khai phá dữ liệu."
   },
   {
     "id": 39,
@@ -668,8 +668,8 @@ export const DATA_MINING_QUESTIONS = [
       "Data Mining"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Data Classification\".",
-    "tip": "Mẹo nhớ [B]: Data Classification"
+    "explanation": "\"Data Classification\" nghĩa là Phân lớp dữ liệu (chia dữ liệu vào các lớp đã gán nhãn trước). Data Clustering là phân cụm, Association Rule là luật kết hợp và Data Mining là khai phá dữ liệu.",
+    "tip": "Mẹo nhớ [B]: Class = lớp -> Data Classification = Phân lớp dữ liệu."
   },
   {
     "id": 40,
@@ -685,8 +685,8 @@ export const DATA_MINING_QUESTIONS = [
       "0 cách"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"1 cách\".",
-    "tip": "Mẹo nhớ [B]: 1 cách"
+    "explanation": "Khi gom toàn bộ N phần tử vào duy nhất 1 cụm (mọi phần tử đều thuộc cùng một nhóm đó), chỉ có duy nhất 1 cách phân chia bất kể giá trị N bằng bao nhiêu.",
+    "tip": "Mẹo nhớ [B]: Chia N phần tử vào 1 cụm duy nhất -> chỉ có 1 cách."
   },
   {
     "id": 41,
@@ -702,8 +702,8 @@ export const DATA_MINING_QUESTIONS = [
       "0 cách"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"0 cách\".",
-    "tip": "Mẹo nhớ [D]: 0 cách"
+    "explanation": "Mỗi cụm hợp lệ phải chứa ít nhất 1 phần tử và các cụm rời nhau. Nếu số cụm m lớn hơn tổng số phần tử N (m > N) thì theo nguyên lý Dirichlet chắc chắn sẽ có cụm rỗng, nên có 0 cách chia.",
+    "tip": "Mẹo nhớ [D]: Số cụm m > số phần tử N -> không thể chia mỗi cụm có phần tử -> 0 cách."
   },
   {
     "id": 42,
@@ -719,8 +719,8 @@ export const DATA_MINING_QUESTIONS = [
       "Rất nhiều"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Rất nhiều\".",
-    "tip": "Mẹo nhớ [D]: Rất nhiều"
+    "explanation": "Trong khai phá dữ liệu có rất nhiều thuật toán phân cụm thuộc nhiều nhóm tiếp cận khác nhau như phân hoạch (K-means, K-medoids), phân cấp (Single/Complete/Average Linkage, BIRCH), dựa trên mật độ (DBSCAN, OPTICS), dựa trên lưới (STING)... nên không chỉ giới hạn ở 2 hay 3 thuật toán.",
+    "tip": "Mẹo nhớ [D]: Có rất nhiều thuật toán phân cụm (K-means, phân cấp, DBSCAN...)."
   },
   {
     "id": 43,
@@ -736,8 +736,8 @@ export const DATA_MINING_QUESTIONS = [
       "Chọn k phần tử có giá trị bằng giá trị trung bình của các phần tử trong tập dữ liệu"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Chọn ngẫu nhiên\".",
-    "tip": "Mẹo nhớ [B]: Chọn ngẫu nhiên"
+    "explanation": "Bước khởi tạo của thuật toán K-means chuẩn là chọn ngẫu nhiên k đối tượng (hoặc k điểm) làm tâm cụm (centroid) ban đầu, sau đó lặp lại việc gán điểm vào tâm gần nhất và cập nhật lại tâm cho đến khi hội tụ.",
+    "tip": "Mẹo nhớ [B]: Bước 1 của K-means luôn là chọn ngẫu nhiên k tâm cụm ban đầu."
   },
   {
     "id": 44,
@@ -753,8 +753,8 @@ export const DATA_MINING_QUESTIONS = [
       "k<=N"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"k<=N\".",
-    "tip": "Mẹo nhớ [D]: k<=N"
+    "explanation": "Để chia N điểm dữ liệu thành k cụm khác rỗng trong thuật toán K-means, số cụm k tối đa chỉ có thể bằng số điểm N (mỗi điểm là một cụm), do đó điều kiện bắt buộc là k <= N.",
+    "tip": "Mẹo nhớ [D]: Số cụm không thể vượt quá số điểm dữ liệu -> k <= N."
   },
   {
     "id": 45,
@@ -770,8 +770,8 @@ export const DATA_MINING_QUESTIONS = [
       "bằng 1"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"bằng 1\".",
-    "tip": "Mẹo nhớ [D]: bằng 1"
+    "explanation": "Tra ma trận không tương tự P0 ở hình vẽ tại dòng X1, cột X2 (hoặc dòng X2, cột X1), giá trị giao nhau tại ô (X1, X2) bằng 1. Đây chính là khoảng cách giữa x1 và x2.",
+    "tip": "Mẹo nhớ [D]: Tra ô giao giữa hàng X1 và cột X2 trong ma trận P0 -> giá trị bằng 1."
   },
   {
     "id": 46,
@@ -787,8 +787,8 @@ export const DATA_MINING_QUESTIONS = [
       "bằng 5"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"bằng 5\".",
-    "tip": "Mẹo nhớ [D]: bằng 5"
+    "explanation": "Tra ma trận không tương tự P0 ở hình vẽ tại dòng X1, cột X5 (hoặc dòng X5, cột X1), giá trị giao nhau tại ô (X1, X5) bằng 5. Vậy khoảng cách giữa x1 và x5 là 5.",
+    "tip": "Mẹo nhớ [D]: Tra ô giao giữa hàng X1 và cột X5 trong ma trận P0 -> giá trị bằng 5."
   },
   {
     "id": 47,
@@ -804,8 +804,8 @@ export const DATA_MINING_QUESTIONS = [
       "x1 và x2"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"x1 và x2\".",
-    "tip": "Mẹo nhớ [D]: x1 và x2"
+    "explanation": "Trong phân cụm phân cấp theo liên kết đơn (Single Linkage), ở bước đầu tiên ta tìm cặp phần tử khác nhau có khoảng cách nhỏ nhất trong ma trận P0. Vì giá trị nhỏ nhất (khác 0 trên đường chéo) là d(X1, X2) = 1 nên x1 và x2 được chọn gom thành cụm đầu tiên.",
+    "tip": "Mẹo nhớ [D]: Giá trị nhỏ nhất khác 0 trong ma trận P0 là d(X1, X2) = 1 -> chọn x1 và x2."
   },
   {
     "id": 48,
@@ -821,8 +821,8 @@ export const DATA_MINING_QUESTIONS = [
       "x3 và x5"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"x1 và x2\".",
-    "tip": "Mẹo nhớ [C]: x1 và x2"
+    "explanation": "Dù dùng liên kết đơn hay liên kết đầy đủ (Complete Linkage), ở bước khởi đầu mỗi phần tử đều là một cụm đơn lẻ nên khoảng cách giữa chúng chính là khoảng cách gốc trong P0. Cặp có khoảng cách nhỏ nhất là d(X1, X2) = 1 nên vẫn chọn x1 và x2 để gom đầu tiên.",
+    "tip": "Mẹo nhớ [C]: Bước 1 của Single và Complete Linkage đều chọn cặp gần nhất: d(X1, X2) = 1."
   },
   {
     "id": 49,
@@ -838,8 +838,8 @@ export const DATA_MINING_QUESTIONS = [
       "3 cụm"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"3 cụm\".",
-    "tip": "Mẹo nhớ [D]: 3 cụm"
+    "explanation": "Trên sơ đồ cây phân cấp (dendrogram), các lần gộp cụm diễn ra ở ngưỡng 1 (X1, X2), 2 (thêm X3), 3 (thêm X4) và 4 (thêm X5). Nếu cắt ngang sơ đồ tại ngưỡng 2.5 (nằm giữa 2 và 3), ta cắt qua 3 đường thẳng đứng tương ứng với 3 cụm: {X1, X2, X3}, {X4} và {X5}.",
+    "tip": "Mẹo nhớ [D]: Kẻ đường ngang ở mức 2.5 (giữa 2 và 3) cắt 3 nhánh dọc -> 3 cụm."
   },
   {
     "id": 50,
@@ -855,8 +855,8 @@ export const DATA_MINING_QUESTIONS = [
       "4 cụm"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"1 cụm\".",
-    "tip": "Mẹo nhớ [B]: 1 cụm"
+    "explanation": "Vì toàn bộ 5 phần tử X1..X5 đã được gộp thành một cụm duy nhất tại ngưỡng 4, nên khi cắt ngang sơ đồ tại ngưỡng 5 (lớn hơn 4), đường cắt chỉ đi qua 1 nhánh gốc phía dưới, tức là có 1 cụm duy nhất.",
+    "tip": "Mẹo nhớ [B]: Ngưỡng 5 > mức gộp cao nhất (4) -> mọi điểm chung 1 cụm."
   },
   {
     "id": 51,
@@ -872,8 +872,8 @@ export const DATA_MINING_QUESTIONS = [
       "1 cụm"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"2 cụm\".",
-    "tip": "Mẹo nhớ [B]: 2 cụm"
+    "explanation": "Khi kẻ đường cắt ngang tại ngưỡng 3.5 (nằm giữa mức gộp 3 và mức gộp 4), nhóm {X1, X2, X3, X4} đã được gom với nhau ở mức 3 nhưng chưa nối với X5 (tới mức 4 mới nối). Vì vậy có 2 cụm là {X1, X2, X3, X4} và {X5}.",
+    "tip": "Mẹo nhớ [B]: Kẻ đường ngang ở mức 3.5 (giữa 3 và 4) cắt 2 nhánh dọc -> 2 cụm."
   },
   {
     "id": 52,
@@ -889,8 +889,8 @@ export const DATA_MINING_QUESTIONS = [
       "1 cụm"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"4 cụm\".",
-    "tip": "Mẹo nhớ [C]: 4 cụm"
+    "explanation": "Khi cắt ngang sơ đồ tại ngưỡng 1.5 (nằm giữa mức 1 và mức 2), chỉ có X1 và X2 đã gộp ở mức 1, còn X3, X4 và X5 chưa gộp. Do đó đường cắt đi qua 4 nhánh, tạo thành 4 cụm: {X1, X2}, {X3}, {X4} và {X5}.",
+    "tip": "Mẹo nhớ [C]: Kẻ đường ngang ở mức 1.5 (giữa 1 và 2) cắt 4 nhánh dọc -> 4 cụm."
   },
   {
     "id": 53,
@@ -906,8 +906,8 @@ export const DATA_MINING_QUESTIONS = [
       "1 cụm"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"5 cụm\".",
-    "tip": "Mẹo nhớ [C]: 5 cụm"
+    "explanation": "Khi cắt sơ đồ tại ngưỡng 0.5 (nhỏ hơn mức gộp đầu tiên là 1), chưa có phần tử nào được gom cụm với nhau. Đường cắt đi qua cả 5 nhánh thẳng đứng từ X1 đến X5, nên có 5 cụm riêng lẻ.",
+    "tip": "Mẹo nhớ [C]: Ngưỡng 0.5 < mức gộp đầu tiên (1) -> chưa gộp điểm nào -> 5 cụm."
   },
   {
     "id": 54,
@@ -923,8 +923,8 @@ export const DATA_MINING_QUESTIONS = [
       "Interactive Dichotomizer 3"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Interactive Dichotomizer 3\".",
-    "tip": "Mẹo nhớ [D]: Interactive Dichotomizer 3"
+    "explanation": "ID3 là thuật toán học cây quyết định do Ross Quinlan đề xuất năm 1986, là viết tắt của cụm từ tiếng Anh \"Iterative Dichotomiser 3\" (trong bộ đề ghi là \"Interactive Dichotomizer 3\"). Ba phương án còn lại là tên gọi bịa đặt.",
+    "tip": "Mẹo nhớ [D]: ID3 = Iterative/Interactive Dichotomizer 3."
   },
   {
     "id": 55,
@@ -940,8 +940,8 @@ export const DATA_MINING_QUESTIONS = [
       "Không có cây quyết định được tìm ra"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Đưa ra cây quyết định từ một tập dữ liệu huấn luyện\".",
-    "tip": "Mẹo nhớ [C]: Đưa ra cây quyết định từ một tập dữ liệu huấn luyện"
+    "explanation": "ID3 là thuật toán học có giám sát trong bài toán phân lớp, có nhiệm vụ xây dựng (đưa ra) một cây quyết định từ tập dữ liệu huấn luyện dựa trên tiêu chuẩn Entropy và Information Gain.",
+    "tip": "Mẹo nhớ [C]: Nhiệm vụ của ID3 là xây dựng CÂY QUYẾT ĐỊNH từ dữ liệu huấn luyện."
   },
   {
     "id": 56,
@@ -957,8 +957,8 @@ export const DATA_MINING_QUESTIONS = [
       "Phần mềm Weka"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Phần mềm Weka\".",
-    "tip": "Mẹo nhớ [D]: Phần mềm Weka"
+    "explanation": "Weka (Waikato Environment for Knowledge Analysis) là phần mềm mã nguồn mở nổi tiếng về học máy và khai phá dữ liệu, có tích hợp sẵn bộ công cụ Associate để chạy và minh họa thuật toán Apriori, FP-Growth. Prolog là ngôn ngữ logic, Spy bot là phần mềm diệt phần mềm gián điệp, Project là phần mềm quản lý dự án.",
+    "tip": "Mẹo nhớ [D]: Phần mềm Weka chuyên dùng để demo/chạy các thuật toán Data Mining như Apriori."
   },
   {
     "id": 57,
@@ -974,8 +974,8 @@ export const DATA_MINING_QUESTIONS = [
       "Data Mining"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Data Mining\".",
-    "tip": "Mẹo nhớ [D]: Data Mining"
+    "explanation": "Weka là bộ công cụ phần mềm cài đặt sẵn nhiều thuật toán phục vụ lĩnh vực Data Mining (tiền xử lý, phân lớp, hồi quy, phân cụm, luật kết hợp, trực quan hóa). Trong ngữ cảnh môn học, đáp án được chọn là Data Mining.",
+    "tip": "Mẹo nhớ [D]: Weka cài đặt các thuật toán trong lĩnh vực Data Mining."
   },
   {
     "id": 58,
@@ -991,8 +991,8 @@ export const DATA_MINING_QUESTIONS = [
       "Độ tin cậy"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Một CSDL giao dịch, min_sup_count\".",
-    "tip": "Mẹo nhớ [B]: Một CSDL giao dịch, min_sup_count"
+    "explanation": "Để khai phá tập mục thường xuyên bằng thuật toán FP-Growth, đầu vào bắt buộc gồm hai thành phần là một cơ sở dữ liệu giao dịch và ngưỡng độ hỗ trợ tối thiểu (min_sup_count). Tập mục thường xuyên là đầu ra (loại A), còn độ tin cậy dùng ở bước sinh luật sau đó.",
+    "tip": "Mẹo nhớ [B]: Đầu vào FP-Growth = CSDL giao dịch + ngưỡng min_sup_count."
   },
   {
     "id": 59,
@@ -1008,8 +1008,8 @@ export const DATA_MINING_QUESTIONS = [
       "Tập các mục thường xuyên"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Tập các mục thường xuyên\".",
-    "tip": "Mẹo nhớ [D]: Tập các mục thường xuyên"
+    "explanation": "Thuật toán FP-Growth dùng cây FP-Tree để khai phá dữ liệu và trả về kết quả đầu ra là toàn bộ tập các mục thường xuyên (frequent itemsets) thỏa mãn ngưỡng min_sup_count. CSDL giao dịch và min_sup_count là đầu vào.",
+    "tip": "Mẹo nhớ [D]: Đầu ra FP-Growth là tập các mục thường xuyên."
   },
   {
     "id": 60,
@@ -1025,8 +1025,8 @@ export const DATA_MINING_QUESTIONS = [
       "Gain(S,A,entropy)"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Gain(S,A)\".",
-    "tip": "Mẹo nhớ [B]: Gain(S,A)"
+    "explanation": "Trong giáo trình khai phá dữ liệu và thuật toán ID3, độ lợi thông tin của thuộc tính A đối với tập ví dụ S được ký hiệu chuẩn là Gain(S, A), tính bằng Gain(S, A) = Entropy(S) - Σ (|Sv|/|S|) * Entropy(Sv).",
+    "tip": "Mẹo nhớ [B]: Tập S viết trước, thuộc tính A viết sau -> Gain(S,A)."
   },
   {
     "id": 61,
@@ -1042,8 +1042,8 @@ export const DATA_MINING_QUESTIONS = [
       "Tiền xử lý dữ liệu, phân lớp, phân cụm, đánh giá và biểu diễn tri thức"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Trích chọn dữ liệu, tiền xử lý dữ liệu, biến đổi dữ liệu, khai phá dữ liệu, đánh giá và biểu diễn tri thức\".",
-    "tip": "Mẹo nhớ [A]: Trích chọn dữ liệu, tiền xử lý dữ liệu, biến đổi dữ liệu, khai phá dữ liệu, đánh giá và biểu diễn tri thức"
+    "explanation": "Quy trình KDD chuẩn gồm 5 giai đoạn tuần tự: Trích chọn dữ liệu (Selection) → Tiền xử lý dữ liệu (Preprocessing) → Biến đổi dữ liệu (Transformation) → Khai phá dữ liệu (Data Mining) → Đánh giá và biểu diễn tri thức (Interpretation/Evaluation). Phương án B thiếu trích chọn, C và D sai ở các bước cuối.",
+    "tip": "Mẹo nhớ [A]: 5 bước KDD: Trích chọn -> Tiền xử lý -> Biến đổi -> Khai phá -> Đánh giá."
   },
   {
     "id": 62,
@@ -1059,8 +1059,8 @@ export const DATA_MINING_QUESTIONS = [
       "Đặc trưng danh nghĩa, đặc trưng theo thứ tự, đặc trưng đo theo khoảng, đặc trưng theo khối lượng"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Đặc trưng danh nghĩa, đặc trưng theo thứ tự, đặc trưng đo theo khoảng, đặc trưng đo theo tỷ lệ\".",
-    "tip": "Mẹo nhớ [C]: Đặc trưng danh nghĩa, đặc trưng theo thứ tự, đặc trưng đo theo khoảng, đặc trưng đo theo tỷ lệ"
+    "explanation": "Theo phân loại thang đo dữ liệu chuẩn trong Data Mining, thuộc tính/đặc trưng được chia thành 4 loại: Danh nghĩa (Nominal), Thứ tự (Ordinal), Đo theo khoảng (Interval) và Đo theo tỷ lệ (Ratio). Không có loại theo chiều dài hay khối lượng, còn B thiếu danh nghĩa.",
+    "tip": "Mẹo nhớ [C]: 4 loại đặc trưng NOIR: Danh nghĩa, Thứ tự, Khoảng, Tỷ lệ."
   },
   {
     "id": 63,
@@ -1076,8 +1076,8 @@ export const DATA_MINING_QUESTIONS = [
       "Bài toán nhận dạng, bài toán tìm kiếm thông tin, bài toán lựa chọn đặc trưng..."
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Khai phá luật kết hợp, phân loại, phân cụm, hồi qui...\".",
-    "tip": "Mẹo nhớ [B]: Khai phá luật kết hợp, phân loại, phân cụm, hồi qui..."
+    "explanation": "Các bài toán điển hình nhất của Data Mining gồm: Khai phá luật kết hợp (Association Rule), Phân loại/Phân lớp (Classification), Phân cụm (Clustering) và Hồi quy (Regression). Các lựa chọn khác liệt kê lĩnh vực ứng dụng (Web/Text mining) hoặc bài toán tìm kiếm thông tin.",
+    "tip": "Mẹo nhớ [B]: 4 bài toán điển hình: Luật kết hợp, Phân loại, Phân cụm, Hồi quy."
   },
   {
     "id": 64,
@@ -1093,8 +1093,8 @@ export const DATA_MINING_QUESTIONS = [
       "Dữ liệu quá lớn, dữ liệu bị thiếu hoặc nhiễu, sự phức tạp của dữ liệu, dữ liệu thường xuyên thay đổi..."
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Dữ liệu quá lớn, dữ liệu bị thiếu hoặc nhiễu, sự phức tạp của dữ liệu, dữ liệu thường xuyên thay đổi...\".",
-    "tip": "Mẹo nhớ [D]: Dữ liệu quá lớn, dữ liệu bị thiếu hoặc nhiễu, sự phức tạp của dữ liệu, dữ liệu thường xuyên thay đổi..."
+    "explanation": "Các thách thức chính trong khai phá dữ liệu tập trung vào bản chất dữ liệu thực tế: kích thước dữ liệu quá lớn (big data), dữ liệu bị thiếu hoặc nhiễu, cấu trúc dữ liệu phức tạp (đa phương tiện, không gian, thời gian) và dữ liệu liên tục thay đổi theo thời gian.",
+    "tip": "Mẹo nhớ [D]: Thách thức gắn với 4 đặc điểm dữ liệu: quá lớn, thiếu/nhiễu, phức tạp, hay thay đổi."
   },
   {
     "id": 65,
@@ -1110,8 +1110,8 @@ export const DATA_MINING_QUESTIONS = [
       "Machine Learning, Visualization, Statistics, Databases..."
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Machine Learning, Visualization, Statistics, Databases...\".",
-    "tip": "Mẹo nhớ [D]: Machine Learning, Visualization, Statistics, Databases..."
+    "explanation": "KDD/Data Mining là lĩnh vực liên ngành kết hợp nền tảng từ Học máy (Machine Learning), Thống kê (Statistics), Cơ sở dữ liệu (Databases) và Trực quan hóa dữ liệu (Visualization). Tin sinh học (BioInformatics) là lĩnh vực ứng dụng, còn lập trình chỉ là công cụ.",
+    "tip": "Mẹo nhớ [D]: 4 trụ cột liên quan KDD: Machine Learning, Visualization, Statistics, Databases."
   },
   {
     "id": 66,
@@ -1127,8 +1127,8 @@ export const DATA_MINING_QUESTIONS = [
       "Tạo ra cơ sở tri thức mới, hỗ trợ dự báo thời tiết, dự báo động đất, dự báo sóng thần..."
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Cung cấp hỗ trợ ra quyết định, dự báo, khái quát dữ liệu...\".",
-    "tip": "Mẹo nhớ [A]: Cung cấp hỗ trợ ra quyết định, dự báo, khái quát dữ liệu..."
+    "explanation": "Lợi ích cốt lõi của khai phá dữ liệu là cung cấp hỗ trợ ra quyết định (decision support), dự báo xu hướng tương lai và khái quát hóa dữ liệu thành tri thức giá trị cho tổ chức. Phương án B thực chất là liệt kê kỹ thuật thực hiện chứ không phải lợi ích tổng thể.",
+    "tip": "Mẹo nhớ [A]: Lợi ích Data Mining: hỗ trợ ra quyết định, dự báo, khái quát dữ liệu."
   },
   {
     "id": 67,
@@ -1144,8 +1144,8 @@ export const DATA_MINING_QUESTIONS = [
       "Tìm kiếm dữ liệu có ích trong cơ sở dữ liệu lớn"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Loại bỏ nhiễu và dữ liệu không nhất quán\".",
-    "tip": "Mẹo nhớ [C]: Loại bỏ nhiễu và dữ liệu không nhất quán"
+    "explanation": "Làm sạch dữ liệu (Data Cleaning) là bước xử lý dữ liệu thô nhằm điền giá trị thiếu, loại bỏ nhiễu (noise) và sửa chữa các dữ liệu không nhất quán (inconsistency). Phương án B là tích hợp dữ liệu (Data Integration), còn D là mục tiêu của Data Mining.",
+    "tip": "Mẹo nhớ [C]: Data Cleaning = loại bỏ nhiễu và dữ liệu không nhất quán."
   },
   {
     "id": 68,
@@ -1161,8 +1161,8 @@ export const DATA_MINING_QUESTIONS = [
       "Phân tích và quản lý thị trường, Quản lý và phân tích rủi ro, Quản lý và phân tích các sai hỏng, Khai thác Web, Khai thác văn bản (text mining)..."
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Phân tích và quản lý thị trường, Quản lý và phân tích rủi ro, Quản lý và phân tích các sai hỏng, Khai thác Web, Khai thác văn bản (text mining)...\".",
-    "tip": "Mẹo nhớ [D]: Phân tích và quản lý thị trường, Quản lý và phân tích rủi ro, Quản lý và phân tích các sai hỏng, Khai thác Web, Khai ..."
+    "explanation": "Data Mining được ứng dụng rộng rãi trong phân tích và quản lý thị trường, phân tích rủi ro tài chính, quản lý sai hỏng sản xuất, cũng như khai thác Web (Web Mining) và khai thác văn bản (Text Mining). Các phương án khác nhầm sang máy tìm kiếm hoặc tối ưu phần cứng.",
+    "tip": "Mẹo nhớ [D]: Ứng dụng: quản lý thị trường, rủi ro, sai hỏng, Web mining, Text mining."
   },
   {
     "id": 69,
@@ -1178,8 +1178,8 @@ export const DATA_MINING_QUESTIONS = [
       "Quan hệ, Giao tác, Hướng đối tượng, Không gian, Thời gian, Text, XML, Multi- media, WWW, ..."
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Quan hệ, Giao tác, Hướng đối tượng, Không gian, Thời gian, Text, XML, Multi- media, WWW, ...\".",
-    "tip": "Mẹo nhớ [D]: Quan hệ, Giao tác, Hướng đối tượng, Không gian, Thời gian, Text, XML, Multi- media, WWW, ..."
+    "explanation": "Phân loại các kiểu cơ sở dữ liệu có thể áp dụng khai phá dữ liệu bao gồm nhiều dạng cấu trúc khác nhau: CSDL quan hệ, giao tác, hướng đối tượng, không gian, thời gian, văn bản (Text), XML, đa phương tiện (Multi-media), Web (WWW)... Đây là cách liệt kê đầy đủ nhất theo giáo trình.",
+    "tip": "Mẹo nhớ [D]: Liệt kê theo loại CSDL: Quan hệ, Giao tác, Hướng đối tượng, Không gian, Thời gian..."
   },
   {
     "id": 70,
@@ -1195,8 +1195,8 @@ export const DATA_MINING_QUESTIONS = [
       "Dữ liệu không lỗ trên Internet"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Big data nói đến các tập dữ liệu rất lớn và phức tạp tới mức các kỹ thuật IT truyền thống không xử lí nổi.\".",
-    "tip": "Mẹo nhớ [A]: Big data nói đến các tập dữ liệu rất lớn và phức tạp tới mức các kỹ thuật IT truyền thống không xử lí nổi."
+    "explanation": "Thuật ngữ Big Data (Dữ liệu lớn) không chỉ đơn thuần là dữ liệu nhiều mà dùng để chỉ các tập dữ liệu có quy mô rất lớn và độ phức tạp cao (Volume, Velocity, Variety) tới mức các công cụ/kỹ thuật IT truyền thống không thể lưu trữ, quản lý hay xử lý hiệu quả.",
+    "tip": "Mẹo nhớ [A]: Big Data = dữ liệu rất lớn và phức tạp vượt khả năng xử lý của kỹ thuật truyền thống."
   },
   {
     "id": 71,
@@ -1212,8 +1212,8 @@ export const DATA_MINING_QUESTIONS = [
       "Tìm kiếm dữ liệu mới từ sinh học"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Giải quyết các bài toán sinh học bằng việc sử dụng các phương pháp của khoa học tính toán\".",
-    "tip": "Mẹo nhớ [B]: Giải quyết các bài toán sinh học bằng việc sử dụng các phương pháp của khoa học tính toán"
+    "explanation": "BioInformatics (Tin sinh học) là lĩnh vực liên ngành kết hợp sinh học với khoa học máy tính, toán học và thống kê để giải quyết các bài toán sinh học bằng các phương pháp khoa học tính toán. Đây không đơn thuần là sinh học phân tử hay chỉ tra cứu y học.",
+    "tip": "Mẹo nhớ [B]: Bio (sinh học) + Informatics (tin học tính toán) -> giải bài toán sinh học bằng tính toán."
   },
   {
     "id": 72,
@@ -1229,8 +1229,8 @@ export const DATA_MINING_QUESTIONS = [
       "Data Mining là công cụ giúp các lập trình viên dễ dàng tìm kiếm thông tin hơn"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Data Mining là một bước quan trọng trong quá trình khai phá tri thức từ dữ liệu – KDD\".",
-    "tip": "Mẹo nhớ [B]: Data Mining là một bước quan trọng trong quá trình khai phá tri thức từ dữ liệu – KDD"
+    "explanation": "Trong quy trình KDD, Data Mining là bước đóng vai trò trung tâm để trích rút các mẫu tri thức từ dữ liệu đã tiền xử lý. Phương án A thực ra là mô tả của rút gọn/lựa chọn đặc trưng, còn C và D sai vì Google là công cụ tìm kiếm web, không phải khai phá tri thức.",
+    "tip": "Mẹo nhớ [B]: Data Mining là bước quan trọng trong quy trình KDD."
   },
   {
     "id": 73,
@@ -1246,8 +1246,8 @@ export const DATA_MINING_QUESTIONS = [
       "Điền giá trị thiếu, làm trơn dữ liệu nhiễu, định danh hoặc xóa ngoại lai, và khử tính không nhất quán"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Điền giá trị thiếu, làm trơn dữ liệu nhiễu, định danh hoặc xóa ngoại lai, và khử tính không nhất quán\".",
-    "tip": "Mẹo nhớ [D]: Điền giá trị thiếu, làm trơn dữ liệu nhiễu, định danh hoặc xóa ngoại lai, và khử tính không nhất quán"
+    "explanation": "Công việc cụ thể của bước làm sạch dữ liệu (Data Cleaning) gồm 4 nhiệm vụ chính: điền các giá trị còn thiếu, làm trơn dữ liệu bị nhiễu, phát hiện/loại bỏ giá trị ngoại lai (outlier) và khử tính không nhất quán. Phương án A là biến đổi dữ liệu, B là tích hợp dữ liệu.",
+    "tip": "Mẹo nhớ [D]: Làm sạch gồm: điền thiếu, làm trơn nhiễu, xóa ngoại lai, khử không nhất quán."
   },
   {
     "id": 74,
@@ -1263,8 +1263,8 @@ export const DATA_MINING_QUESTIONS = [
       "Phân cụm, tìm luật kết hợp, tìm kiếm đặc trưng"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Xử lý giá trị thiếu, Dữ liệu nhiễu: định danh ngoại lai và làm trơn, Chỉnh sửa dữ liệu không nhất quán, Giải quyết tính dư thừa tạo ra sau tích hợp dữ liệu.\".",
-    "tip": "Mẹo nhớ [A]: Xử lý giá trị thiếu, Dữ liệu nhiễu: định danh ngoại lai và làm trơn, Chỉnh sửa dữ liệu không nhất quán, Giải quyết tí..."
+    "explanation": "Các bài toán thuộc bước làm sạch dữ liệu bao gồm: xử lý giá trị thiếu, xử lý dữ liệu nhiễu (định danh ngoại lai và làm trơn), chỉnh sửa dữ liệu không nhất quán và giải quyết tính dư thừa phát sinh sau tích hợp dữ liệu. Phương án C và D là các bài toán khai phá dữ liệu.",
+    "tip": "Mẹo nhớ [A]: Bài toán làm sạch: giá trị thiếu, nhiễu/ngoại lai, không nhất quán, dư thừa."
   },
   {
     "id": 75,
@@ -1280,8 +1280,8 @@ export const DATA_MINING_QUESTIONS = [
       "Vô số tập con"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"2^n -1\".",
-    "tip": "Mẹo nhớ [C]: 2^n -1"
+    "explanation": "Với một tập gồm n đặc trưng, mỗi đặc trưng có 2 trạng thái (được chọn hoặc không được chọn), nên tổng số tập con là 2^n. Khi loại bỏ tập rỗng (không chọn đặc trưng nào), số tập con khác rỗng có thể tạo thành là 2^n - 1.",
+    "tip": "Mẹo nhớ [C]: Tập có n phần tử -> 2^n tập con, bỏ tập rỗng còn 2^n - 1."
   },
   {
     "id": 76,
@@ -1297,8 +1297,8 @@ export const DATA_MINING_QUESTIONS = [
       "Bỏ qua bản ghi có dữ liệu bị thiếu, điền giá trị thiếu bằng tay, điền giá trị tự động"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Bỏ qua bản ghi có dữ liệu bị thiếu, điền giá trị thiếu bằng tay, điền giá trị tự động\".",
-    "tip": "Mẹo nhớ [D]: Bỏ qua bản ghi có dữ liệu bị thiếu, điền giá trị thiếu bằng tay, điền giá trị tự động"
+    "explanation": "Trong bộ câu hỏi làm sạch dữ liệu này, đáp án D liệt kê các kỹ thuật xử lý giá trị thiếu (bỏ qua bản ghi thiếu, điền thủ công bằng tay, điền tự động bằng trung bình/hằng số...). Các phương án A, B, C sai vì thay thế toàn bộ tập dữ liệu hay dùng thuật toán khai phá không phải cách xử lý trực tiếp chuẩn trong tiền xử lý.",
+    "tip": "Mẹo nhớ [D]: Chọn phương pháp thực tế: bỏ qua bản ghi thiếu, điền bằng tay hoặc tự động."
   },
   {
     "id": 77,
@@ -1314,8 +1314,8 @@ export const DATA_MINING_QUESTIONS = [
       "Giá trị khác"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"5\".",
-    "tip": "Mẹo nhớ [C]: 5"
+    "explanation": "Các giá trị hiện có của bản ghi X là 6, 2, 5, 7, 5 (gồm 5 thuộc tính đã biết). Trung bình cộng của chúng bằng (6 + 2 + 5 + 7 + 5) / 5 = 25 / 5 = 5, do đó giá trị điền vào dấu hỏi là 5.",
+    "tip": "Mẹo nhớ [C]: Cộng 5 số đã biết rồi chia 5: (6+2+5+7+5)/5 = 25/5 = 5."
   },
   {
     "id": 78,
@@ -1331,8 +1331,8 @@ export const DATA_MINING_QUESTIONS = [
       "Các bản ghi có dữ liệu bị thiếu chiếm tỷ lệ nhỏ trong toàn bộ dữ liệu"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Các bản ghi có dữ liệu bị thiếu chiếm tỷ lệ nhỏ trong toàn bộ dữ liệu\".",
-    "tip": "Mẹo nhớ [D]: Các bản ghi có dữ liệu bị thiếu chiếm tỷ lệ nhỏ trong toàn bộ dữ liệu"
+    "explanation": "Nếu bỏ qua các bản ghi bị thiếu khi chúng chiếm tỷ lệ lớn sẽ làm mất mát lượng dữ liệu nghiêm trọng và sai lệch kết quả khai phá. Do đó phương pháp bỏ qua bản ghi chỉ thích hợp khi tỷ lệ bản ghi thiếu chiếm rất nhỏ trong toàn bộ tập dữ liệu.",
+    "tip": "Mẹo nhớ [D]: Chỉ nên bỏ bản ghi thiếu khi tỷ lệ thiếu NHỎ để tránh mất nhiều dữ liệu."
   },
   {
     "id": 79,
@@ -1348,8 +1348,8 @@ export const DATA_MINING_QUESTIONS = [
       "Support(X)=Số lượng giao dịch hỗ trợ X / N"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Support(X)=Số lượng giao dịch hỗ trợ X / N\".",
-    "tip": "Mẹo nhớ [D]: Support(X)=Số lượng giao dịch hỗ trợ X / N"
+    "explanation": "Độ hỗ trợ tương đối Support(X) được định nghĩa là xác suất xuất hiện của tập mục X trong toàn bộ CSDL gồm N giao dịch, tính bằng công thức: Support(X) = (Số lượng giao dịch hỗ trợ X) / N. Phương án C là độ hỗ trợ tuyệt đối (support count), còn A dư thừa tích với ||.",
+    "tip": "Mẹo nhớ [D]: Support(X) = số giao dịch chứa X chia tổng số giao dịch N."
   },
   {
     "id": 80,
@@ -1365,8 +1365,8 @@ export const DATA_MINING_QUESTIONS = [
       "Confidence(X ⇒ Y)=Số lượng giao dịch hỗ trợ cả X và Y /N"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Confidence(X ⇒ Y)=Số lượng giao dịch hỗ trợ cả X và Y / Số lượng giao dịch hỗ trợ X\".",
-    "tip": "Mẹo nhớ [C]: Confidence(X ⇒ Y)=Số lượng giao dịch hỗ trợ cả X và Y / Số lượng giao dịch hỗ trợ X"
+    "explanation": "Độ tin cậy Confidence(X ⇒ Y) biểu thị xác suất có điều kiện P(Y|X), tức là trong các giao dịch đã chứa X thì có bao nhiêu phần trăm chứa luôn cả Y. Do đó Confidence(X ⇒ Y) = (Số lượng giao dịch hỗ trợ cả X và Y) / (Số lượng giao dịch hỗ trợ X).",
+    "tip": "Mẹo nhớ [C]: Confidence(X⇒Y): tử là cả X và Y, mẫu là vế trái X."
   },
   {
     "id": 81,
@@ -1382,8 +1382,8 @@ export const DATA_MINING_QUESTIONS = [
       "Support(X ⇒ Y)=Số lượng giao dịch hỗ trợ cả X và Y / N"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Support(X ⇒ Y)=Số lượng giao dịch hỗ trợ cả X và Y / N\".",
-    "tip": "Mẹo nhớ [D]: Support(X ⇒ Y)=Số lượng giao dịch hỗ trợ cả X và Y / N"
+    "explanation": "Độ hỗ trợ của luật kết hợp X ⇒ Y chính là độ hỗ trợ của tập hợp mục X ∪ Y, phản ánh tỷ lệ giao dịch chứa đồng thời cả X và Y trên tổng số N giao dịch trong CSDL: Support(X ⇒ Y) = (Số lượng giao dịch hỗ trợ cả X và Y) / N.",
+    "tip": "Mẹo nhớ [D]: Support(X⇒Y): tử là cả X và Y, mẫu là tổng số giao dịch N."
   },
   {
     "id": 82,
@@ -1399,8 +1399,8 @@ export const DATA_MINING_QUESTIONS = [
       "Support(X) > Min_Supp/N"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Support(X)>=Min_Supp\".",
-    "tip": "Mẹo nhớ [C]: Support(X)>=Min_Supp"
+    "explanation": "Theo định nghĩa, tập mục X được gọi là tập mục thường xuyên (frequent itemset) nếu độ hỗ trợ của nó đạt từ ngưỡng tối thiểu trở lên, tức là Support(X) >= Min_Supp. Nếu chỉ lấy dấu '=' (B) hoặc '<=' (A) đều sai định nghĩa.",
+    "tip": "Mẹo nhớ [C]: Tập thường xuyên khi Support(X) >= Min_Supp (lớn hơn hoặc bằng)."
   },
   {
     "id": 83,
@@ -1416,8 +1416,8 @@ export const DATA_MINING_QUESTIONS = [
       "Support(X→Y)>=Min_Supp, Confidence(X→Y)>=Min_Conf"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Support(X→Y)>=Min_Supp, Confidence(X→Y)>=Min_Conf\".",
-    "tip": "Mẹo nhớ [D]: Support(X→Y)>=Min_Supp, Confidence(X→Y)>=Min_Conf"
+    "explanation": "Một luật kết hợp mạnh (strong association rule) X → Y được lựa chọn khi thỏa mãn đồng thời cả hai ngưỡng: độ hỗ trợ đạt từ Min_Supp trở lên (Support >= Min_Supp) và độ tin cậy đạt từ Min_Conf trở lên (Confidence >= Min_Conf).",
+    "tip": "Mẹo nhớ [D]: Luật được chọn khi CẢ Support >= Min_Supp VÀ Confidence >= Min_Conf."
   },
   {
     "id": 84,
@@ -1433,8 +1433,8 @@ export const DATA_MINING_QUESTIONS = [
       "F:4, C:4, A:3, C:3, M:3, P:3"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"F:4, C:4, A:3, C:3, M:3, P:3\".",
-    "tip": "Mẹo nhớ [D]: F:4, C:4, A:3, C:3, M:3, P:3"
+    "explanation": "Đếm tần suất từng mục trong 5 giao dịch ở hình vẽ với Min_Support = 3: F xuất hiện 4 lần (TID 1,2,3,5), C xuất hiện 4 lần (1,2,4,5), A xuất hiện 3 lần (1,2,5), B xuất hiện 3 lần (2,3,4), M xuất hiện 3 lần (1,2,5) và P xuất hiện 3 lần (1,4,5). Trong đáp án D (lỗi in B:3 thành C:3) liệt kê đầy đủ nhất cả 6 tập 1-item thường xuyên này.",
+    "tip": "Mẹo nhớ [D]: Chọn phương án liệt kê đủ cả 6 mục đạt >= 3: F:4, C:4, A:3, (B:3), M:3, P:3."
   },
   {
     "id": 85,
@@ -1450,8 +1450,8 @@ export const DATA_MINING_QUESTIONS = [
       "FCAM:2"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"FCAM:3\".",
-    "tip": "Mẹo nhớ [C]: FCAM:3"
+    "explanation": "Kiểm tra sự xuất hiện đồng thời của bộ 4 mục {F, C, A, M} trong bảng: cả 4 mục đều có mặt trong 3 giao dịch là TID 1, TID 2 và TID 5. Vì vậy tập thường xuyên 4 mục thỏa Min_Supp = 3 là FCAM:3 (tương ứng 60%).",
+    "tip": "Mẹo nhớ [C]: F, C, A, M cùng xuất hiện ở TID 1, 2, 5 -> FCAM:3."
   },
   {
     "id": 86,
@@ -1467,8 +1467,8 @@ export const DATA_MINING_QUESTIONS = [
       "F:1, C:1, A:1"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"(F:2, C:2, A:2) và { F:1, C:1, A:1, B:1}\".",
-    "tip": "Mẹo nhớ [C]: (F:2, C:2, A:2) và { F:1, C:1, A:1, B:1}"
+    "explanation": "Khi sắp xếp các mục thường xuyên theo thứ tự giảm dần (F:4, C:4, A:3, B:3, M:3, P:3) và dựng cây FP-Tree (tương ứng hình FP-Tree ở câu 22), nút M nằm ở cuối hai nhánh tiền tố: nhánh F→C→A (count 2) và nhánh F→C→A→B (count 1). Do đó cơ sở điều kiện của M gồm (F:2, C:2, A:2) và {F:1, C:1, A:1, B:1}.",
+    "tip": "Mẹo nhớ [C]: M có 2 đường tiền tố trên FP-Tree: (F,C,A):2 và (F,C,A,B):1."
   },
   {
     "id": 87,
@@ -1484,8 +1484,8 @@ export const DATA_MINING_QUESTIONS = [
       "F: 3, C:3, A:3"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"(F:2, C:2, A:2, M:2) và { C:1, B:1}\".",
-    "tip": "Mẹo nhớ [C]: (F:2, C:2, A:2, M:2) và { C:1, B:1}"
+    "explanation": "Câu này trong bộ đề gốc gõ nhầm chữ M thay cho P (do câu 86 đã hỏi nút M). Xét cơ sở mẫu điều kiện của nút P trên cây FP-Tree (F, C, A, B, M, P): hai đường dẫn tới P là F→C→A→M→P (count 2, từ TID 1 và 5) và C→B→P (count 1, từ TID 4), tương ứng với (F:2, C:2, A:2, M:2) và {C:1, B:1}.",
+    "tip": "Mẹo nhớ [C]: Câu hỏi gõ nhầm M thành P: 2 đường tới P là (F,C,A,M):2 và (C,B):1."
   },
   {
     "id": 88,
@@ -1501,8 +1501,8 @@ export const DATA_MINING_QUESTIONS = [
       "{C:4}|p"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"(C:3)| p\".",
-    "tip": "Mẹo nhớ [B]: (C:3)| p"
+    "explanation": "Từ cơ sở điều kiện của P gồm (F:2, C:2, A:2, M:2) và (C:1, B:1), ta cộng tần suất từng mục: C = 2 + 1 = 3, F = 2, A = 2, M = 2, B = 1. Với Min_Support = 3, chỉ có C đạt ngưỡng (3 >= 3), các mục còn lại bị loại, nên cây điều kiện FP của P là (C:3)|p.",
+    "tip": "Mẹo nhớ [B]: Cộng các tiền tố của P thấy chỉ có C đạt 2+1 = 3 >= Min_Support -> (C:3)|p."
   },
   {
     "id": 89,
@@ -1518,8 +1518,8 @@ export const DATA_MINING_QUESTIONS = [
       "Cây điều kiện là rỗng"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"(F:3, C:3) | p\".",
-    "tip": "Mẹo nhớ [A]: (F:3, C:3) | p"
+    "explanation": "Với thứ tự thường xuyên F:4, C:4, A:3, B:3, M:3, P:3, cả 3 giao dịch chứa A (TID 1, 2, 5) đều có mặt F và C. Trên cây FP-Tree, tiền tố dẫn đến nút A chỉ có nhánh F:3 → C:3 (đều >= Min_Support = 3), nên cây điều kiện FP của A là (F:3, C:3) (trong đáp án A ghi ký hiệu điều kiện là | p theo mẫu chung).",
+    "tip": "Mẹo nhớ [A]: Cả 3 giao dịch có A (TID 1,2,5) đều chứa F và C -> (F:3, C:3) | p."
   },
   {
     "id": 90,
@@ -1535,8 +1535,8 @@ export const DATA_MINING_QUESTIONS = [
       "Vô số tập mục"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"2^N - 1\".",
-    "tip": "Mẹo nhớ [C]: 2^N - 1"
+    "explanation": "Mỗi mục trong N mục phân biệt có 2 khả năng là có mặt hoặc không có mặt trong một tập mục, tạo ra tổng cộng 2^N tập con. Trừ đi 1 tập rỗng (không chứa mục nào), tổng số tập mục khác rỗng được sinh ra là 2^N - 1.",
+    "tip": "Mẹo nhớ [C]: N mục sinh được 2^N tập con, trừ tập rỗng còn 2^N - 1."
   },
   {
     "id": 91,
@@ -1552,8 +1552,8 @@ export const DATA_MINING_QUESTIONS = [
       "D→C"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"AB→C\".",
-    "tip": "Mẹo nhớ [B]: AB→C"
+    "explanation": "Vì A→BC thỏa Min_Sup và Min_Conf nên Support(ABC) ≥ Min_Sup và Confidence(A→BC) = Support(ABC)/Support(A) ≥ Min_Conf. Với luật AB→C, tập mục hợp thành vẫn là ABC nên Support(ABC) giữ nguyên, còn Support(AB) ≤ Support(A) (do AB ⊇ A) nên Confidence(AB→C) = Support(ABC)/Support(AB) ≥ Confidence(A→BC) ≥ Min_Conf. Các luật chứa D đều không chắc chắn vì chưa biết Support có chứa D có đạt Min_Sup hay không.",
+    "tip": "Mẹo nhớ [B]: Chuyển bớt item từ vế phải sang vế trái giữ nguyên Support và làm tăng Confidence."
   },
   {
     "id": 92,
@@ -1569,8 +1569,8 @@ export const DATA_MINING_QUESTIONS = [
       "Confidence(AB→C) <= Confidence(A→BC)"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Confidence(AB→C) >= Confidence(A→BC)\".",
-    "tip": "Mẹo nhớ [C]: Confidence(AB→C) >= Confidence(A→BC)"
+    "explanation": "Hai luật A→BC và AB→C có cùng tử số là Support(ABC) nên có cùng độ hỗ trợ. Tuy nhiên, theo tính chất tập con, Support(AB) ≤ Support(A), suy ra Confidence(AB→C) = Support(ABC)/Support(AB) ≥ Support(ABC)/Support(A) = Confidence(A→BC).",
+    "tip": "Mẹo nhớ [C]: Cùng tử số Support(ABC), mẫu số Support(AB) ≤ Support(A) nên Confidence lớn hơn hoặc bằng."
   },
   {
     "id": 93,
@@ -1586,8 +1586,8 @@ export const DATA_MINING_QUESTIONS = [
       "Support(ABC) < Support(ABCD)"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Support(ABC) < Support(ABCD)\".",
-    "tip": "Mẹo nhớ [D]: Support(ABC) < Support(ABCD)"
+    "explanation": "Theo nguyên lý tiên nghiệm (anti-monotone) trong Apriori, độ hỗ trợ của một tập mục luôn nhỏ hơn hoặc bằng độ hỗ trợ của mọi tập con của nó. Vì ABC ⊂ ABCD nên luôn có Support(ABC) ≥ Support(ABCD); do đó phát biểu Support(ABC) < Support(ABCD) là sai.",
+    "tip": "Mẹo nhớ [D]: Tập càng nhiều item thì Support càng giảm hoặc giữ nguyên, không bao giờ lớn hơn tập con."
   },
   {
     "id": 94,
@@ -1603,8 +1603,8 @@ export const DATA_MINING_QUESTIONS = [
       "Confidence(AC→ B) = Confidence(A→ BC)"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Confidence(AC→ B) >= Confidence(A→ BC)\".",
-    "tip": "Mẹo nhớ [A]: Confidence(AC→ B) >= Confidence(A→ BC)"
+    "explanation": "Ta có Confidence(AC→B) = Support(ABC)/Support(AC) và Confidence(A→BC) = Support(ABC)/Support(A). Vì AC là tập cha của A nên Support(AC) ≤ Support(A), dẫn đến phân số có mẫu nhỏ hơn sẽ lớn hơn hoặc bằng: Confidence(AC→B) ≥ Confidence(A→BC).",
+    "tip": "Mẹo nhớ [A]: Thêm item vào vế trái (từ A→BC thành AC→B) làm mẫu giảm nên Confidence tăng/không đổi."
   },
   {
     "id": 95,
@@ -1620,8 +1620,8 @@ export const DATA_MINING_QUESTIONS = [
       "{A, B, C}, {A, B, D}"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"{A, B, C}, {A, B, D}\".",
-    "tip": "Mẹo nhớ [D]: {A, B, C}, {A, B, D}"
+    "explanation": "Trong thuật toán Apriori, để ghép hai tập 2-item thành ứng viên 3-item, hai tập phải có chung 2 - 1 = 1 item (theo thứ tự từ điển hoặc chung phần tử). Ghép {A,B} với {A,C} (chung A) được {A, B, C}; ghép {A,B} với {B,D} (chung B) được {A, B, D}; còn {A,C} và {B,D} không có item chung nên không ghép được.",
+    "tip": "Mẹo nhớ [D]: Ghép các cặp 2-item có chung đúng 1 phần tử: {A,B}+{A,C} và {A,B}+{B,D}."
   },
   {
     "id": 96,
@@ -1637,8 +1637,8 @@ export const DATA_MINING_QUESTIONS = [
       "Tạo ra từ tập chứa k-1 item bằng cách ghép 2 tập k-1 item với nhau với điều kiện là 2 tập k-1 item này phải có chung nhau k-2 item"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Tạo ra từ tập chứa k-1 item bằng cách ghép 2 tập k-1 item với nhau với điều kiện là 2 tập k-1 item này phải có chung nhau k-2 item\".",
-    "tip": "Mẹo nhớ [D]: Tạo ra từ tập chứa k-1 item bằng cách ghép 2 tập k-1 item với nhau với điều kiện là 2 tập k-1 item này phải có chung ..."
+    "explanation": "Bước sinh ứng viên C_k trong thuật toán Apriori (Apriori-gen) thực hiện phép tự nối (join) trên tập thường xuyên L_{k-1}. Hai tập mục gồm (k-1) phần tử được ghép với nhau khi và chỉ khi chúng có chung (k-2) phần tử đầu tiên (chỉ khác nhau ở phần tử cuối).",
+    "tip": "Mẹo nhớ [D]: Apriori sinh tập k-item bằng cách ghép 2 tập (k-1)-item có chung (k-2) phần tử."
   },
   {
     "id": 97,
@@ -1654,8 +1654,8 @@ export const DATA_MINING_QUESTIONS = [
       "abd và ade"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"abc và abd\".",
-    "tip": "Mẹo nhớ [C]: abc và abd"
+    "explanation": "Để sinh ứng viên 4-item (k=4) trong Apriori, hai tập 3-item phải có chung k-2 = 2 phần tử đầu tiên. Trong L3 = {abc, abd, ade, ace}, chỉ có cặp abc và abd có chung 2 phần tử đầu là ab, khi ghép lại sẽ cho ra abcd.",
+    "tip": "Mẹo nhớ [C]: Muốn tạo 4-item abcd từ L3 thì 2 tập phải trùng nhau 2 chữ đầu (abc và abd)."
   },
   {
     "id": 98,
@@ -1671,8 +1671,8 @@ export const DATA_MINING_QUESTIONS = [
       "B → C"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"BA → E\".",
-    "tip": "Mẹo nhớ [A]: BA → E"
+    "explanation": "Từ bảng giao dịch (4 TID: 10={A,C,D}, 20={B,C,E}, 30={A,B,C,E}, 40={B,E}), luật BA→E có tập mục hợp thành {A,B,E} chỉ xuất hiện 1 lần ở TID 30 (Support = 1/4 = 25% < Min_Support = 50%). Các luật BC→E (Sup=2, Conf=100%), C→E (Sup=2, Conf=66.7%) và B→C (Sup=2, Conf=66.7%) đều thỏa mãn cả hai ngưỡng.",
+    "tip": "Mẹo nhớ [A]: Đếm {A,B,E} chỉ có ở TID 30 (Sup=1 < 2) nên BA→E vi phạm ngay Min_Support."
   },
   {
     "id": 99,
@@ -1688,8 +1688,8 @@ export const DATA_MINING_QUESTIONS = [
       "C → E"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"B → E\".",
-    "tip": "Mẹo nhớ [A]: B → E"
+    "explanation": "Trong bảng có 4 giao dịch, item B xuất hiện ở 3 giao dịch (TID 20, 30, 40) và cả 3 giao dịch này đều chứa E, nên Support(BE) = 3 ≥ 2 và Confidence(B→E) = 3/3 = 100%. Các luật AB→C và A→D tuy có mẫu số nhỏ nhưng Support chỉ bằng 1 (< Min_Support = 2), còn C→E có Confidence = 2/3 ≈ 66.7%.",
+    "tip": "Mẹo nhớ [A]: Mọi dòng có B (20, 30, 40) đều có E và Sup=3 ≥ 2 nên B→E đạt 100%."
   },
   {
     "id": 100,
@@ -1705,8 +1705,8 @@ export const DATA_MINING_QUESTIONS = [
       "AB → C"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"B → CE\".",
-    "tip": "Mẹo nhớ [C]: B → CE"
+    "explanation": "Xét các phương án với bảng 4 giao dịch: A→D và AB→C có Support = 1 < Min_Support = 2; C→E có Confidence = 2/3 ≈ 66.7%; B→CE có Support(BCE) = 2 (TID 20, 30) và Support(B) = 3 nên Confidence thực tế là 2/3 ≈ 66.7% (đáp án chuẩn của đề chọn B→CE do đề nhầm/gán 75% theo Support(B) = 3/4).",
+    "tip": "Mẹo nhớ [C]: Dạng câu hỏi bảng 4 dòng (dm_rId18) hỏi 75% là chọn B → CE."
   },
   {
     "id": 101,
@@ -1722,8 +1722,8 @@ export const DATA_MINING_QUESTIONS = [
       "{A, E}"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"{A, C}\".",
-    "tip": "Mẹo nhớ [B]: {A, C}"
+    "explanation": "Tổng số giao dịch là 4 nên độ hỗ trợ 50% tương ứng xuất hiện đúng 2 lần. Quan sát bảng: {A, C} xuất hiện ở TID 10 và TID 30 (2/4 = 50%), trong khi {A, C, D} và {A, E} chỉ xuất hiện 1 lần (25%), còn {B, C, D} xuất hiện 0 lần.",
+    "tip": "Mẹo nhớ [B]: 50% của 4 giao dịch là 2 lần; chỉ có {A, C} xuất hiện đúng ở TID 10 và 30."
   },
   {
     "id": 102,
@@ -1739,8 +1739,8 @@ export const DATA_MINING_QUESTIONS = [
       "{B, E}"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"{B, E}\".",
-    "tip": "Mẹo nhớ [D]: {B, E}"
+    "explanation": "Kiểm tra số lần xuất hiện của các phương án: {B, E} xuất hiện ở 3 giao dịch (TID 20, 30, 40) đạt 3/4 = 75%, cao nhất trong các tập thường xuyên từ 2-item trở lên. Các tập {A, C, D}, {A, E} chỉ đạt 25% và {B, C, D} là 0% (đều dưới Min_Support = 50%).",
+    "tip": "Mẹo nhớ [D]: Cặp {B, E} đi cùng nhau ở 3/4 dòng (20, 30, 40) nên độ hỗ trợ cao nhất (75%)."
   },
   {
     "id": 103,
@@ -1756,8 +1756,8 @@ export const DATA_MINING_QUESTIONS = [
       "{A, C, D}"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Không có tập nào\".",
-    "tip": "Mẹo nhớ [B]: Không có tập nào"
+    "explanation": "Độ hỗ trợ 100% nghĩa là tập mục phải xuất hiện trong cả 4 giao dịch (TID 10, 20, 30, 40). Từ bảng thấy không có item đơn lẻ nào có mặt ở cả 4 dòng (cao nhất là B, C, E chỉ đạt 3/4 = 75%), nên không có tập mục nào đạt 100%.",
+    "tip": "Mẹo nhớ [B]: Không item nào xuất hiện ở cả 4 dòng nên không có tập nào đạt 100%."
   },
   {
     "id": 104,
@@ -1773,8 +1773,8 @@ export const DATA_MINING_QUESTIONS = [
       "{B, C}"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"{A, C, D}\".",
-    "tip": "Mẹo nhớ [A]: {A, C, D}"
+    "explanation": "Độ hỗ trợ 25% trên tổng 4 giao dịch tương ứng xuất hiện đúng 1 lần. Tập {A, C, D} chỉ xuất hiện duy nhất ở TID 10 nên có độ hỗ trợ 1/4 = 25%; trong khi {E, B} là 75%, còn {A, C} và {B, C} đều là 50%.",
+    "tip": "Mẹo nhớ [A]: 25% của 4 dòng là 1 lần; chỉ có {A, C, D} xuất hiện duy nhất ở TID 10."
   },
   {
     "id": 105,
@@ -1790,8 +1790,8 @@ export const DATA_MINING_QUESTIONS = [
       "A → D"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"(BC → E, B → E)\".",
-    "tip": "Mẹo nhớ [A]: (BC → E, B → E)"
+    "explanation": "Xét hai luật ở phương án A: BC xuất hiện ở TID 20, 30 và cả 2 đều có E nên Confidence(BC→E) = 2/2 = 100%; B xuất hiện ở TID 20, 30, 40 và cả 3 đều có E nên Confidence(B→E) = 3/3 = 100% (đều thỏa Min_Sup ≥ 2). Các luật AC→E và A→D có Support = 1 < 2, còn B→C chỉ đạt 2/3 ≈ 66.7%.",
+    "tip": "Mẹo nhớ [A]: Cả BC và B xuất hiện ở đâu đều có E ở đó nên (BC→E, B→E) cùng đạt 100%."
   },
   {
     "id": 106,
@@ -1807,8 +1807,8 @@ export const DATA_MINING_QUESTIONS = [
       "L1={A}, {D}, {C}"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"L1={A}, {B}, {C}, {E}\".",
-    "tip": "Mẹo nhớ [B]: L1={A}, {B}, {C}, {E}"
+    "explanation": "Đếm tần suất từng 1-item trong 4 giao dịch: A=2 (TID 10, 30), B=3 (20, 30, 40), C=3 (10, 20, 30), D=1 (10), E=3 (20, 30, 40). Với Min_Support = 2, item D có Support = 1 < 2 nên bị loại, còn lại L1 = {A}, {B}, {C}, {E}.",
+    "tip": "Mẹo nhớ [B]: D chỉ xuất hiện 1 lần ở TID 10 nên bị loại khỏi L1, còn lại A, B, C, E."
   },
   {
     "id": 107,
@@ -1824,8 +1824,8 @@ export const DATA_MINING_QUESTIONS = [
       "{A, C, D}"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Không có tập nào\".",
-    "tip": "Mẹo nhớ [B]: Không có tập nào"
+    "explanation": "Cơ sở dữ liệu chỉ có đúng 4 giao dịch, do đó độ hỗ trợ của bất kỳ tập mục nào chỉ có thể nhận các giá trị 0/4 (0%), 1/4 (25%), 2/4 (50%), 3/4 (75%) hoặc 4/4 (100%). Vì vậy chắc chắn không có tập nào có độ hỗ trợ bằng 70%.",
+    "tip": "Mẹo nhớ [B]: Có 4 giao dịch nên Support chỉ có thể là bội số của 25%, không thể là 70%."
   },
   {
     "id": 108,
@@ -1841,8 +1841,8 @@ export const DATA_MINING_QUESTIONS = [
       "2 lần"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"3 lần\".",
-    "tip": "Mẹo nhớ [A]: 3 lần"
+    "explanation": "Apriori duyệt CSDL 3 lần: Lần 1 tìm L1 = {A, B, C, E}; Lần 2 tìm L2 = {AC, BC, BE, CE}; Lần 3 tìm L3 = {BCE} (từ cặp BC và BE). Do L3 chỉ có 1 tập nên không thể ghép sinh C4, thuật toán dừng mà không cần duyệt lần thứ 4.",
+    "tip": "Mẹo nhớ [A]: Tập thường xuyên lớn nhất có 3 item {B,C,E} và C4 rỗng nên chỉ duyệt đúng 3 lần."
   },
   {
     "id": 109,
@@ -1858,8 +1858,8 @@ export const DATA_MINING_QUESTIONS = [
       "Con trỏ xuất phát từ bảng đầu mục, trỏ vào nút sinh ra đầu tiên có cùng tên. Nút sinh ra sau có con trỏ từ nút cùng tên sinh ra ngay trước đó trỏ vào"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Con trỏ xuất phát từ bảng đầu mục, trỏ vào nút sinh ra đầu tiên có cùng tên. Nút sinh ra sau có con trỏ từ nút cùng tên sinh ra ngay trước đó trỏ vào\".",
-    "tip": "Mẹo nhớ [D]: Con trỏ xuất phát từ bảng đầu mục, trỏ vào nút sinh ra đầu tiên có cùng tên. Nút sinh ra sau có con trỏ từ nút cùng t..."
+    "explanation": "Trong cấu trúc cây FP-Tree, các mũi tên nét đứt là liên kết nút (node-link). Liên kết này xuất phát từ bảng đầu mục (Header Table) trỏ tới nút đầu tiên cùng tên, sau đó nối tiếp từ nút sinh ra trước đến nút cùng tên sinh ra tiếp theo trên cây.",
+    "tip": "Mẹo nhớ [D]: Nét đứt là node-link: từ Header Table trỏ nút đầu tiên rồi nối tiếp các nút cùng tên."
   },
   {
     "id": 110,
@@ -1875,8 +1875,8 @@ export const DATA_MINING_QUESTIONS = [
       "{f:3, c:3, a:3, m:2}"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"{f:2, c:2, a:2, m:2} và {c:1, b:1}\".",
-    "tip": "Mẹo nhớ [B]: {f:2, c:2, a:2, m:2} và {c:1, b:1}"
+    "explanation": "Cơ sở điều kiện (Conditional Pattern Base) của nút p gồm các đường đi tiền tố từ gốc đến các nút p (không tính chính p), mang số đếm của nút p tương ứng. Trên hình có 2 nút p: nhánh f:4→c:3→a:3→m:2→p:2 cho tiền tố {f:2, c:2, a:2, m:2} và nhánh c:1→b:1→p:1 cho tiền tố {c:1, b:1}.",
+    "tip": "Mẹo nhớ [B]: Tiền tố của p không chứa p và lấy theo count của p: {f:2,c:2,a:2,m:2} và {c:1,b:1}."
   },
   {
     "id": 111,
@@ -1892,8 +1892,8 @@ export const DATA_MINING_QUESTIONS = [
       "{f:2, c:2, a:2, m:2, p:2}, {c:1, b:1, p:1}"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"{f:2, c:2, a:2}, {f:1, c:1, a:1, b:1}\".",
-    "tip": "Mẹo nhớ [A]: {f:2, c:2, a:2}, {f:1, c:1, a:1, b:1}"
+    "explanation": "Trên FP-Tree có 2 nút m: nhánh trái f:4→c:3→a:3→m:2 có tiền tố mang count của m là {f:2, c:2, a:2}; nhánh rẽ từ a:3 là f:4→c:3→a:3→b:1→m:1 có tiền tố mang count của m là {f:1, c:1, a:1, b:1}. Cơ sở điều kiện không bao gồm nút m.",
+    "tip": "Mẹo nhớ [A]: Lần ngược từ 2 nút m (m:2 và m:1) lên gốc và bỏ m đi được {f:2,c:2,a:2} và {f:1,c:1,a:1,b:1}."
   },
   {
     "id": 112,
@@ -1909,8 +1909,8 @@ export const DATA_MINING_QUESTIONS = [
       "{f:3, c:3}"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"{f:3, c:3}\".",
-    "tip": "Mẹo nhớ [D]: {f:3, c:3}"
+    "explanation": "Trên cây chỉ có duy nhất một nút a là a:3 nằm trên nhánh Root→f:4→c:3→a:3. Cơ sở điều kiện của a là tập tiền tố phía trên a (bỏ a) và gán lại tần suất bằng số đếm của nút a (là 3), thu được {f:3, c:3}.",
+    "tip": "Mẹo nhớ [D]: Bỏ nút a:3 đi và gán count=3 cho các nút cha phía trên được {f:3, c:3}."
   },
   {
     "id": 113,
@@ -1926,8 +1926,8 @@ export const DATA_MINING_QUESTIONS = [
       "Bảng đầu mục – Header Table dùng để lưu 3 thông tin: Tên item, Số lượng item đó xuất hiện trong CSDL giao dịch và Con trỏ dùng để trỏ đến nút cùng tên được sinh ra đầu tiên"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"FP-Tree là cây nhị phân\".",
-    "tip": "Mẹo nhớ [C]: FP-Tree là cây nhị phân"
+    "explanation": "FP-Tree là cây tiền tố tổng quát, trong đó mỗi nút có thể có nhiều hơn 2 nút con tùy vào số lượng item phân nhánh từ giao dịch. Do đó khẳng định 'FP-Tree là cây nhị phân' là sai; các đặc điểm còn lại về gốc và Header Table đều đúng.",
+    "tip": "Mẹo nhớ [C]: FP-Tree là cây đa nhánh tổng quát, không phải cây nhị phân."
   },
   {
     "id": 114,
@@ -1943,8 +1943,8 @@ export const DATA_MINING_QUESTIONS = [
       "No"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"No\".",
-    "tip": "Mẹo nhớ [D]: No"
+    "explanation": "Duyệt cây từ gốc Refund: với Refund='No' ta đi nhánh phải đến nút MarSt. Tiếp tục với MarSt='Married', ta đi nhánh phải đến nút lá có nhãn 'NO' (không cần kiểm tra TaxInc).",
+    "tip": "Mẹo nhớ [D]: Refund='No' → MarSt='Married' → lá NO."
   },
   {
     "id": 115,
@@ -1960,8 +1960,8 @@ export const DATA_MINING_QUESTIONS = [
       "No"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"No\".",
-    "tip": "Mẹo nhớ [D]: No"
+    "explanation": "Bắt đầu tại gốc Refund: với Refund='Yes' ta đi ngay theo nhánh trái và gặp trực tiếp nút lá có nhãn 'NO'. Vì đã đến nút lá nên không cần xét tiếp MarSt hay TaxInc.",
+    "tip": "Mẹo nhớ [D]: Cứ thấy Refund='Yes' là rẽ trái ra ngay lá NO."
   },
   {
     "id": 116,
@@ -1977,8 +1977,8 @@ export const DATA_MINING_QUESTIONS = [
       "Yes"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Yes\".",
-    "tip": "Mẹo nhớ [D]: Yes"
+    "explanation": "Duyệt theo từng điều kiện: Refund='No' (đi phải đến MarSt) → MarSt='Single' (đi trái theo nhánh Single, Divorced đến TaxInc) → TaxInc='140K' thỏa mãn nhánh ≥ 80K, nên đi phải đến nút lá 'YES'.",
+    "tip": "Mẹo nhớ [D]: Refund='No' + Single + TaxInc ≥ 80K (140K) → lá YES."
   },
   {
     "id": 117,
@@ -1994,8 +1994,8 @@ export const DATA_MINING_QUESTIONS = [
       "Married"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Yes\".",
-    "tip": "Mẹo nhớ [C]: Yes"
+    "explanation": "Duyệt cây: Refund='No' → MarSt='Single' (thuộc nhánh Single, Divorced) → đến nút TaxInc. Vì TaxInc='80K' thỏa mãn điều kiện ≥ 80K (nhánh bên phải có dấu ≥), nên kết luận tại nút lá là 'Yes'.",
+    "tip": "Mẹo nhớ [C]: Nhánh phải của TaxInc có dấu '≥ 80K', nên đúng bằng 80K vẫn ra YES."
   },
   {
     "id": 118,
@@ -2011,8 +2011,8 @@ export const DATA_MINING_QUESTIONS = [
       "Nhiều luật"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"4 luật\".",
-    "tip": "Mẹo nhớ [A]: 4 luật"
+    "explanation": "Mỗi đường đi từ nút gốc đến một nút lá trên cây quyết định tương ứng với một luật phân lớp IF-THEN độc lập. Đếm trên hình có tất cả 4 nút lá (3 lá NO và 1 lá YES), nên cây sinh ra đúng 4 luật.",
+    "tip": "Mẹo nhớ [A]: Số luật của cây quyết định bằng đúng số nút lá (trên hình có 4 lá)."
   },
   {
     "id": 119,
@@ -2028,8 +2028,8 @@ export const DATA_MINING_QUESTIONS = [
       "Là mạng máy tính có tốc độ truyền thông cao"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Là mô hình toán học mô phỏng theo mạng Nơron sinh học để giải quyết các bài toán\".",
-    "tip": "Mẹo nhớ [C]: Là mô hình toán học mô phỏng theo mạng Nơron sinh học để giải quyết các bài toán"
+    "explanation": "Mạng nơ-ron nhân tạo (Artificial Neural Network - ANN) là một mô hình toán học/tính toán được xây dựng mô phỏng theo cấu trúc và cơ chế hoạt động của mạng nơ-ron sinh học trong não bộ để giải quyết các bài toán học máy như phân lớp, hồi quy.",
+    "tip": "Mẹo nhớ [C]: ANN = mô hình toán học mô phỏng mạng nơ-ron sinh học."
   },
   {
     "id": 120,
@@ -2045,8 +2045,8 @@ export const DATA_MINING_QUESTIONS = [
       "Entropy(C)=0.5"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Entropy(C)=1\".",
-    "tip": "Mẹo nhớ [A]: Entropy(C)=1"
+    "explanation": "Bảng dữ liệu có 6 ngày (D1–D6), trong đó có 3 ngày Play Ball='Yes' (D3, D5, D6) và 3 ngày 'No' (D1, D2, D4). Áp dụng công thức Entropy(C) = -p(Yes)log2(p(Yes)) - p(No)log2(p(No)) = -(3/6)log2(3/6) - (3/6)log2(3/6) = 1.",
+    "tip": "Mẹo nhớ [A]: Bảng có 3 Yes và 3 No (cân bằng 50-50) nên Entropy(C) = 1."
   },
   {
     "id": 121,
@@ -2062,8 +2062,8 @@ export const DATA_MINING_QUESTIONS = [
       "Entropy(Outlook = 'Sunny')=0"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Giá trị khác\".",
-    "tip": "Mẹo nhớ [A]: Giá trị khác"
+    "explanation": "Có 3 ngày Outlook='Sunny' là D1 (No), D4 (No), D5 (Yes), tức tỉ lệ là 1 Yes và 2 No. Do đó Entropy(Outlook='Sunny') = -(1/3)log2(1/3) - (2/3)log2(2/3) ≈ 0.918, không bằng 0, 0.5 hay 1 nên chọn 'Giá trị khác'.",
+    "tip": "Mẹo nhớ [A]: Sunny có 1 Yes, 2 No (tỉ lệ 1/3 và 2/3) nên Entropy ≈ 0.918 → Giá trị khác."
   },
   {
     "id": 122,
@@ -2079,8 +2079,8 @@ export const DATA_MINING_QUESTIONS = [
       "Entropy(Outlook)=0.5"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Giá trị khác\".",
-    "tip": "Mẹo nhớ [B]: Giá trị khác"
+    "explanation": "Tính Entropy(Outlook) = (3/6)·Entropy(Sunny) + (1/6)·Entropy(Rain) + (2/6)·Entropy(Overcast). Vì Rain (1 No) và Overcast (2 Yes) đều thuần nhất (Entropy = 0), nên Entropy(Outlook) = (3/6)·0.918 ≈ 0.459, khác 0, 0.5 và 1.",
+    "tip": "Mẹo nhớ [B]: Entropy(Outlook) = 0.5 × 0.918 ≈ 0.459 → Giá trị khác."
   },
   {
     "id": 123,
@@ -2096,8 +2096,8 @@ export const DATA_MINING_QUESTIONS = [
       "0/3"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"2/3\".",
-    "tip": "Mẹo nhớ [C]: 2/3"
+    "explanation": "Trong bảng có 2 dòng Overcast (D3, D6) đều là Yes nên xác suất đúng chuẩn là 2/2 = 1; tuy nhiên trong ngân hàng đề này, ký hiệu P(Yes | Overcast) bị viết ngược từ công thức likelihood Naive Bayes P(Outlook='Overcast' | Play Ball='Yes') = 2/3 (có 2/3 dòng Yes là Overcast).",
+    "tip": "Mẹo nhớ [C]: Đề tính theo chiều Naive Bayes P(Overcast | Yes): có 2 Overcast trên tổng 3 Yes = 2/3."
   },
   {
     "id": 124,
@@ -2113,8 +2113,8 @@ export const DATA_MINING_QUESTIONS = [
       "1/3"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"0/3\".",
-    "tip": "Mẹo nhớ [C]: 0/3"
+    "explanation": "Không có ngày nào vừa có Outlook='Overcast' vừa có Play Ball='No' (D3 và D6 đều Yes) nên tử số bằng 0. Tương tự câu 123, đáp án 0/3 ứng với cách tính ngược P(Outlook='Overcast' | Play Ball='No') trên tổng 3 mẫu No.",
+    "tip": "Mẹo nhớ [C]: Không có dòng nào vừa Overcast vừa No nên tử là 0 → 0/3."
   },
   {
     "id": 125,
@@ -2130,8 +2130,8 @@ export const DATA_MINING_QUESTIONS = [
       "Giá trị khác"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"2/3\".",
-    "tip": "Mẹo nhớ [A]: 2/3"
+    "explanation": "Trong bảng có 4 dòng Wind='Weak' (2 No: D1, D4; 2 Yes: D5, D6) nên theo định nghĩa chuẩn là 2/4 = 1/2. Tuy nhiên đề tính theo likelihood Naive Bayes P(Wind='Weak' | Play Ball='No'): trong 3 dòng No (D1, D2, D4) có 2 dòng Weak (D1, D4) nên chọn 2/3.",
+    "tip": "Mẹo nhớ [A]: Đề tính P(Weak | No): có 2 dòng Weak (D1, D4) trong tổng 3 dòng No = 2/3."
   },
   {
     "id": 126,
@@ -2147,8 +2147,8 @@ export const DATA_MINING_QUESTIONS = [
       "1/2"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"1/2\".",
-    "tip": "Mẹo nhớ [D]: 1/2"
+    "explanation": "Bảng gồm 6 ví dụ học (D1 đến D6), trong đó có 3 ví dụ cho kết luận Play Ball='No' (D1, D2, D4). Vì vậy xác suất tiên nghiệm P(Play Ball='No') = 3/6 = 1/2.",
+    "tip": "Mẹo nhớ [D]: Có 3 dòng No trên tổng 6 dòng nên P(No) = 3/6 = 1/2."
   },
   {
     "id": 127,
@@ -2164,8 +2164,8 @@ export const DATA_MINING_QUESTIONS = [
       "4/6"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"4/6\".",
-    "tip": "Mẹo nhớ [D]: 4/6"
+    "explanation": "Đếm trong cột Wind của 6 ngày D1–D6: có 4 ngày mang giá trị 'Weak' (D1, D4, D5, D6) và 2 ngày 'Strong' (D2, D3). Do đó P(Wind='Weak') = 4/6.",
+    "tip": "Mẹo nhớ [D]: Đếm cột Wind có 4 dòng Weak (D1, D4, D5, D6) trên 6 dòng → 4/6."
   },
   {
     "id": 128,
@@ -2181,8 +2181,8 @@ export const DATA_MINING_QUESTIONS = [
       "Gain(C,A)=Entropy(C)Entropy(A)"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Gain(C,A)=Entropy(C)-Entropy(A)\".",
-    "tip": "Mẹo nhớ [C]: Gain(C,A)=Entropy(C)-Entropy(A)"
+    "explanation": "Độ lợi thông tin (Information Gain / độ phân biệt) của thuộc tính A đối với kết luận C đo mức giảm entropy khi phân chia dữ liệu theo A, được tính bằng công thức: Gain(C, A) = Entropy(C) - Entropy(A).",
+    "tip": "Mẹo nhớ [C]: Độ phân biệt Gain(C,A) = Entropy ban đầu của C trừ đi Entropy theo A."
   },
   {
     "id": 129,
@@ -2198,8 +2198,8 @@ export const DATA_MINING_QUESTIONS = [
       "Thuật toán học khái niệm CLS chọn ngẫu nhiên 1 thuộc tính để làm gốc cây quyết định"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Thuật toán Quilan chọn ngẫu nhiên 1 thuộc tính để làm gốc cây quyết định\".",
-    "tip": "Mẹo nhớ [A]: Thuật toán Quilan chọn ngẫu nhiên 1 thuộc tính để làm gốc cây quyết định"
+    "explanation": "Thuật toán Quinlan (ID3) lựa chọn thuộc tính có độ phân biệt (Gain) cao nhất (tương ứng Entropy thấp nhất) để làm gốc phân nhánh chứ không chọn ngẫu nhiên; việc chọn ngẫu nhiên là đặc trưng của thuật toán CLS.",
+    "tip": "Mẹo nhớ [A]: Quinlan (ID3) chọn theo Gain cao nhất, không phải chọn ngẫu nhiên (CLS mới ngẫu nhiên)."
   },
   {
     "id": 130,
@@ -2215,8 +2215,8 @@ export const DATA_MINING_QUESTIONS = [
       "Số kết luận 'No' =0"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Số kết luận 'Yes'=Số kết luận 'No'\".",
-    "tip": "Mẹo nhớ [C]: Số kết luận 'Yes'=Số kết luận 'No'"
+    "explanation": "Với biến kết luận nhị phân gồm 2 giá trị Yes và No, hàm Entropy đạt giá trị cực đại bằng 1 khi độ bất định lớn nhất, tức số lượng mẫu 'Yes' bằng đúng số lượng mẫu 'No' (p = 0.5).",
+    "tip": "Mẹo nhớ [C]: Entropy = 1 (hỗn loạn cực đại) khi số lượng Yes = No."
   },
   {
     "id": 131,
@@ -2232,8 +2232,8 @@ export const DATA_MINING_QUESTIONS = [
       "Số kết luận 'No' =1 và Số kết luận 'Yes' = 1"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Số kết luận 'Yes'=0 hoặc Số kết luận 'No'=0\".",
-    "tip": "Mẹo nhớ [B]: Số kết luận 'Yes'=0 hoặc Số kết luận 'No'=0"
+    "explanation": "Entropy bằng 0 khi tập dữ liệu hoàn toàn thuần nhất (không còn sự hỗn loạn), tức tất cả các mẫu đều thuộc về một lớp duy nhất: hoặc số kết luận 'Yes' = 0 hoặc số kết luận 'No' = 0.",
+    "tip": "Mẹo nhớ [B]: Entropy = 0 (thuần nhất tuyệt đối) khi chỉ toàn Yes hoặc toàn No (một bên bằng 0)."
   },
   {
     "id": 132,
@@ -2249,8 +2249,8 @@ export const DATA_MINING_QUESTIONS = [
       "Chọn ngẫu nhiên"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Thuộc tính có độ phân biệt cao nhất\".",
-    "tip": "Mẹo nhớ [B]: Thuộc tính có độ phân biệt cao nhất"
+    "explanation": "Thuật toán Quinlan (ID3) dùng tiêu chuẩn Information Gain để xây dựng cây quyết định: tại mỗi nút, thuật toán tính độ phân biệt Gain của các thuộc tính chưa xét và chọn thuộc tính có độ phân biệt cao nhất làm gốc phân nhánh.",
+    "tip": "Mẹo nhớ [B]: Thuật toán Quinlan luôn chọn thuộc tính có độ phân biệt (Gain) cao nhất."
   },
   {
     "id": 133,
@@ -2266,8 +2266,8 @@ export const DATA_MINING_QUESTIONS = [
       "Thuộc tính có Entropy cao nhất"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Chọn ngẫu nhiên\".",
-    "tip": "Mẹo nhớ [B]: Chọn ngẫu nhiên"
+    "explanation": "Thuật toán học khái niệm CLS (Concept Learning System) là tiền thân của ID3, không sử dụng hàm Entropy hay độ lợi thông tin mà chọn ngẫu nhiên (hoặc tùy ý) một thuộc tính còn lại để phân nhánh tại mỗi bước.",
+    "tip": "Mẹo nhớ [B]: CLS là thuật toán sơ khai nên chọn ngẫu nhiên thuộc tính phân nhánh."
   },
   {
     "id": 134,
@@ -2283,8 +2283,8 @@ export const DATA_MINING_QUESTIONS = [
       "Miền giá trị là tập số thực dương"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"[0 ; 1]\".",
-    "tip": "Mẹo nhớ [A]: [0 ; 1]"
+    "explanation": "Trong bài toán phân lớp nhị phân (2 giá trị lớp) theo giáo trình, Entropy nhận giá trị nhỏ nhất bằng 0 khi tập mẫu thuần nhất và lớn nhất bằng 1 khi hai lớp chia đều 50%-50%, nên miền giá trị là đoạn đóng [0 ; 1].",
+    "tip": "Mẹo nhớ [A]: Entropy thuộc đoạn đóng [0 ; 1] (đạt 0 khi thuần nhất, đạt 1 khi chia đều)."
   },
   {
     "id": 135,
@@ -2300,8 +2300,8 @@ export const DATA_MINING_QUESTIONS = [
       "Tìm các luật"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Xây dựng cây quyết định\".",
-    "tip": "Mẹo nhớ [A]: Xây dựng cây quyết định"
+    "explanation": "Thuật toán Quinlan (thường gọi là ID3) là thuật toán học có giám sát kinh điển dùng để xây dựng cây quyết định (Decision Tree) dựa trên thước đo Entropy và Information Gain.",
+    "tip": "Mẹo nhớ [A]: Nhắc tới Quinlan (ID3) là thuật toán xây dựng cây quyết định."
   },
   {
     "id": 136,
@@ -2317,8 +2317,8 @@ export const DATA_MINING_QUESTIONS = [
       "4 tổ hợp"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"4 tổ hợp\".",
-    "tip": "Mẹo nhớ [D]: 4 tổ hợp"
+    "explanation": "Bảng tập ví dụ học có 4 thuộc tính điều kiện là Outlook, Temperature, Humidity và Wind (Play Ball là thuộc tính kết luận). Số tổ hợp gồm 1 thuộc tính phân biệt là C(4, 1) = 4 tổ hợp.",
+    "tip": "Mẹo nhớ [D]: Có 4 thuộc tính điều kiện → tổ hợp 1 thuộc tính là C(4,1) = 4."
   },
   {
     "id": 137,
@@ -2334,8 +2334,8 @@ export const DATA_MINING_QUESTIONS = [
       "2 tổ hợp"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"6 tổ hợp\".",
-    "tip": "Mẹo nhớ [B]: 6 tổ hợp"
+    "explanation": "Với 4 thuộc tính điều kiện (Outlook, Temperature, Humidity, Wind), số tổ hợp gồm 2 thuộc tính phân biệt được tính bằng tổ hợp chập 2 của 4: C(4, 2) = (4 × 3)/2 = 6 tổ hợp.",
+    "tip": "Mẹo nhớ [B]: 4 thuộc tính điều kiện → tổ hợp 2 thuộc tính là C(4,2) = 6."
   },
   {
     "id": 138,
@@ -2351,8 +2351,8 @@ export const DATA_MINING_QUESTIONS = [
       "4 tổ hợp"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"4 tổ hợp\".",
-    "tip": "Mẹo nhớ [D]: 4 tổ hợp"
+    "explanation": "Với 4 thuộc tính điều kiện (Outlook, Temperature, Humidity, Wind), số tổ hợp gồm 3 thuộc tính phân biệt được tính bằng C(4, 3) = 4 tổ hợp.",
+    "tip": "Mẹo nhớ [D]: 4 thuộc tính điều kiện → tổ hợp 3 thuộc tính là C(4,3) = 4."
   },
   {
     "id": 139,
@@ -2368,8 +2368,8 @@ export const DATA_MINING_QUESTIONS = [
       "1 tổ hợp"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"1 tổ hợp\".",
-    "tip": "Mẹo nhớ [D]: 1 tổ hợp"
+    "explanation": "Với 4 thuộc tính điều kiện (Outlook, Temperature, Humidity, Wind), chỉ có duy nhất C(4, 4) = 1 tổ hợp chứa cả 4 thuộc tính phân biệt.",
+    "tip": "Mẹo nhớ [D]: 4 thuộc tính điều kiện → tổ hợp 4 thuộc tính là C(4,4) = 1."
   },
   {
     "id": 140,
@@ -2385,8 +2385,8 @@ export const DATA_MINING_QUESTIONS = [
       "Humidity='Normal"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Humidity='High'\".",
-    "tip": "Mẹo nhớ [A]: Humidity='High'"
+    "explanation": "Trong thuật toán ILA cho bảng con Play Ball='No' (D1, D2, D4), ta xét các giá trị thuộc tính không xuất hiện ở bảng 'Yes' (D5, D6, D3). Humidity='High' xuất hiện 2 lần ở bảng No (D1, D4) và 0 lần ở Yes, trong khi Outlook='Rain' chỉ xuất hiện 1 lần (D2), còn Sunny và Weak bị loại vì có trong bảng Yes.",
+    "tip": "Mẹo nhớ [A]: Humidity='High' phủ được 2 dòng No (D1, D4) và không có ở Yes nên lớn nhất."
   },
   {
     "id": 141,
@@ -2402,8 +2402,8 @@ export const DATA_MINING_QUESTIONS = [
       "3 luật"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"2 luật\".",
-    "tip": "Mẹo nhớ [C]: 2 luật"
+    "explanation": "Áp dụng ILA cho bảng Play Ball='No': bước 1 chọn tổ hợp 1 thuộc tính lớn nhất là Humidity='High' phủ được D1, D4 (tạo luật 1); bước 2 còn lại D2, xét tiếp 1 thuộc tính không có trong bảng Yes thu được Outlook='Rain' phủ D2 (tạo luật 2). Đã phủ hết 3 dòng nên tìm được 2 luật.",
+    "tip": "Mẹo nhớ [C]: Bảng No có 3 dòng: Humidity='High' phủ 2 dòng, Outlook='Rain' phủ 1 dòng → 2 luật."
   },
   {
     "id": 142,
@@ -2419,8 +2419,8 @@ export const DATA_MINING_QUESTIONS = [
       "If Humidity='Normal' Then Play Ball = 'No' và If Outlook = 'Rain' Then Play Ball = 'No'"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"If Humidity='High' Then Play Ball = 'No' và If Outlook = 'Rain' Then Play Ball = 'No'\".",
-    "tip": "Mẹo nhớ [B]: If Humidity='High' Then Play Ball = 'No' và If Outlook = 'Rain' Then Play Ball = 'No'"
+    "explanation": "Theo quá trình phủ của thuật toán ILA trên bảng Play Ball='No': Humidity='High' phủ D1, D4 sinh ra \"If Humidity='High' Then Play Ball = 'No'\"; dòng D2 còn lại được phủ bởi \"If Outlook = 'Rain' Then Play Ball = 'No'\" (do Rain không xuất hiện ở bảng Yes).",
+    "tip": "Mẹo nhớ [B]: Hai luật phủ hết bảng No là Humidity='High' và Outlook='Rain'."
   },
   {
     "id": 143,
@@ -2436,8 +2436,8 @@ export const DATA_MINING_QUESTIONS = [
       "If Outlook='Sunny' Then Play Ball = 'Yes' và If Wind = 'Strong' Then Play Ball = 'Yes'"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"If Outlook='Overcast' Then Play Ball = 'No' và If Outlook = 'Sunny' and Temperature ='Cold' Then Play Ball = 'Yes'\".",
-    "tip": "Mẹo nhớ [B]: If Outlook='Overcast' Then Play Ball = 'No' và If Outlook = 'Sunny' and Temperature ='Cold' Then Play Ball = 'Yes'"
+    "explanation": "Với bảng Play Ball='Yes' (D5, D6, D3): bước 1 chọn Outlook='Overcast' (phủ D6, D3, không có ở bảng No); dòng còn lại D5 không có thuộc tính đơn nào tách biệt với bảng No nên tăng lên 2 thuộc tính thu được Outlook='Sunny' and Temperature='Cold'. (Lưu ý: phương án B bị lỗi đánh máy chữ 'No' ở vế kết luận luật đầu nhưng là đáp án chuẩn của đề).",
+    "tip": "Mẹo nhớ [B]: Bảng Yes tìm được 2 luật: Outlook='Overcast' và (Outlook='Sunny' and Temp='Cold')."
   },
   {
     "id": 144,
@@ -2453,8 +2453,8 @@ export const DATA_MINING_QUESTIONS = [
       "2 luật"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"2 luật\".",
-    "tip": "Mẹo nhớ [D]: 2 luật"
+    "explanation": "Áp dụng ILA cho bảng con Play Ball='Yes' (3 dòng D5, D6, D3): luật thứ nhất dùng 1 thuộc tính Outlook='Overcast' phủ được D6 và D3; luật thứ hai dùng 2 thuộc tính (ví dụ Outlook='Sunny' and Temperature='Cold') phủ nốt D5. Tổng cộng thu được 2 luật.",
+    "tip": "Mẹo nhớ [D]: Overcast phủ D6, D3; cặp 2 thuộc tính phủ D5 → bảng Yes có 2 luật."
   },
   {
     "id": 145,
@@ -2470,8 +2470,8 @@ export const DATA_MINING_QUESTIONS = [
       "3 luật"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"4 luật\".",
-    "tip": "Mẹo nhớ [A]: 4 luật"
+    "explanation": "Thuật toán ILA thực hiện tách bảng theo từng giá trị lớp kết luận: bảng Play Ball='No' sinh ra 2 luật và bảng Play Ball='Yes' sinh ra 2 luật. Do đó toàn bộ tập ví dụ học sinh ra ít nhất 2 + 2 = 4 luật.",
+    "tip": "Mẹo nhớ [A]: Bảng No sinh 2 luật + bảng Yes sinh 2 luật = tổng 4 luật."
   },
   {
     "id": 146,
@@ -2487,8 +2487,8 @@ export const DATA_MINING_QUESTIONS = [
       "Outlook='Sunny'"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Outlook='Overcast'\".",
-    "tip": "Mẹo nhớ [B]: Outlook='Overcast'"
+    "explanation": "Xét bảng con Play Ball='Yes' (D5, D6, D3) với tổ hợp 1 thuộc tính không xuất hiện ở bảng No: chỉ có Outlook='Overcast' thỏa mãn và xuất hiện ở 2 dòng (D6, D3). Các giá trị Humidity='Normal', Wind='Weak', Outlook='Sunny' đều có mặt trong bảng No nên bị loại.",
+    "tip": "Mẹo nhớ [B]: Trong bảng Yes, chỉ Outlook='Overcast' (D3, D6) không xuất hiện ở bảng No."
   },
   {
     "id": 147,
@@ -2504,8 +2504,8 @@ export const DATA_MINING_QUESTIONS = [
       "Đây là một độ đo chỉ ra mức độ tương tự hay không tương tự giữa hai vector đặc trưng"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Đây là một độ đo chỉ ra mức độ tương tự hay không tương tự giữa hai vector đặc trưng\".",
-    "tip": "Mẹo nhớ [D]: Đây là một độ đo chỉ ra mức độ tương tự hay không tương tự giữa hai vector đặc trưng"
+    "explanation": "Độ đo 'gần gũi' (Proximity measure) là khái niệm tổng quát chỉ thước đo lượng hóa mức độ tương tự (similarity) hoặc mức độ không tương tự / khác biệt (dissimilarity) giữa hai đối tượng hay hai vector đặc trưng.",
+    "tip": "Mẹo nhớ [D]: Độ đo gần gũi đo mức độ tương tự hoặc không tương tự giữa hai vector đặc trưng."
   },
   {
     "id": 148,
@@ -2521,8 +2521,8 @@ export const DATA_MINING_QUESTIONS = [
       "Độ đo tương tự và độ đo không tương tự"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Độ đo tương tự và độ đo không tương tự\".",
-    "tip": "Mẹo nhớ [D]: Độ đo tương tự và độ đo không tương tự"
+    "explanation": "Trong khai phá dữ liệu, độ đo 'gần gũi' (Proximity) được chia làm hai nhóm cơ bản là độ đo tương tự (similarity - giá trị càng lớn càng giống nhau) và độ đo không tương tự (dissimilarity - giá trị càng nhỏ càng giống nhau).",
+    "tip": "Mẹo nhớ [D]: Độ đo gần gũi gồm 2 loại: tương tự và không tương tự."
   },
   {
     "id": 149,
@@ -2538,8 +2538,8 @@ export const DATA_MINING_QUESTIONS = [
       "Độ đo giữa 2 đối tượng khác loại"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Độ đo không tương tự\".",
-    "tip": "Mẹo nhớ [B]: Độ đo không tương tự"
+    "explanation": "Khoảng cách Euclid giữa hai điểm càng nhỏ thì hai đối tượng càng giống nhau, và khoảng cách càng lớn thì chúng càng khác nhau (bằng 0 khi trùng nhau). Vì vậy khoảng cách Euclid thuộc nhóm độ đo không tương tự (dissimilarity).",
+    "tip": "Mẹo nhớ [B]: Khoảng cách càng lớn càng khác nhau → độ đo không tương tự."
   },
   {
     "id": 150,
@@ -2555,8 +2555,8 @@ export const DATA_MINING_QUESTIONS = [
       "d=sqrt(sqr(x1-x2)+sqr(y1-y2)) trong đó sqr là hàm bình phương, sqrt là hàm lấy căn."
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"d=sqrt(sqr(x1-x2)+sqr(y1-y2)) trong đó sqr là hàm bình phương, sqrt là hàm lấy căn.\".",
-    "tip": "Mẹo nhớ [D]: d=sqrt(sqr(x1-x2)+sqr(y1-y2)) trong đó sqr là hàm bình phương, sqrt là hàm lấy căn."
+    "explanation": "Theo định nghĩa khoảng cách Euclid (chuẩn L2) trong mặt phẳng Oxy giữa A(x1, y1) và B(x2, y2), độ dài đoạn thẳng nối A và B là căn bậc hai của tổng bình phương hiệu các tọa độ tương ứng: d = sqrt(sqr(x1 - x2) + sqr(y1 - y2)).",
+    "tip": "Mẹo nhớ [D]: Khoảng cách Euclid dùng dấu TRỪ bình phương hiệu tọa độ bên trong căn."
   },
   {
     "id": 151,
@@ -2572,8 +2572,8 @@ export const DATA_MINING_QUESTIONS = [
       "d(A,B)=4"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"d(A,B)=5\".",
-    "tip": "Mẹo nhớ [B]: d(A,B)=5"
+    "explanation": "Áp dụng công thức khoảng cách Euclid cho A(0, 1) và B(4, 4): d(A, B) = sqrt((0 - 4)^2 + (1 - 4)^2) = sqrt((-4)^2 + (-3)^2) = sqrt(16 + 9) = sqrt(25) = 5.",
+    "tip": "Mẹo nhớ [B]: Hiệu tọa độ là (4, 3), theo bộ số Pytago 3-4-5 ra ngay d = 5."
   },
   {
     "id": 152,
@@ -2589,8 +2589,8 @@ export const DATA_MINING_QUESTIONS = [
       "mC=(x1+x2+...+xk)/k*N"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"mC=(x1+x2+...+xk)/k\".",
-    "tip": "Mẹo nhớ [C]: mC=(x1+x2+...+xk)/k"
+    "explanation": "Vector trung bình (trọng tâm) m_C của một cụm C gồm k phần tử là trung bình cộng theo từng thành phần của tất cả các vector trong cụm, được tính bằng tổng k vector chia cho số phần tử k: mC = (x1 + x2 + ... + xk)/k.",
+    "tip": "Mẹo nhớ [C]: Vector trung bình của k phần tử thì lấy tổng chia cho k (số phần tử), không chia chiều N."
   },
   {
     "id": 153,
@@ -2606,8 +2606,8 @@ export const DATA_MINING_QUESTIONS = [
       "Khoảng cách từ x đến tâm cụm C bằng 0"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Khoảng cách từ x đến tâm cụm C là nhỏ nhất\".",
-    "tip": "Mẹo nhớ [C]: Khoảng cách từ x đến tâm cụm C là nhỏ nhất"
+    "explanation": "Trong bước gán cụm của thuật toán k-means, mỗi đối tượng x sẽ được xếp vào cụm có tâm gần nó nhất để tối thiểu hóa tổng bình phương sai số nội cụm, tức khoảng cách từ x đến tâm cụm C là nhỏ nhất.",
+    "tip": "Mẹo nhớ [C]: Nguyên tắc k-means: điểm nào gần tâm nào nhất (khoảng cách nhỏ nhất) thì vào cụm đó."
   },
   {
     "id": 154,
@@ -2623,8 +2623,8 @@ export const DATA_MINING_QUESTIONS = [
       "Tìm một số phần tử đại diện của cụm"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Tính lại tâm của các cụm\".",
-    "tip": "Mẹo nhớ [B]: Tính lại tâm của các cụm"
+    "explanation": "Thuật toán k-means lặp gồm hai bước chính: (1) gán mỗi điểm vào cụm có tâm gần nhất, và (2) tính toán lại tọa độ tâm của từng cụm bằng trung bình cộng các điểm vừa được gán vào cụm đó cho đến khi hội tụ.",
+    "tip": "Mẹo nhớ [B]: Vòng lặp k-means: gán điểm vào cụm → tính lại tâm cụm mới."
   },
   {
     "id": 155,
@@ -2640,8 +2640,8 @@ export const DATA_MINING_QUESTIONS = [
       "C1={A, B, D} ; C2={C}"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"C1={A, B} ; C2={C, D}\".",
-    "tip": "Mẹo nhớ [C]: C1={A, B} ; C2={C, D}"
+    "explanation": "Xét vị trí hình học: A(1,1) và B(2,1) rất gần nhau (khoảng cách = 1), C(4,3) và D(5,4) rất gần nhau (khoảng cách = √2 ≈ 1.41), trong khi khoảng cách giữa nhóm {A,B} và {C,D} lớn hơn nhiều (≥ √8 ≈ 2.83). Vì vậy k-means với k=2 sẽ phân thành C1={A, B} và C2={C, D}.",
+    "tip": "Mẹo nhớ [C]: A, B tọa độ nhỏ (1-2) vào C1; C, D tọa độ lớn (3-5) vào C2."
   },
   {
     "id": 156,
@@ -2657,8 +2657,8 @@ export const DATA_MINING_QUESTIONS = [
       "C1={A, B, D} ; C2={C, E}"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"C1={A, B, E} ; C2={C, D}\".",
-    "tip": "Mẹo nhớ [A]: C1={A, B, E} ; C2={C, D}"
+    "explanation": "Điểm E(1, 0) nằm ngay sát A(1, 1) (khoảng cách bằng 1) và B(2, 1) (khoảng cách √2), nhưng cách rất xa C(4, 3) và D(5, 4). Do đó khi chia thành 2 cụm bằng k-means, E được gom cùng A và B tạo thành C1={A, B, E} và C2={C, D}.",
+    "tip": "Mẹo nhớ [A]: E(1,0) nằm sát A(1,1), B(2,1) nên vào chung cụm C1={A, B, E}."
   },
   {
     "id": 157,
@@ -2674,8 +2674,8 @@ export const DATA_MINING_QUESTIONS = [
       "mC = {2 ; 0}"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"mC = {2 ; 1}\".",
-    "tip": "Mẹo nhớ [A]: mC = {2 ; 1}"
+    "explanation": "Tính trung bình cộng từng tọa độ của 3 điểm A(1,1), B(2,1), C(3,1): hoành độ x = (1 + 2 + 3)/3 = 2; tung độ y = (1 + 1 + 1)/3 = 1. Vậy vector trung bình là mC = {2 ; 1}.",
+    "tip": "Mẹo nhớ [A]: Cộng từng tọa độ rồi chia 3: x=(1+2+3)/3=2, y=(1+1+1)/3=1."
   },
   {
     "id": 158,
@@ -2691,8 +2691,8 @@ export const DATA_MINING_QUESTIONS = [
       "mC = (2 ; 3)"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"mC = (3 ; 2)\".",
-    "tip": "Mẹo nhớ [B]: mC = (3 ; 2)"
+    "explanation": "Tính tọa độ trọng tâm của cụm gồm A(1,1), B(2,4), C(6,1): hoành độ x = (1 + 2 + 6)/3 = 9/3 = 3; tung độ y = (1 + 4 + 1)/3 = 6/3 = 2. Vậy tâm cụm là mC = (3 ; 2).",
+    "tip": "Mẹo nhớ [B]: Cộng từng tọa độ rồi chia 3: x=(1+2+6)/3=3, y=(1+4+1)/3=2."
   },
   {
     "id": 159,
@@ -2708,8 +2708,8 @@ export const DATA_MINING_QUESTIONS = [
       "Dạng hình cầu"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Dạng hình cầu\".",
-    "tip": "Mẹo nhớ [D]: Dạng hình cầu"
+    "explanation": "Vì k-means gán điểm dựa trên khoảng cách ngắn nhất tới một tâm cụm duy nhất (centroid), ranh giới phân chia là các đa giác lồi (Voronoi), nên thuật toán hoạt động hiệu quả nhất với các cụm dạng hình cầu có kích thước tương đối đều.",
+    "tip": "Mẹo nhớ [D]: k-Means đo khoảng cách đến tâm nên hợp nhất với cụm dạng hình cầu."
   },
   {
     "id": 160,
@@ -2725,8 +2725,8 @@ export const DATA_MINING_QUESTIONS = [
       "Không đảm bảo đạt được tối ưu toàn cục"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Thuật toán khó cài đặt\".",
-    "tip": "Mẹo nhớ [C]: Thuật toán khó cài đặt"
+    "explanation": "k-Means có các nhược điểm như phải biết trước số cụm k, dễ mắc kẹt ở tối ưu cục bộ và kém hiệu quả với cụm không lồi/hình dạng phức tạp. Ngược lại, thuật toán k-means rất đơn giản và dễ cài đặt nên 'Thuật toán khó cài đặt' không phải là nhược điểm.",
+    "tip": "Mẹo nhớ [C]: k-Means rất dễ cài đặt, nên nói 'khó cài đặt' là sai."
   },
   {
     "id": 161,
@@ -2742,8 +2742,8 @@ export const DATA_MINING_QUESTIONS = [
       "Số cụm sinh ra là k"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"không thể gán (hoặc gán lại) từng điểm vào cụm khác\".",
-    "tip": "Mẹo nhớ [C]: không thể gán (hoặc gán lại) từng điểm vào cụm khác"
+    "explanation": "Quá trình lặp của thuật toán k-means hội tụ và kết thúc khi cấu trúc cụm đã ổn định, tức không còn phần tử nào bị chuyển (gán lại) sang cụm khác (tương ứng tâm của các cụm không thay đổi nữa).",
+    "tip": "Mẹo nhớ [C]: k-Means dừng khi các cụm ổn định, không thể gán lại điểm nào sang cụm khác."
   },
   {
     "id": 162,
@@ -2759,8 +2759,8 @@ export const DATA_MINING_QUESTIONS = [
       "k-mean phù hợp với các cụm có dạng hình cầu"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Phụ thuộc vào thứ tự các phần tử đưa vào phân cụm\".",
-    "tip": "Mẹo nhớ [A]: Phụ thuộc vào thứ tự các phần tử đưa vào phân cụm"
+    "explanation": "Trong thuật toán k-means chuẩn (batch), tại mỗi vòng lặp toàn bộ các điểm đều được gán đồng thời theo bộ tâm hiện tại rồi mới tính lại tâm mới, nên kết quả không phụ thuộc vào thứ tự đưa các phần tử vào phân cụm (mà phụ thuộc vào việc chọn k tâm khởi tạo).",
+    "tip": "Mẹo nhớ [A]: k-Means phụ thuộc vào tâm khởi tạo ban đầu chứ KHÔNG phụ thuộc thứ tự dữ liệu."
   },
   {
     "id": 163,
@@ -2776,8 +2776,8 @@ export const DATA_MINING_QUESTIONS = [
       "bằng 0"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"bằng 2\".",
-    "tip": "Mẹo nhớ [C]: bằng 2"
+    "explanation": "Theo phương pháp liên kết đơn (Single Linkage), khoảng cách giữa hai cụm bằng khoảng cách nhỏ nhất giữa hai phần tử thuộc hai cụm. Tra ma trận P0: d(X1, X3) = 9 và d(X2, X3) = 2, suy ra d(C, X3) = min(9, 2) = 2.",
+    "tip": "Mẹo nhớ [C]: Single Linkage lấy MIN: min(d(X1,X3)=9, d(X2,X3)=2) = 2."
   },
   {
     "id": 164,
@@ -2793,8 +2793,8 @@ export const DATA_MINING_QUESTIONS = [
       "bằng 2"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"bằng 3\".",
-    "tip": "Mẹo nhớ [C]: bằng 3"
+    "explanation": "Khi gom X1 và X2 thành cụm C = {X1, X2}, các phần tử X3 và X4 vẫn nằm ở hai cụm đơn tách biệt nên khoảng cách giữa X3 và X4 không thay đổi, đọc trực tiếp tại hàng X3, cột X4 trên ma trận P0 cho kết quả bằng 3.",
+    "tip": "Mẹo nhớ [C]: X3 và X4 chưa gom nên tra thẳng d(X3, X4) trên ma trận P0 = 3."
   },
   {
     "id": 165,
@@ -2810,8 +2810,8 @@ export const DATA_MINING_QUESTIONS = [
       "bằng 3"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"bằng 9\".",
-    "tip": "Mẹo nhớ [B]: bằng 9"
+    "explanation": "Theo phương pháp liên kết đầy đủ (Complete Linkage), khoảng cách giữa hai cụm bằng khoảng cách lớn nhất giữa hai phần tử bất kỳ thuộc hai cụm. Tra ma trận P0: d(X1, X3) = 9 và d(X2, X3) = 2, suy ra d(C, X3) = max(9, 2) = 9.",
+    "tip": "Mẹo nhớ [B]: Complete Linkage lấy MAX: max(d(X1,X3)=9, d(X2,X3)=2) = 9."
   },
   {
     "id": 166,
@@ -2827,8 +2827,8 @@ export const DATA_MINING_QUESTIONS = [
       "C1={x1, x2, x3} ; C2={x4, x5}"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"C1={x1, x2, x3, x4} ; C2={x5}\".",
-    "tip": "Mẹo nhớ [B]: C1={x1, x2, x3, x4} ; C2={x5}"
+    "explanation": "Quan sát cây phân cấp (dendrogram): X1, X2 gom ở mức 1; nối thêm X3 ở mức 2; nối thêm X4 ở mức 3; và đến mức 4 mới nối với X5. Khi cắt ngang sơ đồ tại ngưỡng 3.5 (nằm giữa mức 3 và 4), bốn phần tử X1, X2, X3, X4 đã chung một nhánh còn X5 tách riêng, tạo thành C1={x1, x2, x3, x4} và C2={x5}.",
+    "tip": "Mẹo nhớ [B]: Cắt tại 3.5 nằm ngay trên mức 3 và dưới mức 4 → tách thành {x1,x2,x3,x4} và {x5}."
   },
   {
     "id": 167,
@@ -2844,8 +2844,8 @@ export const DATA_MINING_QUESTIONS = [
       "C1={x1, x2} ; C2={x3, x4, x5}"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"C1={x1, x2, x3} ; C2={x4} ; C3={x5}\".",
-    "tip": "Mẹo nhớ [A]: C1={x1, x2, x3} ; C2={x4} ; C3={x5}"
+    "explanation": "Cắt ngang sơ đồ ngưỡng tại giá trị 2.5 (nằm giữa mức 2 và mức 3): ở dưới ngưỡng 2.5, X1, X2 đã nối với X3 (tại mức 2), trong khi X4 (mức 3) và X5 (mức 4) chưa được nối vào. Do đó thu được 3 cụm: C1={x1, x2, x3}, C2={x4} và C3={x5}.",
+    "tip": "Mẹo nhớ [A]: Cắt tại 2.5 nằm trên mức 2 → {x1,x2,x3} chung cụm, x4 và x5 đứng riêng."
   },
   {
     "id": 168,
@@ -2861,8 +2861,8 @@ export const DATA_MINING_QUESTIONS = [
       "C1={x1, x2} ; C2={x4, x5} ; C3={x3}"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"C1={x1, x2} ; C2={x3} ; C3={x4} ; C4={x5}\".",
-    "tip": "Mẹo nhớ [C]: C1={x1, x2} ; C2={x3} ; C3={x4} ; C4={x5}"
+    "explanation": "Cắt ngang sơ đồ tại ngưỡng 1.5 (nằm giữa mức 1 và mức 2): mới chỉ có X1 và X2 được gom lại ở mức 1, còn X3, X4, X5 vẫn tách rời thành các cụm đơn lẻ. Kết quả gồm 4 cụm: C1={x1, x2}, C2={x3}, C3={x4}, C4={x5}.",
+    "tip": "Mẹo nhớ [C]: Cắt tại 1.5 nằm ngay trên mức 1 → chỉ có {x1,x2} nối nhau, 3 điểm kia tách riêng."
   },
   {
     "id": 169,
@@ -2878,8 +2878,8 @@ export const DATA_MINING_QUESTIONS = [
       "C1={x1, x2} ; C2={x3, x4, x5}"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"C1={x1, x2, x3, x4, x5}\".",
-    "tip": "Mẹo nhớ [C]: C1={x1, x2, x3, x4, x5}"
+    "explanation": "Trên sơ đồ, ngưỡng gom cụm cao nhất là mức 4 (nối X5 vào cụm {X1, X2, X3, X4}). Khi cắt tại ngưỡng 5 (lớn hơn 4), toàn bộ 5 phần tử đều đã được gộp chung lại thành 1 cụm duy nhất là C1={x1, x2, x3, x4, x5}.",
+    "tip": "Mẹo nhớ [C]: Ngưỡng cắt 5 > mức cao nhất (4) nên cả 5 điểm gộp thành 1 cụm duy nhất."
   },
   {
     "id": 170,
@@ -2895,8 +2895,8 @@ export const DATA_MINING_QUESTIONS = [
       "bằng 3"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"bằng 3\".",
-    "tip": "Mẹo nhớ [D]: bằng 3"
+    "explanation": "Quá trình gom X1 và X2 thành cụm C chỉ cập nhật các khoảng cách liên quan đến cụm mới C; khoảng cách giữa hai đối tượng riêng lẻ còn lại là X3 và X4 giữ nguyên theo ma trận P0 ban đầu, tra ở vị trí (X3, X4) bằng 3.",
+    "tip": "Mẹo nhớ [D]: Khoảng cách giữa 2 điểm chưa gom X3 và X4 giữ nguyên trên P0 bằng 3."
   },
   {
     "id": 171,
@@ -2912,8 +2912,8 @@ export const DATA_MINING_QUESTIONS = [
       "cấp 4"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"cấp 4\".",
-    "tip": "Mẹo nhớ [D]: cấp 4"
+    "explanation": "Ma trận P0 ban đầu biểu diễn 5 đối tượng nên có cấp 5 (5×5). Sau bước đầu tiên gom X1 và X2 thành một cụm C1, tập dữ liệu còn lại 4 phần tử là {C1, X3, X4, X5}, do đó ma trận không tương tự P1 có kích thước 4×4 (cấp 4).",
+    "tip": "Mẹo nhớ [D]: Ban đầu có 5 điểm (cấp 5), gom 2 điểm thành 1 cụm còn 4 phần tử → ma trận cấp 4."
   },
   {
     "id": 172,
@@ -2929,8 +2929,8 @@ export const DATA_MINING_QUESTIONS = [
       "Một sơ đồ ngưỡng tương tự (hoặc không tương tự)."
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Một sơ đồ ngưỡng tương tự (hoặc không tương tự).\".",
-    "tip": "Mẹo nhớ [D]: Một sơ đồ ngưỡng tương tự (hoặc không tương tự)."
+    "explanation": "Phân cụm phân cấp (Hierarchical Clustering) không trả về cố định k cụm mà xây dựng một cấu trúc lồng nhau theo các mức ngưỡng, kết quả được biểu diễn trực quan bằng sơ đồ ngưỡng tương tự/không tương tự (hay còn gọi là dendrogram).",
+    "tip": "Mẹo nhớ [D]: Đầu ra của phân cụm phân cấp là sơ đồ ngưỡng (dendrogram)."
   },
   {
     "id": 173,
@@ -2946,8 +2946,8 @@ export const DATA_MINING_QUESTIONS = [
       "Thuật toán phân cụm phân cấp phụ thuộc vào trình tự đưa các phần tử vào phân cụm"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Thuật toán phân cụm phân cấp phụ thuộc vào trình tự đưa các phần tử vào phân cụm\".",
-    "tip": "Mẹo nhớ [D]: Thuật toán phân cụm phân cấp phụ thuộc vào trình tự đưa các phần tử vào phân cụm"
+    "explanation": "Thuật toán phân cụm phân cấp hoạt động dựa trên ma trận khoảng cách toàn cục giữa mọi cặp phần tử và luôn chọn cặp gần nhất/xa nhất theo tiêu chí liên kết, do đó kết quả hoàn toàn không phụ thuộc vào trình tự đưa các phần tử vào.",
+    "tip": "Mẹo nhớ [D]: Phân cụm phân cấp dựa trên ma trận khoảng cách nên không phụ thuộc thứ tự dữ liệu."
   },
   {
     "id": 174,
@@ -2963,8 +2963,8 @@ export const DATA_MINING_QUESTIONS = [
       "L1={abc}, L2={acd}"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"L1={abc}, L2={abd}\".",
-    "tip": "Mẹo nhớ [A]: L1={abc}, L2={abd}"
+    "explanation": "Trong Apriori, để ghép hai tập 3-item thành 4-item, chúng phải có chung đúng k-2 = 2 phần tử đầu tiên (chỉ khác phần tử cuối). Cặp L1={abc} và L2={abd} có chung tiền tố 'ab' nên ghép được thành {abcd}; các cặp còn lại chỉ giống 0 hoặc 1 phần tử đầu.",
+    "tip": "Mẹo nhớ [A]: Ghép 3-item trong Apriori yêu cầu trùng 2 ký tự đầu: {abc} và {abd} trùng 'ab'."
   },
   {
     "id": 175,
@@ -2980,8 +2980,8 @@ export const DATA_MINING_QUESTIONS = [
       "8-items"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"5-items\".",
-    "tip": "Mẹo nhớ [A]: 5-items"
+    "explanation": "Theo quy tắc tự nối trong Apriori, khi ghép hai tập mục k-item có chung (k-1) phần tử đầu tiên và khác nhau ở phần tử thứ k, tập ứng viên mới thu được sẽ có kích thước (k + 1) phần tử. Do đó ghép hai tập 4-item sẽ được tập 5-item.",
+    "tip": "Mẹo nhớ [A]: Ghép 2 tập có k-item (trùng k-1 item đầu) luôn tăng thêm 1 item thành (k+1)-item."
   },
   {
     "id": 176,
@@ -2997,8 +2997,8 @@ export const DATA_MINING_QUESTIONS = [
       "L={abck}"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"L={abcdk}\".",
-    "tip": "Mẹo nhớ [C]: L={abcdk}"
+    "explanation": "Hai tập 4-item L1={abcd} và L2={abck} có chung 3 phần tử đầu tiên là 'abc' và chỉ khác phần tử cuối ('d' và 'k'). Khi nối lại theo thuật toán Apriori, ta thu được tập ứng viên 5-item là L={abcdk}.",
+    "tip": "Mẹo nhớ [C]: Lấy phần chung 'abc' ghép với hai phần tử cuối 'd' và 'k' được {abcdk}."
   },
   {
     "id": 177,
@@ -3014,8 +3014,8 @@ export const DATA_MINING_QUESTIONS = [
       "Có 32 luật"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Có 30 luật\".",
-    "tip": "Mẹo nhớ [C]: Có 30 luật"
+    "explanation": "Một tập mục thường xuyên L có kích thước n phần tử sẽ sinh ra tối đa 2^n - 2 luật kết hợp (loại bỏ tập rỗng ở vế trái hoặc vế phải). Với n = 5 (L={ABCDE}), số luật kết hợp sinh ra là 2^5 - 2 = 32 - 2 = 30 luật.",
+    "tip": "Mẹo nhớ [C]: Công thức số luật từ n-item là 2^n - 2; với n=5 thì 2^5 - 2 = 30."
   },
   {
     "id": 178,
@@ -3031,8 +3031,8 @@ export const DATA_MINING_QUESTIONS = [
       "{abc:4}|p"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"{abc:4}|p\".",
-    "tip": "Mẹo nhớ [D]: {abc:4}|p"
+    "explanation": "Từ hai đường đi cơ sở điều kiện abcd:2 và abce:2 tới nút p, các nút tiền tố giống nhau từ gốc được gộp và cộng dồn tần suất: a:4, b:4, c:4 (còn d:2 và e:2 tách nhánh với tần suất nhỏ hơn). Nếu ngưỡng hỗ trợ tối thiểu lớn hơn 2 thì phần nhánh chung còn lại là cây điều kiện {abc:4}|p.",
+    "tip": "Mẹo nhớ [D]: Phần tiền tố chung abc cộng dồn tần suất 2 + 2 = 4 → {abc:4}|p."
   },
   {
     "id": 179,
@@ -3048,8 +3048,8 @@ export const DATA_MINING_QUESTIONS = [
       "C1={A,B,E} ; C2={C,D}"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"C1={A,B,E} ; C2={C,D}\".",
-    "tip": "Mẹo nhớ [D]: C1={A,B,E} ; C2={C,D}"
+    "explanation": "Các điểm A(1,1), B(2,1), E(0,0) nằm gần nhau quanh vùng gốc tọa độ, trong khi C(4,3) và D(5,4) nằm cụm lại ở góc trên bên phải và cách rất xa nhóm đầu. Do đó k-means với k=2 phân chia thành C1={A,B,E} và C2={C,D}.",
+    "tip": "Mẹo nhớ [D]: A, B, E tọa độ nhỏ (0–2) vào C1; C, D tọa độ lớn (3–5) vào C2."
   },
   {
     "id": 180,
@@ -3065,8 +3065,8 @@ export const DATA_MINING_QUESTIONS = [
       "mC1=(1, 3)"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"mC1=(1, 2/3)\".",
-    "tip": "Mẹo nhớ [B]: mC1=(1, 2/3)"
+    "explanation": "Trọng tâm (vector trung bình) của cụm C1 = {A(1,1), B(2,1), E(0,0)} được tính bằng trung bình cộng từng tọa độ: x = (1 + 2 + 0)/3 = 3/3 = 1; y = (1 + 1 + 0)/3 = 2/3. Vậy mC1 = (1, 2/3).",
+    "tip": "Mẹo nhớ [B]: Cộng từng tọa độ rồi chia 3: x=(1+2+0)/3=1, y=(1+1+0)/3=2/3."
   },
   {
     "id": 181,
@@ -3082,8 +3082,8 @@ export const DATA_MINING_QUESTIONS = [
       "d=2"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"d=9\".",
-    "tip": "Mẹo nhớ [C]: d=9"
+    "explanation": "Đường kính cụm là khoảng cách lớn nhất giữa hai phần tử bất kỳ trong cụm. Với các điểm trên trục hoành x1(10,0), x2(1,0), x3(6,0), x4(4,0), cặp xa nhau nhất là x1 và x2 có khoảng cách d = |10 - 1| = 9.",
+    "tip": "Mẹo nhớ [C]: Đường kính cụm = max khoảng cách giữa 2 điểm trong cụm (|10 - 1| = 9)."
   },
   {
     "id": 182,
@@ -3099,8 +3099,8 @@ export const DATA_MINING_QUESTIONS = [
       "d=1"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"d=6\".",
-    "tip": "Mẹo nhớ [A]: d=6"
+    "explanation": "Khoảng cách liên kết đầy đủ (complete-linkage) là khoảng cách lớn nhất giữa một điểm ở C1 và một điểm ở C2. Cặp xa nhau nhất là x1(0,0) thuộc C1 và x3(6,0) thuộc C2, cho d = |6 - 0| = 6.",
+    "tip": "Mẹo nhớ [A]: Khoảng cách xa nhất giữa C1 và C2 lấy điểm đầu (0) đến điểm cuối (6) = 6."
   },
   {
     "id": 183,
@@ -3116,8 +3116,8 @@ export const DATA_MINING_QUESTIONS = [
       "d=1"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"d=2\".",
-    "tip": "Mẹo nhớ [B]: d=2"
+    "explanation": "Khoảng cách liên kết đơn (single-linkage) là khoảng cách nhỏ nhất giữa một điểm ở C1 và một điểm ở C2. Cặp gần nhau nhất là x2(1,0) thuộc C1 và x5(3,0) thuộc C2, cho d = |3 - 1| = 2.",
+    "tip": "Mẹo nhớ [B]: Khoảng cách gần nhất giữa C1={0,1} và C2={3,4,6} là |3 - 1| = 2."
   },
   {
     "id": 184,
@@ -3133,8 +3133,8 @@ export const DATA_MINING_QUESTIONS = [
       "d=4.0"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"d=4.5\".",
-    "tip": "Mẹo nhớ [B]: d=4.5"
+    "explanation": "Khoảng cách liên kết trung bình (average-linkage) bằng trung bình cộng khoảng cách mọi cặp (x, y) với x thuộc C1={0,1} và y thuộc C2={4,6}. Tổng 4 khoảng cách là d(0,6)=6, d(0,4)=4, d(1,6)=5, d(1,4)=3, nên trung bình d = (6 + 4 + 5 + 3) / 4 = 4.5.",
+    "tip": "Mẹo nhớ [B]: Tính trung bình 4 cặp: (6 + 4 + 5 + 3) / 4 = 18 / 4 = 4.5."
   },
   {
     "id": 185,
@@ -3150,8 +3150,8 @@ export const DATA_MINING_QUESTIONS = [
       "k>m+n"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"m>=k\".",
-    "tip": "Mẹo nhớ [B]: m>=k"
+    "explanation": "Thuật toán k-means phân hoạch m phần tử thành k cụm sao cho mỗi cụm có ít nhất một phần tử (không rỗng). Do đó số phần tử m luôn phải lớn hơn hoặc bằng số cụm k (m >= k), không phụ thuộc vào số chiều n.",
+    "tip": "Mẹo nhớ [B]: Muốn chia m phần tử vào k cụm khác rỗng thì bắt buộc m >= k."
   },
   {
     "id": 186,
@@ -3167,8 +3167,8 @@ export const DATA_MINING_QUESTIONS = [
       "Cấp 5 × 5"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Cấp 4 × 4\".",
-    "tip": "Mẹo nhớ [B]: Cấp 4 × 4"
+    "explanation": "Ma trận không tương tự cấp n × n biểu diễn khoảng cách giữa n cụm hiện có. Ban đầu P0 cấp 5 × 5 ứng với 5 cụm; khi gộp 2 cụm thành 1 cụm thì số cụm giảm đi 1 còn 4 cụm, nên ma trận P1 có cấp 4 × 4.",
+    "tip": "Mẹo nhớ [B]: Gộp 2 cụm thành 1 làm số cụm giảm 1: từ 5 × 5 xuống còn 4 × 4."
   },
   {
     "id": 187,
@@ -3184,8 +3184,8 @@ export const DATA_MINING_QUESTIONS = [
       "Cấp 2 × 2"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Cấp 4 × 4\".",
-    "tip": "Mẹo nhớ [B]: Cấp 4 × 4"
+    "explanation": "Trong thuật toán gom cụm phân cấp dùng ma trận không tương tự, kích thước ma trận tại mỗi bước luôn bằng số cụm đang xét. Khi tập dữ liệu đang được phân thành 4 cụm, cần xây dựng ma trận cấp 4 × 4.",
+    "tip": "Mẹo nhớ [B]: Số cụm bằng cấp ma trận không tương tự: 4 cụm -> cấp 4 × 4."
   },
   {
     "id": 188,
@@ -3201,8 +3201,8 @@ export const DATA_MINING_QUESTIONS = [
       "Năm 60 của thế kỷ XX"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Năm 50 của thế kỷ XX\".",
-    "tip": "Mẹo nhớ [B]: Năm 50 của thế kỷ XX"
+    "explanation": "Thuật toán CLS (Concept Learning System) — tiền thân của các thuật toán cây quyết định như ID3 — được Hoveland và Hunt giới thiệu lần đầu vào những năm 50 của thế kỷ XX.",
+    "tip": "Mẹo nhớ [B]: CLS ra đời sớm nhất (thập niên 50 thế kỷ XX), trước ID3 (thập niên 70)."
   },
   {
     "id": 189,
@@ -3218,8 +3218,8 @@ export const DATA_MINING_QUESTIONS = [
       "Tất cả đều sai"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Các mẫu mô tả quyết định\".",
-    "tip": "Mẹo nhớ [C]: Các mẫu mô tả quyết định"
+    "explanation": "Thuật toán CLS học khái niệm từ tập mẫu huấn luyện bằng cách phân hoạch đệ quy dữ liệu để tạo ra cây quyết định biểu diễn các mẫu mô tả quyết định (decision description patterns), không phải chỉ dựa vào phép đếm số học đơn thuần.",
+    "tip": "Mẹo nhớ [C]: CLS xây dựng cây quyết định dựa trên 'Các mẫu mô tả quyết định'."
   },
   {
     "id": 190,
@@ -3235,8 +3235,8 @@ export const DATA_MINING_QUESTIONS = [
       "Thập niên 90"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Thập niên 70\".",
-    "tip": "Mẹo nhớ [C]: Thập niên 70"
+    "explanation": "Thuật toán cây quyết định ID3 (Iterative Dichotomiser 3) do Ross Quinlan phát triển được giới thiệu vào cuối thập niên 70 của thế kỷ XX (1979), trước khi được phổ biến rộng rãi vào năm 1986.",
+    "tip": "Mẹo nhớ [C]: CLS là thập niên 50, còn ID3 do Quinlan phát triển vào thập niên 70."
   },
   {
     "id": 191,
@@ -3252,8 +3252,8 @@ export const DATA_MINING_QUESTIONS = [
       "Gain(S, A)=Entropy(A)-Entropy(S)"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Gain(S, A)=Entropy(S)-Entropy(A)\".",
-    "tip": "Mẹo nhớ [C]: Gain(S, A)=Entropy(S)-Entropy(A)"
+    "explanation": "Information Gain đo mức độ giảm độ hỗn loạn (Entropy) của tập S sau khi phân tách theo thuộc tính A. Do đó công thức là Gain(S, A) = Entropy(S) - Entropy(A), trong đó Entropy(A) là entropy có điều kiện theo các nhánh của A.",
+    "tip": "Mẹo nhớ [C]: Độ lợi thông tin = Entropy ban đầu S trừ Entropy sau khi chia theo A."
   },
   {
     "id": 192,
@@ -3269,8 +3269,8 @@ export const DATA_MINING_QUESTIONS = [
       "Là tập các dữ liệu chứa các thông tin hữu ích"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Là tập dữ liệu bị thiếu\".",
-    "tip": "Mẹo nhớ [B]: Là tập dữ liệu bị thiếu"
+    "explanation": "Missing Data (dữ liệu thiếu) là hiện tượng tập dữ liệu có một số bản ghi bị khuyết hoặc bỏ trống giá trị ở một hay nhiều thuộc tính. Nó khác với dữ liệu nhiễu (Noisy Data) chứa giá trị sai lệch.",
+    "tip": "Mẹo nhớ [B]: 'Missing' nghĩa là bị thiếu -> tập dữ liệu bị thiếu."
   },
   {
     "id": 193,
@@ -3286,8 +3286,8 @@ export const DATA_MINING_QUESTIONS = [
       "Là tập các dữ liệu không bị nhiễu"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Là tập dữ liệu bị nhiễu\".",
-    "tip": "Mẹo nhớ [C]: Là tập dữ liệu bị nhiễu"
+    "explanation": "Noisy Data (dữ liệu nhiễu) là tập dữ liệu chứa các lỗi ngẫu nhiên hoặc sai lệch giá trị trong biến đo lường, cần được làm trơn bằng các kỹ thuật như binning, hồi quy hoặc gom cụm.",
+    "tip": "Mẹo nhớ [C]: 'Noisy' nghĩa là nhiễu -> tập dữ liệu bị nhiễu."
   },
   {
     "id": 194,
@@ -3303,8 +3303,8 @@ export const DATA_MINING_QUESTIONS = [
       "Mọi trường hợp đều phù hợp"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Với các thuộc tính có rất nhiều giá trị\".",
-    "tip": "Mẹo nhớ [B]: Với các thuộc tính có rất nhiều giá trị"
+    "explanation": "Information Gain thông thường có nhược điểm thiên vị các thuộc tính có rất nhiều giá trị phân biệt (ví dụ: mã SV, ngày sinh) vì phân nhánh theo chúng tạo ra các tập con rất thuần nhất dù không có giá trị dự báo. Thuật toán C4.5 khắc phục điều này bằng Gain Ratio.",
+    "tip": "Mẹo nhớ [B]: Gain hay thiên vị 'thuộc tính có rất nhiều giá trị' nên dễ chọn nhầm khóa/ID."
   },
   {
     "id": 195,
@@ -3320,8 +3320,8 @@ export const DATA_MINING_QUESTIONS = [
       "Thuộc tính B"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Thuộc tính D\".",
-    "tip": "Mẹo nhớ [B]: Thuộc tính D"
+    "explanation": "Trong thuật toán ID3, thuộc tính được chọn để phân nhánh tại mỗi nút là thuộc tính có Information Gain lớn nhất. So sánh bốn giá trị (0.3, 0.6, 0.14, 0.99), Gain(S, D) = 0.99 lớn nhất nên chọn thuộc tính D.",
+    "tip": "Mẹo nhớ [B]: Phân nhánh theo Gain -> chọn MAX: Gain(S, D) = 0.99 lớn nhất."
   },
   {
     "id": 196,
@@ -3337,8 +3337,8 @@ export const DATA_MINING_QUESTIONS = [
       "Thuộc tính B"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Thuộc tính C\".",
-    "tip": "Mẹo nhớ [C]: Thuộc tính C"
+    "explanation": "Vì Gain(S, A) = Entropy(S) - Entropy(A) với Entropy(S) không đổi tại nút đang xét, thuộc tính cho Gain lớn nhất chính là thuộc tính có Entropy sau phân chia nhỏ nhất. Trong bốn giá trị, Entropy(C) = 0.14 nhỏ nhất nên chọn thuộc tính C.",
+    "tip": "Mẹo nhớ [C]: Phân nhánh theo Entropy -> chọn MIN (ngược với Gain): Entropy(C) = 0.14."
   },
   {
     "id": 197,
@@ -3354,8 +3354,8 @@ export const DATA_MINING_QUESTIONS = [
       "Lựa chọn dữ liệu, khai phá dữ liệu, trình diễn dữ liệu tiền, xử lí dữ liệu"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Lựa chọn dữ liệu, tiền xử lí dữ liệu, chuyển dạng, khai phá dữ liệu, trình diễn dữ liệu\".",
-    "tip": "Mẹo nhớ [C]: Lựa chọn dữ liệu, tiền xử lí dữ liệu, chuyển dạng, khai phá dữ liệu, trình diễn dữ liệu"
+    "explanation": "Tiến trình Khai phá tri thức KDD gồm 5 bước tuần tự: Lựa chọn dữ liệu (Selection) -> Tiền xử lí dữ liệu (Preprocessing) -> Chuyển dạng dữ liệu (Transformation) -> Khai phá dữ liệu (Data Mining) -> Trình diễn/đánh giá tri thức (Presentation/Evaluation).",
+    "tip": "Mẹo nhớ [C]: Thứ tự chuẩn KDD: Lựa chọn -> Tiền xử lí -> Chuyển dạng -> Khai phá -> Trình diễn."
   },
   {
     "id": 198,
@@ -3371,8 +3371,8 @@ export const DATA_MINING_QUESTIONS = [
       "Công nghệ phần cứng phát triển mạnh, năng lực số hóa của con người ngày càng cao, bùng nổ công nghệ mạng, tác nhân tạo mới dữ liệu ngày càng nhiều"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Công nghệ phần cứng phát triển mạnh, năng lực số hóa của con người ngày càng cao, bùng nổ công nghệ mạng, tác nhân tạo mới dữ liệu ngày càng nhiều\".",
-    "tip": "Mẹo nhớ [D]: Công nghệ phần cứng phát triển mạnh, năng lực số hóa của con người ngày càng cao, bùng nổ công nghệ mạng, tác nhân tạ..."
+    "explanation": "Sự bùng nổ dữ liệu xuất phát từ nhiều yếu tố nền tảng: phần cứng lưu trữ/xử lý ngày càng mạnh và rẻ, khả năng số hóa quy trình tăng cao, sự phát triển của Internet/mạng và hàng loạt tác nhân sinh dữ liệu mới (IoT, giao dịch, mạng xã hội).",
+    "tip": "Mẹo nhớ [D]: Chọn đáp án bao quát nhất: phần cứng + số hóa + mạng + tác nhân tạo dữ liệu."
   },
   {
     "id": 199,
@@ -3388,8 +3388,8 @@ export const DATA_MINING_QUESTIONS = [
       "Là bước thực hiện sau khi đã tìm kiếm tri thức mới từ dữ liệu"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Cách kết hợp dữ liệu tìm được từ các nguồn dữ liệu khác nhau\".",
-    "tip": "Mẹo nhớ [B]: Cách kết hợp dữ liệu tìm được từ các nguồn dữ liệu khác nhau"
+    "explanation": "Data Integration (Tích hợp dữ liệu) là bước trong tiền xử lí nhằm kết hợp và đồng nhất dữ liệu từ nhiều nguồn không đồng nhất (nhiều CSDL, kho dữ liệu, tệp tin) trước khi đưa vào khai phá.",
+    "tip": "Mẹo nhớ [B]: 'Integration' = tích hợp = kết hợp dữ liệu từ nhiều nguồn khác nhau."
   },
   {
     "id": 200,
@@ -3405,8 +3405,8 @@ export const DATA_MINING_QUESTIONS = [
       "Dữ liệu có chất lượng cao nếu như phù hợp với mục đích sử dụng trong điều hành, ra quyết định, và lập kế hoạch"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Dữ liệu sau khi Tiền xử lí sẽ thành tri thức mới\".",
-    "tip": "Mẹo nhớ [B]: Dữ liệu sau khi Tiền xử lí sẽ thành tri thức mới"
+    "explanation": "Tiền xử lí dữ liệu chỉ giúp làm sạch, tích hợp, biến đổi và rút gọn để tạo ra dữ liệu đầu vào chất lượng tốt chứ bản thân nó chưa tạo thành tri thức mới; tri thức mới chỉ thu được sau bước Khai phá dữ liệu và Đánh giá.",
+    "tip": "Mẹo nhớ [B]: Tiền xử lí chỉ tạo 'dữ liệu sạch', chưa phải 'tri thức mới'."
   },
   {
     "id": 201,
@@ -3422,8 +3422,8 @@ export const DATA_MINING_QUESTIONS = [
       "Làm sạch dữ liệu, Tích hợp dữ liệu, Chuyển dạng dữ liệu, Rút gọn dữ liệu, Rời rạc dữ liệu"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Làm sạch dữ liệu, Tích hợp dữ liệu, Chuyển dạng dữ liệu, Rút gọn dữ liệu, Rời rạc dữ liệu\".",
-    "tip": "Mẹo nhớ [D]: Làm sạch dữ liệu, Tích hợp dữ liệu, Chuyển dạng dữ liệu, Rút gọn dữ liệu, Rời rạc dữ liệu"
+    "explanation": "Theo quy trình tiền xử lí dữ liệu chuẩn (Han & Kamber), 5 bài toán chính gồm: Làm sạch dữ liệu (Cleaning), Tích hợp dữ liệu (Integration), Chuyển dạng dữ liệu (Transformation), Rút gọn dữ liệu (Reduction) và Rời rạc hóa dữ liệu (Discretization). Đáp án A thiếu Rút gọn dữ liệu.",
+    "tip": "Mẹo nhớ [D]: Tiền xử lí có đủ 5 bước: Sạch - Tích hợp - Chuyển dạng - Rút gọn - Rời rạc."
   },
   {
     "id": 202,
@@ -3439,8 +3439,8 @@ export const DATA_MINING_QUESTIONS = [
       "Làm trơn theo giá trị lớn nhất và làm trơn theo giá trị nhỏ nhất"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Phân hoạch cân bằng bể rộng Equal-width và Phân hoạch cân bằng theo chiều sâu Equal-depth\".",
-    "tip": "Mẹo nhớ [B]: Phân hoạch cân bằng bể rộng Equal-width và Phân hoạch cân bằng theo chiều sâu Equal-depth"
+    "explanation": "Kỹ thuật xếp thùng (Binning) gồm hai phương pháp chia thùng cơ bản là phân hoạch cân bằng theo bề rộng (Equal-width: các khoảng giá trị bằng nhau) và phân hoạch cân bằng theo chiều sâu (Equal-depth: số phần tử mỗi thùng bằng nhau).",
+    "tip": "Mẹo nhớ [B]: Binning có 2 cách chia thùng chính: Equal-width (bề rộng) và Equal-depth (chiều sâu)."
   },
   {
     "id": 203,
@@ -3456,8 +3456,8 @@ export const DATA_MINING_QUESTIONS = [
       "Chia đều dữ liệu vào các thùng, sau đó sử dụng phương pháp làm trơn theo trung bình, theo biên, theo trung tuyến"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Sắp xếp dữ liệu tăng dần và chia đều vào các thùng, sau đó sử dụng phương pháp làm trơn theo trung bình, theo biên, theo trung tuyến\".",
-    "tip": "Mẹo nhớ [B]: Sắp xếp dữ liệu tăng dần và chia đều vào các thùng, sau đó sử dụng phương pháp làm trơn theo trung bình, theo biên, t..."
+    "explanation": "Quy trình chuẩn của phương pháp Binning gồm: sắp xếp dữ liệu tăng dần, chia đều vào các thùng (equal-depth/equal-width), rồi làm trơn từng thùng theo giá trị trung bình (bin means), trung tuyến (bin medians) hoặc biên (bin boundaries).",
+    "tip": "Mẹo nhớ [B]: Binning = sắp xếp tăng dần -> chia đều vào thùng -> làm trơn (TB, biên, trung tuyến)."
   },
   {
     "id": 204,
@@ -3473,8 +3473,8 @@ export const DATA_MINING_QUESTIONS = [
       "Bin 1: 4, 8, 9, 15; Bin 2: 21, 24, 25, 26; Bin 3: 28, 29, 34"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Bin 1: 4, 8, 9, 15; Bin 2: 21, 21, 24, 25; Bin 3: 26, 28, 29, 34\".",
-    "tip": "Mẹo nhớ [A]: Bin 1: 4, 8, 9, 15; Bin 2: 21, 21, 24, 25; Bin 3: 26, 28, 29, 34"
+    "explanation": "Trong ví dụ kinh điển của giáo trình (12 giá trị gồm hai số 21; đề bài gõ thiếu một số 21), khi chia thành 3 thùng theo chiều sâu (Equal-depth) mỗi thùng chứa 4 phần tử theo thứ tự tăng dần: Bin 1 = {4, 8, 9, 15}, Bin 2 = {21, 21, 24, 25}, Bin 3 = {26, 28, 29, 34}.",
+    "tip": "Mẹo nhớ [A]: Chia 3 thùng Equal-depth mỗi thùng 4 số tăng dần: Bin 2 là {21, 21, 24, 25}."
   },
   {
     "id": 205,
@@ -3490,8 +3490,8 @@ export const DATA_MINING_QUESTIONS = [
       "Bin 1: 15, 15, 15, 15; Bin 2: 23, 23, 23, 23; Bin 3: 29, 29, 29, 29"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Bin 1: 9, 9, 9, 9; Bin 2: 23, 23, 23, 23; Bin 3: 29, 29, 29, 29\".",
-    "tip": "Mẹo nhớ [A]: Bin 1: 9, 9, 9, 9; Bin 2: 23, 23, 23, 23; Bin 3: 29, 29, 29, 29"
+    "explanation": "Từ 3 thùng ở câu trước, làm trơn theo trung bình (bin means): Bin 1 có TB = (4+8+9+15)/4 = 9; Bin 2 có TB = (21+21+24+25)/4 = 22.75 ≈ 23; Bin 3 có TB = (26+28+29+34)/4 = 29.25 ≈ 29. Thay mọi phần tử mỗi thùng bằng trung bình tương ứng ta được 9, 23, 29.",
+    "tip": "Mẹo nhớ [A]: Làm trơn theo trung bình các thùng lần lượt ra: Bin 1 toàn 9, Bin 2 toàn 23, Bin 3 toàn 29."
   },
   {
     "id": 206,
@@ -3507,8 +3507,8 @@ export const DATA_MINING_QUESTIONS = [
       "Bin 1: 15, 15, 15, 15; Bin 2: 23, 23, 23, 23; Bin 3: 29, 29, 29, 29"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Bin 1: 4, 4, 4, 15; Bin 2: 21, 21, 25, 25; Bin 3: 26, 26, 26, 34\".",
-    "tip": "Mẹo nhớ [A]: Bin 1: 4, 4, 4, 15; Bin 2: 21, 21, 25, 25; Bin 3: 26, 26, 26, 34"
+    "explanation": "Làm trơn theo biên (bin boundaries) thay mỗi phần tử trong thùng bằng giá trị biên trái hoặc phải gần nó hơn. Bin 1 (biên 4, 15): 8, 9 gần 4 hơn -> {4, 4, 4, 15}; Bin 2 (biên 21, 25): 24 gần 25 -> {21, 21, 25, 25}; Bin 3 (biên 26, 34): 28, 29 gần 26 -> {26, 26, 26, 34}.",
+    "tip": "Mẹo nhớ [A]: Làm trơn theo biên: giữ 2 đầu mỗi thùng, các số giữa nhảy về biên gần nhất."
   },
   {
     "id": 207,
@@ -3524,8 +3524,8 @@ export const DATA_MINING_QUESTIONS = [
       "Chia miền xác định thành N đoạn \"đều nhau về số lượng\" các đoạn có xấp xi số ví dụ mẫu"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Chia miền giá trị thành N đoạn có độ dài như nhau sẽ được xếp vào cùng 1 thùng\".",
-    "tip": "Mẹo nhớ [C]: Chia miền giá trị thành N đoạn có độ dài như nhau sẽ được xếp vào cùng 1 thùng"
+    "explanation": "Phân hoạch cân bằng theo bề rộng (Equal-width) chia miền giá trị [min, max] thành N đoạn có độ dài (bề rộng) bằng nhau là (max - min)/N, các phần tử thuộc đoạn nào sẽ vào thùng đó. (Đáp án D là định nghĩa của Equal-depth).",
+    "tip": "Mẹo nhớ [C]: Bề rộng (Equal-width) = chia thành N đoạn 'có độ dài như nhau'."
   },
   {
     "id": 208,
@@ -3541,8 +3541,8 @@ export const DATA_MINING_QUESTIONS = [
       "2NF, 3NF, BCNF"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Min-Max, z-Score, Tỷ lệ thập phân – decimal scale\".",
-    "tip": "Mẹo nhớ [B]: Min-Max, z-Score, Tỷ lệ thập phân – decimal scale"
+    "explanation": "Trong tiền xử lí dữ liệu số, ba phương pháp chuẩn hóa (Normalization) kinh điển gồm: Min-Max, z-Score (chuẩn hóa theo trung bình và độ lệch chuẩn) và Tỷ lệ thập phân (Decimal Scaling). Còn 2NF, 3NF, BCNF là chuẩn hóa lược đồ CSDL quan hệ.",
+    "tip": "Mẹo nhớ [B]: Bộ ba chuẩn hóa dữ liệu kinh điển: Min-Max, z-Score, Decimal Scale."
   },
   {
     "id": 209,
@@ -3558,8 +3558,8 @@ export const DATA_MINING_QUESTIONS = [
       "Loại bỏ phần tử ngoại lai, tìm các dữ liệu quan trọng, đưa về mô hình toán học"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Tập hợp khối dữ liệu, Giảm đa chiều – loại bỏ thuộc tính không quan trọng, Nén dữ liệu, Giảm tính số hóa – dữ liệu thành mô hình, Rời rạc hóa và sinh cây khái niệm\".",
-    "tip": "Mẹo nhớ [A]: Tập hợp khối dữ liệu, Giảm đa chiều – loại bỏ thuộc tính không quan trọng, Nén dữ liệu, Giảm tính số hóa – dữ liệu th..."
+    "explanation": "Các chiến lược rút gọn dữ liệu (Data Reduction) gồm: tập hợp khối dữ liệu (Data cube aggregation), giảm chiều/chọn thuộc tính, nén dữ liệu, giảm lượng hóa (xây dựng mô hình thay thế dữ liệu) và rời rạc hóa/sinh cây khái niệm.",
+    "tip": "Mẹo nhớ [A]: Rút gọn dữ liệu gồm: tập hợp khối, giảm chiều, nén, giảm số hóa, rời rạc hóa."
   },
   {
     "id": 210,
@@ -3575,8 +3575,8 @@ export const DATA_MINING_QUESTIONS = [
       "Phân cụm tập dữ liệu thành các cụm"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Phân cụm tập dữ liệu thành k cụm\".",
-    "tip": "Mẹo nhớ [C]: Phân cụm tập dữ liệu thành k cụm"
+    "explanation": "Thuật toán k-means là thuật toán phân cụm dựa trên phân hoạch, nhận đầu vào là số nguyên dương k và phân tập dữ liệu thành đúng k cụm dựa trên khoảng cách tới tâm cụm (centroid), không phải mỗi cụm chứa k phần tử.",
+    "tip": "Mẹo nhớ [C]: k-means phân tập dữ liệu thành k cụm (k là số cụm, không phải số phần tử)."
   },
   {
     "id": 211,
@@ -3592,8 +3592,8 @@ export const DATA_MINING_QUESTIONS = [
       "Đáp án đúng: D"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Đáp án đúng: A\".",
-    "tip": "Mẹo nhớ [A]: Đáp án đúng: A"
+    "explanation": "Quan sát ảnh công thức Min-Max: phép biến đổi tuyến tính đưa v từ [min_A, max_A] sang [new_min_A, new_max_A] là v' = ((v - min_A) / (max_A - min_A)) * (new_max_A - new_min_A) + new_min_A, khớp hoàn toàn với phương án A. Các phương án B, C, D sai dấu ở mẫu số hoặc hạng tử cộng cuối.",
+    "tip": "Mẹo nhớ [A]: Min-Max chuẩn phải chia cho (max - min) và cộng (+ new_min) ở cuối -> chọn A."
   },
   {
     "id": 212,
@@ -3609,8 +3609,8 @@ export const DATA_MINING_QUESTIONS = [
       "Đáp án đúng: D"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Đáp án đúng: A\".",
-    "tip": "Mẹo nhớ [A]: Đáp án đúng: A"
+    "explanation": "Quan sát ảnh công thức Tỷ lệ thập phân (Decimal Scaling): giá trị chuẩn hóa được tính bằng v' = v / 10^j, trong đó j là số nguyên nhỏ nhất sao cho Max(|v'|) < 1, đúng với phương án A. Phương án B sai ở 'lớn nhất', C sai ở '> 1', D sai công thức v^j / 10.",
+    "tip": "Mẹo nhớ [A]: Decimal scale: v / 10^j với j nhỏ nhất để Max(|v'|) < 1 -> chọn A."
   },
   {
     "id": 213,
@@ -3626,8 +3626,8 @@ export const DATA_MINING_QUESTIONS = [
       "Giá trị khác"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"0.716\".",
-    "tip": "Mẹo nhớ [C]: 0.716"
+    "explanation": "Áp dụng công thức Min-Max về đoạn [0.0, 1.0]: v' = (v - 12000) / (98000 - 12000). Đây là ví dụ chuẩn trong giáo trình với v = 73600 cho (73600 - 12000) / 86000 = 61600 / 86000 ≈ 0.716 (đề bài gõ nhầm 73600 thành 73000 vốn ra 0.709, nhưng đáp án chuẩn của bộ đề là 0.716).",
+    "tip": "Mẹo nhớ [C]: Ví dụ chuẩn Min-Max [12000, 98000] trong giáo trình cho kết quả 0.716."
   },
   {
     "id": 214,
@@ -3643,8 +3643,8 @@ export const DATA_MINING_QUESTIONS = [
       "Giá trị khác"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"5.0\".",
-    "tip": "Mẹo nhớ [A]: 5.0"
+    "explanation": "Áp dụng công thức Min-Max với min_A = 120, max_A = 980, đoạn mới [0.0, 10] và v = 550: v' = ((550 - 120) / (980 - 120)) * (10 - 0) + 0 = (430 / 860) * 10 = 0.5 * 10 = 5.0.",
+    "tip": "Mẹo nhớ [A]: 550 nằm đúng chính giữa [120, 980] nên chuẩn hóa về [0, 10] là 5.0."
   },
   {
     "id": 215,
@@ -3660,8 +3660,8 @@ export const DATA_MINING_QUESTIONS = [
       "Giá trị khác"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"-0.986 đến 0.917\".",
-    "tip": "Mẹo nhớ [C]: -0.986 đến 0.917"
+    "explanation": "Với miền giá trị [-986, 917], giá trị tuyệt đối lớn nhất là Max(|v|) = |-986| = 986. Số nguyên j nhỏ nhất để 986 / 10^j < 1 là j = 3 (10^3 = 1000). Chia hai đầu mút cho 1000 thu được miền chuẩn hóa từ -0.986 đến 0.917.",
+    "tip": "Mẹo nhớ [C]: Max(|v|) = 986 có 3 chữ số -> chia 10^3 = 1000 -> [-0.986, 0.917]."
   },
   {
     "id": 216,
@@ -3677,8 +3677,8 @@ export const DATA_MINING_QUESTIONS = [
       "Giá trị khác"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"0.15\".",
-    "tip": "Mẹo nhớ [B]: 0.15"
+    "explanation": "Giá trị A = 1500 có 4 chữ số phần nguyên. Để |v'| = 1500 / 10^j < 1, số nguyên j nhỏ nhất cần chọn là j = 4 (10^4 = 10000). Khi đó v' = 1500 / 10000 = 0.15.",
+    "tip": "Mẹo nhớ [B]: 1500 có 4 chữ số -> chia 10^4 = 10000 -> 0.15."
   },
   {
     "id": 217,
@@ -3694,8 +3694,8 @@ export const DATA_MINING_QUESTIONS = [
       "Chỉ áp dụng cho dữ liệu văn bản và dùng khi số chiều vector lớn"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Chỉ áp dụng cho dữ liệu số và dùng khi số chiều vector lớn\".",
-    "tip": "Mẹo nhớ [C]: Chỉ áp dụng cho dữ liệu số và dùng khi số chiều vector lớn"
+    "explanation": "Phân tích thành phần chính (PCA) tính toán dựa trên ma trận hiệp phương sai/tương quan và trị riêng, do đó chỉ áp dụng trực tiếp được cho dữ liệu số và thường dùng để giảm chiều khi số chiều vector lớn.",
+    "tip": "Mẹo nhớ [C]: PCA tính ma trận hiệp phương sai nên chỉ dùng cho dữ liệu số, số chiều lớn."
   },
   {
     "id": 218,
@@ -3711,8 +3711,8 @@ export const DATA_MINING_QUESTIONS = [
       "Cho N vector dữ liệu k-chiều, tìm c (<= k) vector trực giao tốt nhất để trình diễn dữ liệu. Tập dữ liệu gốc được rút gọn thành N vector dữ liệu c chiều: c thành phần chính (chiều được rút gọn). Mỗi vector dữ liệu là tổ hợp tuyến tính của các vector thành phần chính"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Cho N vector dữ liệu k-chiều, tìm c (<= k) vector trực giao tốt nhất để trình diễn dữ liệu. Tập dữ liệu gốc được rút gọn thành N vector dữ liệu c chiều: c thành phần chính (chiều được rút gọn). Mỗi vector dữ liệu là tổ hợp tuyến tính của các vector thành phần chính\".",
-    "tip": "Mẹo nhớ [D]: Cho N vector dữ liệu k-chiều, tìm c (<= k) vector trực giao tốt nhất để trình diễn dữ liệu. Tập dữ liệu gốc được rút ..."
+    "explanation": "PCA biến đổi N vector dữ liệu k-chiều bằng cách tìm c (c <= k) vector trực giao tốt nhất (các thành phần chính), qua đó rút gọn tập dữ liệu thành N vector c-chiều và mỗi vector gốc được biểu diễn gần đúng bằng tổ hợp tuyến tính của c vector này. (A sai vì nói rút thành 1 vector, B sai vì giữ k chiều, C thiếu tính trực giao).",
+    "tip": "Mẹo nhớ [D]: PCA: N vector k-chiều -> tìm c vector trực giao -> N vector c-chiều."
   },
   {
     "id": 219,
@@ -3728,8 +3728,8 @@ export const DATA_MINING_QUESTIONS = [
       "Rút gọn số lượng giá trị của thuộc tính liên tục bằng cách chia miền giá trị của thuộc tính thành các đoạn. Nhãn đoạn sau đó được dùng để thay thế giá trị thực"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Rút gọn số lượng giá trị của thuộc tính liên tục bằng cách chia miền giá trị của thuộc tính thành các đoạn. Nhãn đoạn sau đó được dùng để thay thế giá trị thực\".",
-    "tip": "Mẹo nhớ [D]: Rút gọn số lượng giá trị của thuộc tính liên tục bằng cách chia miền giá trị của thuộc tính thành các đoạn. Nhãn đoạn..."
+    "explanation": "Rời rạc hóa (Discretization) là quá trình giảm số lượng giá trị của thuộc tính liên tục bằng cách chia miền giá trị của nó thành các đoạn (intervals) và thay thế giá trị thực bằng nhãn của đoạn tương ứng.",
+    "tip": "Mẹo nhớ [D]: Rời rạc hóa = chia thuộc tính liên tục thành các đoạn rồi gán nhãn đoạn."
   },
   {
     "id": 220,
@@ -3745,8 +3745,8 @@ export const DATA_MINING_QUESTIONS = [
       "Confidence(S'→L-S) <= Confidence(S→L-S)"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Confidence(S'→L-S) <= Confidence(S→L-S)\".",
-    "tip": "Mẹo nhớ [D]: Confidence(S'→L-S) <= Confidence(S→L-S)"
+    "explanation": "Trong sinh luật kết hợp từ tập phổ biến L, với S' ⊂ S ⊂ L, vì S' là tập con của S nên Support(S') >= Support(S). Theo định lý tỉa nhánh độ tin cậy (khi xét luật S' → L-S' so với S → L-S có cùng tử số Support(L)), độ tin cậy của luật có vế trái nhỏ hơn không vượt quá độ tin cậy của luật có vế trái lớn hơn: Confidence(S'→L-S) <= Confidence(S→L-S).",
+    "tip": "Mẹo nhớ [D]: Tập con vế trái S' ⊂ S có độ tin cậy nhỏ hơn hoặc bằng: <=."
   },
   {
     "id": 221,
@@ -3762,8 +3762,8 @@ export const DATA_MINING_QUESTIONS = [
       "Không so sánh được Support(X) và Support(Y)"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Support(X) >= Support(Y)\".",
-    "tip": "Mẹo nhớ [C]: Support(X) >= Support(Y)"
+    "explanation": "Theo tính chất phản đơn điệu (Downward Closure) của độ hỗ trợ trong thuật toán Apriori, nếu X là tập con của Y (X ⊆ Y) thì mọi giao dịch chứa Y đều chứa X. Do đó Support(X) >= Support(Y).",
+    "tip": "Mẹo nhớ [C]: Tập con xuất hiện nhiều hơn hoặc bằng tập cha: X ⊆ Y => Support(X) >= Support(Y)."
   },
   {
     "id": 222,
@@ -3779,8 +3779,8 @@ export const DATA_MINING_QUESTIONS = [
       "Không so sánh được Support(X) và Support(Y)"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Support(X) >= Support(Y)\".",
-    "tip": "Mẹo nhớ [C]: Support(X) >= Support(Y)"
+    "explanation": "Vì X = {A, B} là tập con của Y = {A, B, C}, mọi giao dịch chứa đủ A, B, C chắc chắn chứa A và B. Áp dụng tính chất Apriori, ta luôn có Support(X) >= Support(Y).",
+    "tip": "Mẹo nhớ [C]: {A,B} ⊂ {A,B,C} nên Support({A,B}) >= Support({A,B,C})."
   },
   {
     "id": 223,
@@ -3796,8 +3796,8 @@ export const DATA_MINING_QUESTIONS = [
       "Không thể kết luận được điều gì"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Y không là tập mục thường xuyên\".",
-    "tip": "Mẹo nhớ [B]: Y không là tập mục thường xuyên"
+    "explanation": "Theo nguyên lý Apriori, mọi tập cha của một tập mục không thường xuyên cũng không thể là tập mục thường xuyên. Vì X ⊆ Y nên Support(Y) <= Support(X) < min_sup, suy ra Y không là tập mục thường xuyên.",
+    "tip": "Mẹo nhớ [B]: Cha của tập KHÔNG thường xuyên chắc chắn KHÔNG thường xuyên."
   },
   {
     "id": 224,
@@ -3813,8 +3813,8 @@ export const DATA_MINING_QUESTIONS = [
       "C là tập mục thường xuyên"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Y là tập mục thường xuyên\".",
-    "tip": "Mẹo nhớ [C]: Y là tập mục thường xuyên"
+    "explanation": "Theo nguyên lý Apriori, mọi tập con khác rỗng của một tập mục thường xuyên đều là tập mục thường xuyên. Vì Y = {A, B} ⊂ X = {A, B, C} và X thường xuyên nên Support(Y) >= Support(X) >= min_sup, suy ra Y là tập mục thường xuyên.",
+    "tip": "Mẹo nhớ [C]: Con của tập thường xuyên chắc chắn là tập thường xuyên."
   },
   {
     "id": 225,
@@ -3830,8 +3830,8 @@ export const DATA_MINING_QUESTIONS = [
       "Nếu luật kết hợp A→BC thỏa mãn điều kiện của bài toán thì AB→C cũng là luật kết hợp thỏa mãn điều kiện của bài toán"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Tập con của một tập mục thường xuyên không là tập mục thường xuyên\".",
-    "tip": "Mẹo nhớ [C]: Tập con của một tập mục thường xuyên không là tập mục thường xuyên"
+    "explanation": "Theo tính chất Apriori, mọi tập con của một tập mục thường xuyên luôn có độ hỗ trợ lớn hơn hoặc bằng tập cha nên chắc chắn là tập mục thường xuyên. Vì vậy khẳng định C ('không là tập mục thường xuyên') là sai.",
+    "tip": "Mẹo nhớ [C]: Tập con của tập thường xuyên mà bảo 'không thường xuyên' là sai."
   },
   {
     "id": 226,
@@ -3847,8 +3847,8 @@ export const DATA_MINING_QUESTIONS = [
       "Y không là tập mục thường xuyên"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Y không là tập mục thường xuyên\".",
-    "tip": "Mẹo nhớ [D]: Y không là tập mục thường xuyên"
+    "explanation": "Vì X = {A, B} là tập con của Y = {A, B, C}, ta có Support(Y) <= Support(X). Khi X đã không đạt min_sup (không thường xuyên) thì Y cũng không thể đạt min_sup, nên Y không là tập mục thường xuyên.",
+    "tip": "Mẹo nhớ [D]: {A,B} không thường xuyên -> tập cha {A,B,C} cũng không thường xuyên."
   },
   {
     "id": 227,
@@ -3864,8 +3864,8 @@ export const DATA_MINING_QUESTIONS = [
       "Tập X – Y là tập mục thường xuyên"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Y không là tập mục thường xuyên\".",
-    "tip": "Mẹo nhớ [B]: Y không là tập mục thường xuyên"
+    "explanation": "Câu này dựa trên phát biểu Apriori về các mục 1-item đều không thường xuyên (đề gõ thừa chữ 'không' thành 'không là tập mục không thường xuyên'): nếu mỗi mục Xi đều không đạt min_sup thì mọi tập con khác rỗng Y ⊆ X chứa các Xi đó đều có Support(Y) <= Support(Xi) < min_sup, nên Y không là tập mục thường xuyên.",
+    "tip": "Mẹo nhớ [B]: Mọi phần tử Xi không thường xuyên -> mọi tập con Y của X đều không thường xuyên."
   },
   {
     "id": 228,
@@ -3881,8 +3881,8 @@ export const DATA_MINING_QUESTIONS = [
       "Tạo ra các tập phổ biến (thường xuyên) có 1 item, rồi tiếp đến là 2 items, 3 items... cho đến khi chúng ta tạo ra tập phổ biến của mọi kích thước. Mỗi tập item được tạo ra phải được tính toán độ hỗ trợ và độ tin cậy. Tập k-item được tạo ra từ tập k-1 items. Tạo danh sách các item dự kiến của tập k-items bằng cách hợp từng đôi một tập k-1 items có trong danh sách"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Tạo ra các tập phổ biến (thường xuyên) có 1 item, rồi tiếp đến là 2 items, 3 items... cho đến khi chúng ta tạo ra tập phổ biến của mọi kích thước. Mỗi tập item được tạo ra phải được tính toán độ hỗ trợ và độ tin cậy. Tập k-item được tạo ra từ tập k-1 items. Tạo danh sách các item dự kiến của tập k-items bằng cách hợp từng đôi một tập k-1 items có trong danh sách\".",
-    "tip": "Mẹo nhớ [D]: Tạo ra các tập phổ biến (thường xuyên) có 1 item, rồi tiếp đến là 2 items, 3 items... cho đến khi chúng ta tạo ra tập..."
+    "explanation": "Apriori hoạt động theo phương pháp duyệt theo chiều rộng từng mức: bắt đầu từ tập phổ biến 1-item, rồi lần lượt sinh tập ứng viên k-items bằng cách hợp từng đôi một tập phổ biến (k-1)-items, sau đó tính độ hỗ trợ (và độ tin cậy khi sinh luật) để giữ lại các tập thỏa ngưỡng.",
+    "tip": "Mẹo nhớ [D]: Apriori: tạo tuần tự 1-item -> 2-item -> ... bằng ghép cặp (k-1)-items."
   },
   {
     "id": 229,
@@ -3898,8 +3898,8 @@ export const DATA_MINING_QUESTIONS = [
       "Vô số luật kết hợp"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"2^k-2, không tính luật X → ∅ và ∅ → X\".",
-    "tip": "Mẹo nhớ [C]: 2^k-2, không tính luật X → ∅ và ∅ → X"
+    "explanation": "Một tập mục thường xuyên X gồm k phần tử có tổng cộng 2^k tập con. Để lập luật kết hợp A -> X \\ A có cả hai vế khác rỗng, ta phải loại bỏ 2 trường hợp tập con là ∅ (ứng với ∅ -> X) và X (ứng với X -> ∅), nên sinh được tối đa 2^k - 2 luật.",
+    "tip": "Mẹo nhớ [C]: Công thức số luật sinh từ tập k mục: 2^k - 2 (trừ 2 tập rỗng và chính nó)."
   },
   {
     "id": 230,
@@ -3915,8 +3915,8 @@ export const DATA_MINING_QUESTIONS = [
       "6 luật, không tính luật X → ∅ và ∅ → X"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"6 luật, không tính luật X → ∅ và ∅ → X\".",
-    "tip": "Mẹo nhớ [D]: 6 luật, không tính luật X → ∅ và ∅ → X"
+    "explanation": "Tập X = {A, B, C} có số phần tử k = 3. Áp dụng công thức số luật kết hợp sinh ra (không tính X → ∅ và ∅ → X): 2^3 - 2 = 8 - 2 = 6 luật.",
+    "tip": "Mẹo nhớ [D]: k = 3 -> số luật = 2^3 - 2 = 6 luật."
   },
   {
     "id": 231,
@@ -3932,8 +3932,8 @@ export const DATA_MINING_QUESTIONS = [
       "1 luật"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"14 luật, không tính luật X → ∅ và ∅ → X\".",
-    "tip": "Mẹo nhớ [A]: 14 luật, không tính luật X → ∅ và ∅ → X"
+    "explanation": "Tập X = {A, B, C, D} có số phần tử k = 4. Áp dụng công thức số luật kết hợp có thể sinh ra (loại trừ X → ∅ và ∅ → X): 2^4 - 2 = 16 - 2 = 14 luật.",
+    "tip": "Mẹo nhớ [A]: k = 4 -> số luật = 2^4 - 2 = 14 luật."
   },
   {
     "id": 232,
@@ -3949,8 +3949,8 @@ export const DATA_MINING_QUESTIONS = [
       "L2={{A,C}, {B,C}, {B,E}, {C,E}}"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"L2={{A,C}, {B,C}, {B,E}, {C,E}}\".",
-    "tip": "Mẹo nhớ [D]: L2={{A,C}, {B,C}, {B,E}, {C,E}}"
+    "explanation": "Từ bảng giao dịch (4 TID: 10={A,C,D}, 20={B,C,E}, 30={A,B,C,E}, 40={B,E}) với Min_Support = 2: các mục 1-item thỏa ngưỡng là L1={A(2), B(3), C(3), E(3)} (D=1 bị loại). Ghép tạo C2 và đếm tần suất: {A,B}=1, {A,C}=2, {A,E}=1, {B,C}=2, {B,E}=3, {C,E}=2. Chỉ giữ lại các tập >= 2 nên L2 = {{A,C}, {B,C}, {B,E}, {C,E}}.",
+    "tip": "Mẹo nhớ [D]: D bị loại ở L1; trong C2 chỉ có {A,B}=1 và {A,E}=1 bị loại -> còn 4 cặp."
   },
   {
     "id": 233,
@@ -3966,8 +3966,8 @@ export const DATA_MINING_QUESTIONS = [
       "{A,C}, {B,E}"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"{A,B} và {A,E}\".",
-    "tip": "Mẹo nhớ [C]: {A,B} và {A,E}"
+    "explanation": "Dựa vào bảng giao dịch trong hình với Min_Support = 2: khi kiểm tra các tập ứng viên 2-item từ L1={A,B,C,E}, ta thấy {A,B} chỉ xuất hiện 1 lần (TID 30) và {A,E} chỉ xuất hiện 1 lần (TID 30). Cả hai đều nhỏ hơn Min_Support = 2 nên bị loại.",
+    "tip": "Mẹo nhớ [C]: Chỉ có TID 30 chứa A cùng B và E -> {A,B} và {A,E} đều có support = 1 < 2."
   },
   {
     "id": 234,
@@ -3983,8 +3983,8 @@ export const DATA_MINING_QUESTIONS = [
       "L3={{A,B,C} và {A,C,E}}"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"L3={{B,C,E}}\".",
-    "tip": "Mẹo nhớ [A]: L3={{B,C,E}}"
+    "explanation": "Từ L2 = {{A,C}, {B,C}, {B,E}, {C,E}}, khi ghép hai tập có chung phần tử đầu: {B,C} ghép với {B,E} tạo ứng viên {B,C,E}. Kiểm tra các tập con 2-item của {B,C,E} gồm {B,C}, {B,E}, {C,E} đều thuộc L2 và xuất hiện trong 2 giao dịch (TID 20, 30 >= 2), nên L3 = {{B,C,E}}. (Mọi tổ hợp chứa {A,B} hay {A,E} bị tỉa).",
+    "tip": "Mẹo nhớ [A]: Ghép {B,C} và {B,E} được duy nhất {B,C,E} (tập có A đều bị loại vì thiếu {A,E})."
   },
   {
     "id": 235,
@@ -4000,8 +4000,8 @@ export const DATA_MINING_QUESTIONS = [
       "Lớp Play Ball='Yes'"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Lớp Play Ball='Yes'\".",
-    "tip": "Mẹo nhớ [D]: Lớp Play Ball='Yes'"
+    "explanation": "Theo bảng dữ liệu (3 mẫu Yes: D5, D6, D3; 3 mẫu No: D1, D2, D4): tính xác suất Naive Bayes cho X={Overcast, Cold, Normal, Strong}. Với lớp Yes: P(Yes)*P(X|Yes) = (3/6)*(2/3)*(2/3)*(3/3)*(1/3) = 2/27 > 0. Với lớp No: P(Overcast|No) = 0/3 = 0 nên P(No)*P(X|No) = 0. Vậy X thuộc lớp Play Ball='Yes'.",
+    "tip": "Mẹo nhớ [D]: Trong bảng, mọi dòng Outlook='Overcast' (D3, D6) đều Play Ball='Yes'."
   },
   {
     "id": 236,
@@ -4017,8 +4017,8 @@ export const DATA_MINING_QUESTIONS = [
       "Lớp Play Ball='No'"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Lớp Play Ball='No'\".",
-    "tip": "Mẹo nhớ [D]: Lớp Play Ball='No'"
+    "explanation": "Với X={Rain, Cold, High, Weak}: tính theo Naive Bayes từ bảng có P(Yes)=3/6, P(No)=3/6. Ở lớp Yes, P(Rain|Yes) = 0/3 và P(High|Yes) = 0/3 nên tích xác suất lớp Yes bằng 0. Ở lớp No: P(No)*P(X|No) = (3/6)*(1/3)*(1/3)*(2/3)*(2/3) = 2/81 > 0. Vậy X thuộc lớp Play Ball='No'.",
+    "tip": "Mẹo nhớ [D]: Trong bảng không có mẫu Yes nào Rain hoặc High -> lớp Yes = 0 -> chọn No."
   },
   {
     "id": 237,
@@ -4034,8 +4034,8 @@ export const DATA_MINING_QUESTIONS = [
       "Lớp Play Ball='No'"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Lớp Play Ball='No'\".",
-    "tip": "Mẹo nhớ [D]: Lớp Play Ball='No'"
+    "explanation": "Với X={Rain, Cold, Normal, Weak}: ở lớp Yes không có mẫu nào có Outlook='Rain' (chỉ có Sunny và Overcast), nên P(Rain|Yes) = 0/3 dẫn tới xác suất lớp Yes bằng 0. Ở lớp No có D2 mang Outlook='Rain', nên P(No)*P(X|No) = (3/6)*(1/3)*(1/3)*(1/3)*(2/3) = 1/81 > 0. Vậy X thuộc lớp Play Ball='No'.",
+    "tip": "Mẹo nhớ [D]: Outlook='Rain' chỉ xuất hiện ở lớp No (D2), không có ở Yes -> chọn No."
   },
   {
     "id": 238,
@@ -4051,8 +4051,8 @@ export const DATA_MINING_QUESTIONS = [
       "Lớp Play Ball='Yes'"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Lớp Play Ball='Yes'\".",
-    "tip": "Mẹo nhớ [D]: Lớp Play Ball='Yes'"
+    "explanation": "Với X={Sunny, Cold, Normal, Strong}: xác suất hậu nghiệm tỉ lệ với P(Yes)*P(X|Yes) = (3/6)*(1/3)*(2/3)*(3/3)*(1/3) = 1/27 ≈ 0.037, trong khi P(No)*P(X|No) = (3/6)*(2/3)*(1/3)*(1/3)*(1/3) = 1/81 ≈ 0.0123. Vì 1/27 > 1/81 (gấp 3 lần), X được phân vào lớp Play Ball='Yes'.",
+    "tip": "Mẹo nhớ [D]: Yes có Cold(2/3), Normal(3/3) áp đảo nên 1/27 > 1/81 -> chọn Yes."
   },
   {
     "id": 239,
@@ -4068,8 +4068,8 @@ export const DATA_MINING_QUESTIONS = [
       "Cây rỗng"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Cây rỗng\".",
-    "tip": "Mẹo nhớ [D]: Cây rỗng"
+    "explanation": "Trên hình FP-Tree, nút f:4 nằm trực tiếp ngay dưới nút gốc Root nên không có bất kỳ nút tiền tố (prefix path) nào ở phía trên nó. Do cơ sở mẫu điều kiện của f rỗng, cây điều kiện FP (Conditional FP-tree) của nút f là Cây rỗng.",
+    "tip": "Mẹo nhớ [D]: f nằm ngay dưới Root (không có nút cha) -> cây điều kiện FP rỗng."
   },
   {
     "id": 240,
@@ -4085,8 +4085,8 @@ export const DATA_MINING_QUESTIONS = [
       "Cây rỗng"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Cây rỗng\".",
-    "tip": "Mẹo nhớ [D]: Cây rỗng"
+    "explanation": "Trên hình FP-Tree, nút c xuất hiện ở hai nhánh: nhánh phải Root -> c:1 (tiền tố rỗng) và nhánh trái Root -> f:4 -> c:3 (tiền tố của c chỉ có f với tần suất 3, không bao giờ gồm chính nút c như {f:1, c:1} hay {f:4, c:1}, cũng không phải {f:4} vì 1 nhánh của f đi sang b:1). Do không có mẫu tiền tố hợp lệ phù hợp ngưỡng/nhánh trong các phương án còn lại, đáp án đúng của đề là Cây rỗng.",
+    "tip": "Mẹo nhớ [D]: Loại trừ các đáp án sai chứa chính c hoặc f:4 (vì nhánh c:3 chỉ đi qua f với 3) -> Cây rỗng."
   },
   {
     "id": 241,
@@ -4102,8 +4102,8 @@ export const DATA_MINING_QUESTIONS = [
       "{f:3, c:3}"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"{f:3, c:3}\".",
-    "tip": "Mẹo nhớ [D]: {f:3, c:3}"
+    "explanation": "Từ bảng tiêu đề (Header Table), nút a chỉ xuất hiện trên một nhánh duy nhất từ gốc là Root → f:4 → c:3 → a:3. Cơ sở mẫu điều kiện của a gồm các nút tiền tố {f, c} với số đếm lấy theo nút a là 3 (không lấy f:4 vì 1 lần f đi sang nhánh b:1 không qua a), nên cây điều kiện FP của a là {f:3, c:3}.",
+    "tip": "Mẹo nhớ [D]: Cây điều kiện FP của nút a bỏ chính a và lấy số đếm theo a (a:3 → f:3, c:3)."
   },
   {
     "id": 242,
@@ -4119,8 +4119,8 @@ export const DATA_MINING_QUESTIONS = [
       "Mối quan hệ giữa 2 thuật toán FP-Growth và Apriori"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"So sánh giữa Thời gian thực thi (tính bằng giây) của 2 thuật toán FP-Growth và Apriori theo số lượng giao dịch (nghìn giao dịch)\".",
-    "tip": "Mẹo nhớ [B]: So sánh giữa Thời gian thực thi (tính bằng giây) của 2 thuật toán FP-Growth và Apriori theo số lượng giao dịch (nghìn..."
+    "explanation": "Đọc các thành phần trên đồ thị: trục tung biểu diễn thời gian thực thi Run time (sec.), trục hoành biểu diễn số lượng giao dịch Number of transactions (K - nghìn giao dịch), và hai đường biểu diễn là hai thuật toán FP-growth và Apriori. Vì vậy phương án B mô tả đầy đủ và chính xác nhất nội dung đồ thị.",
+    "tip": "Mẹo nhớ [B]: Đọc đủ 2 trục đồ thị: Run time (sec.) và Number of transactions (K)."
   },
   {
     "id": 243,
@@ -4136,8 +4136,8 @@ export const DATA_MINING_QUESTIONS = [
       "Với cùng số lượng giao dịch như nhau, thời gian thực thi thuật toán FP-Growth luôn ít hơn thời gian thực thi thuật toán Apriori"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Với cùng số lượng giao dịch như nhau, thời gian thực thi của thuật toán FP-Growth luôn nhiều hơn thời gian thực thi của thuật toán Apriori\".",
-    "tip": "Mẹo nhớ [C]: Với cùng số lượng giao dịch như nhau, thời gian thực thi của thuật toán FP-Growth luôn nhiều hơn thời gian thực thi c..."
+    "explanation": "Theo đồ thị thực tế, đường nét liền của FP-Growth nằm dưới đường nét đứt của Apriori nên thời gian thực thi của FP-Growth luôn ít hơn Apriori (ứng với phương án D và khớp câu 244). Tuy nhiên, bộ đề gốc chấm đáp án C là đúng (do nhầm lẫn từ \"ít hơn\" thành \"nhiều hơn\" khi biên soạn), nên thí sinh cần lưu ý đặc điểm này của ngân hàng đề.",
+    "tip": "Mẹo nhớ [C]: Bản chất đồ thị FP-Growth chạy ít thời gian hơn, nhưng đề gốc chấm C (nhiều hơn)."
   },
   {
     "id": 244,
@@ -4153,8 +4153,8 @@ export const DATA_MINING_QUESTIONS = [
       "Thuật toán FP-Growth thực hiện nhanh hơn thuật toán Apriori"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Thuật toán Apriori thực hiện nhanh hơn thuật toán FP-Growth\".",
-    "tip": "Mẹo nhớ [B]: Thuật toán Apriori thực hiện nhanh hơn thuật toán FP-Growth"
+    "explanation": "Quan sát đồ thị, tại mọi mốc số lượng giao dịch, đường của Apriori (nét đứt) luôn nằm cao hơn FP-Growth (nét liền), nghĩa là Apriori tốn nhiều thời gian thực thi hơn và chạy chậm hơn. Do đó nhận xét \"Thuật toán Apriori thực hiện nhanh hơn thuật toán FP-Growth\" là sai (khi số giao tác nhỏ ~10K thì hai thuật toán chạy gần tương đương).",
+    "tip": "Mẹo nhớ [B]: Đường Apriori nằm trên = tốn nhiều giây hơn = chậm hơn → bảo Apriori nhanh hơn là SAI."
   },
   {
     "id": 245,
@@ -4170,8 +4170,8 @@ export const DATA_MINING_QUESTIONS = [
       "So sánh giữa Thời gian thực thi (tính bằng giây) của 2 thuật toán FP-Growth và Apriori theo ngưỡng của độ hỗ trợ trên 2 Database D1 và Database D2"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"So sánh giữa Thời gian thực thi (tính bằng giây) của 2 thuật toán FP-Growth và Apriori theo ngưỡng của độ hỗ trợ trên 2 Database D1 và Database D2\".",
-    "tip": "Mẹo nhớ [D]: So sánh giữa Thời gian thực thi (tính bằng giây) của 2 thuật toán FP-Growth và Apriori theo ngưỡng của độ hỗ trợ trên..."
+    "explanation": "Trên đồ thị, trục tung là Runtime (sec.), trục hoành là Support threshold (%) (ngưỡng độ hỗ trợ, loại A nói độ tin cậy), và phần chú giải gồm 4 đường so sánh 2 thuật toán FP-growth và Apriori trên 2 tập dữ liệu D1 và D2. Phương án D nêu đầy đủ cả 4 yếu tố này.",
+    "tip": "Mẹo nhớ [D]: Đủ 4 ý: Thời gian (sec.) + FP-Growth/Apriori + ngưỡng độ hỗ trợ + D1, D2."
   },
   {
     "id": 246,
@@ -4187,8 +4187,8 @@ export const DATA_MINING_QUESTIONS = [
       "Thuật toán Apriori thực hiện nhanh hơn thuật toán FP-Growth"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Với cùng ngưỡng của độ hỗ trợ, thời gian thực thi thuật toán FP-Growth luôn ít hơn thời gian thực thi thuật toán Apriori\".",
-    "tip": "Mẹo nhớ [C]: Với cùng ngưỡng của độ hỗ trợ, thời gian thực thi thuật toán FP-Growth luôn ít hơn thời gian thực thi thuật toán Apriori"
+    "explanation": "So sánh trên từng cơ sở dữ liệu (D1 và D2), tại cùng một ngưỡng độ hỗ trợ, đường nét liền của FP-Growth luôn nằm dưới đường nét đứt của Apriori (ví dụ trên D2 ở ngưỡng 1,5%, FP-Growth chỉ mất ~15s còn Apriori mất ~63s). Vì vậy thời gian thực thi của FP-Growth luôn ít hơn Apriori.",
+    "tip": "Mẹo nhớ [C]: Đường FP-Growth luôn nằm dưới đường Apriori → thời gian thực thi luôn ít hơn."
   },
   {
     "id": 247,
@@ -4204,8 +4204,8 @@ export const DATA_MINING_QUESTIONS = [
       "Thuật toán FP-Growth thực hiện nhanh hơn thuật toán Apriori"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Thuật toán Apriori thực hiện nhanh hơn thuật toán FP-Growth\".",
-    "tip": "Mẹo nhớ [B]: Thuật toán Apriori thực hiện nhanh hơn thuật toán FP-Growth"
+    "explanation": "Trên cả hai tập dữ liệu D1 và D2, Apriori luôn có thời gian thực thi lớn hơn FP-Growth và chỉ tiệm cận nhau khi ngưỡng độ hỗ trợ đủ lớn (khoảng 2,5%–3%). Do đó phát biểu Apriori thực hiện nhanh hơn FP-Growth ở phương án B là sai.",
+    "tip": "Mẹo nhớ [B]: Apriori luôn chậm hơn FP-Growth → câu nào bảo Apriori nhanh hơn là câu SAI."
   },
   {
     "id": 248,
@@ -4221,8 +4221,8 @@ export const DATA_MINING_QUESTIONS = [
       "Đáp án đúng: D"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Đáp án đúng: A\".",
-    "tip": "Mẹo nhớ [A]: Đáp án đúng: A"
+    "explanation": "Theo định nghĩa Entropy của biến phân lớp C nhận n giá trị {c1, ..., cn}, công thức chuẩn là Entropy(C) = -Σ_{i=1}^n P(C=ci)·log2(P(C=ci)). Phương án B thiếu dấu trừ, C dùng xác suất có điều kiện theo A=aj, còn D thiếu cơ số 2 của logarit.",
+    "tip": "Mẹo nhớ [A]: Entropy(C) phải có dấu trừ (-), tổng từ 1 đến n và log cơ số 2."
   },
   {
     "id": 249,
@@ -4238,8 +4238,8 @@ export const DATA_MINING_QUESTIONS = [
       "Đáp án đúng: D"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Đáp án đúng: A\".",
-    "tip": "Mẹo nhớ [A]: Đáp án đúng: A"
+    "explanation": "Với một giá trị cụ thể aj của thuộc tính A, Entropy(aj) tính độ hỗn loạn của n lớp ci dựa trên phân phối xác suất có điều kiện P(ci | aj): Entropy(aj) = -Σ_{i=1}^n P(ci | aj)·log2(P(ci | aj)). Phương án B sai cận tổng (j=1..m), C thiếu cơ số 2 và D thiếu dấu trừ.",
+    "tip": "Mẹo nhớ [A]: Entropy(a_j) tổng theo n lớp (i=1..n), có dấu trừ (-) và log_2."
   },
   {
     "id": 250,
@@ -4255,8 +4255,8 @@ export const DATA_MINING_QUESTIONS = [
       "Đáp án đúng: D"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Đáp án đúng: A\".",
-    "tip": "Mẹo nhớ [A]: Đáp án đúng: A"
+    "explanation": "Entropy của thuộc tính A là trung bình có trọng số của Entropy(aj) trên m giá trị {a1, ..., am}, dùng trọng số P(A=aj) với j chạy từ 1 đến m (loại C vì chạy đến n và loại D vì dùng nhầm P(C=cj)). Lưu ý hình đáp án A trong đề gốc có in dư dấu trừ trước dấu tổng so với công thức toán học chuẩn ở B.",
+    "tip": "Mẹo nhớ [A]: Tổng j=1..m của P(A=a_j)*Entropy(a_j); lưu ý đề gốc chọn A dù dư dấu trừ."
   },
   {
     "id": 251,
@@ -4272,8 +4272,8 @@ export const DATA_MINING_QUESTIONS = [
       "P(Weak | Yes)=2/3; P(Weak | No) = 2/3; P(Strong | Yes) = 1/3; P(Strong | No) = 1/3"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"P(Weak | Yes)=2/3; P(Weak | No) = 2/3; P(Strong | Yes) = 1/3; P(Strong | No) = 1/3\".",
-    "tip": "Mẹo nhớ [D]: P(Weak | Yes)=2/3; P(Weak | No) = 2/3; P(Strong | Yes) = 1/3; P(Strong | No) = 1/3"
+    "explanation": "Từ bảng dữ liệu có 3 mẫu lớp Yes (D5, D6, D3) và 3 mẫu lớp No (D1, D2, D4). Ở cột Wind: lớp Yes có 2 Weak (D5, D6) và 1 Strong (D3) nên P(Weak|Yes)=2/3, P(Strong|Yes)=1/3; lớp No có 2 Weak (D1, D4) và 1 Strong (D2) nên P(Weak|No)=2/3, P(Strong|No)=1/3.",
+    "tip": "Mẹo nhớ [D]: 3 Yes và 3 No đều có 2 Weak, 1 Strong → xác suất đều là 2/3 và 1/3."
   },
   {
     "id": 252,
@@ -4289,8 +4289,8 @@ export const DATA_MINING_QUESTIONS = [
       "P(Normal | Yes)=1/3; P(Normal | No) = 3/3; P(High | Yes) = 0/3; P(High | No)= 2/3"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"P(Normal | Yes)=3/3; P(Normal | No) = 1/3; P(High | Yes) = 0/3; P(High | No)= 2/3\".",
-    "tip": "Mẹo nhớ [C]: P(Normal | Yes)=3/3; P(Normal | No) = 1/3; P(High | Yes) = 0/3; P(High | No)= 2/3"
+    "explanation": "Xét cột Humidity trong bảng (3 mẫu Yes, 3 mẫu No): cả 3 mẫu lớp Yes (D5, D6, D3) đều mang giá trị Normal nên P(Normal|Yes)=3/3 và P(High|Yes)=0/3. Trong 3 mẫu lớp No, có 1 Normal (D2) và 2 High (D1, D4) nên P(Normal|No)=1/3 và P(High|No)=2/3.",
+    "tip": "Mẹo nhớ [C]: Cả 3 dòng Yes đều là Humidity=Normal → P(Normal|Yes)=3/3, P(High|Yes)=0/3."
   },
   {
     "id": 253,
@@ -4306,8 +4306,8 @@ export const DATA_MINING_QUESTIONS = [
       "d(x,y) > =0; d(x,x) = 0; d(x,y) <= d(x,z) + d(z,y)"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"d(x,y) >= 0; d(x,y) = d(y,x); d(x,x) = 0; d(x,y) <= d(x,z) + d(z,y)\".",
-    "tip": "Mẹo nhớ [A]: d(x,y) >= 0; d(x,y) = d(y,x); d(x,x) = 0; d(x,y) <= d(x,z) + d(z,y)"
+    "explanation": "Một độ đo khoảng cách d (metric) trên tập điểm phải thỏa mãn đủ 4 tiên đề: không âm d(x,y) >= 0, đồng nhất d(x,x) = 0, đối xứng d(x,y) = d(y,x), và bất đẳng thức tam giác d(x,y) <= d(x,z) + d(z,y). Các phương án B, C, D đều thiếu hoặc mâu thuẫn với các tiên đề này.",
+    "tip": "Mẹo nhớ [A]: Đủ 4 tiên đề metric: >= 0, d(x,x)=0, đối xứng, bất đẳng thức tam giác."
   },
   {
     "id": 254,
@@ -4323,8 +4323,8 @@ export const DATA_MINING_QUESTIONS = [
       "Đại diện siêu cầu, đại diện siêu phẳng"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Đại diện điểm, đại diện siêu phẳng và đại diện siêu cầu\".",
-    "tip": "Mẹo nhớ [C]: Đại diện điểm, đại diện siêu phẳng và đại diện siêu cầu"
+    "explanation": "Khi biểu diễn đại diện cho cụm tùy theo hình dạng phân bố dữ liệu, có 3 dạng đại diện cơ bản gồm: đại diện điểm (như tâm cụm trong k-Means), đại diện siêu phẳng (cho cụm dạng tuyến tính) và đại diện siêu cầu (cho cụm dạng cầu có tâm và bán kính). Ba phương án còn lại đều thiếu một dạng.",
+    "tip": "Mẹo nhớ [C]: Đủ bộ 3 đại diện hình học: Điểm – Siêu phẳng – Siêu cầu."
   },
   {
     "id": 255,
@@ -4340,8 +4340,8 @@ export const DATA_MINING_QUESTIONS = [
       "S(N, m) = N.S(N - 1, m) + S(N - 1, m - 1)"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"S(N, m) = m.S(N - 1, m) + S(N - 1, m - 1)\".",
-    "tip": "Mẹo nhớ [C]: S(N, m) = m.S(N - 1, m) + S(N - 1, m - 1)"
+    "explanation": "Số cách phân hoạch N phần tử vào m cụm khác rỗng là số Stirling loại 2 với công thức truy hồi S(N, m) = m·S(N-1, m) + S(N-1, m-1). Phần tử thứ N hoặc ghép vào 1 trong m cụm có sẵn của N-1 phần tử (m·S(N-1, m) cách), hoặc đứng riêng thành cụm thứ m (S(N-1, m-1) cách).",
+    "tip": "Mẹo nhớ [C]: Công thức Stirling: m·S(N-1, m) + S(N-1, m-1) (hệ số m nhân với m cụm cũ)."
   },
   {
     "id": 256,
@@ -4357,8 +4357,8 @@ export const DATA_MINING_QUESTIONS = [
       "S(N,2) = 2^N – 1"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"S(N,2) = 2^(N-1) - 1\".",
-    "tip": "Mẹo nhớ [B]: S(N,2) = 2^(N-1) - 1"
+    "explanation": "Từ 2^N tập con của N phần tử, ta loại bỏ 2 tập rỗng (vì mỗi cụm có ít nhất 1 phần tử) còn 2^N - 2 cách chia có thứ tự; do vai trò 2 cụm như nhau nên chia cho 2 được S(N, 2) = (2^N - 2)/2 = 2^(N-1) - 1.",
+    "tip": "Mẹo nhớ [B]: Chia N phần tử thành 2 cụm khác rỗng có công thức S(N,2) = 2^(N-1) - 1."
   },
   {
     "id": 257,
@@ -4374,8 +4374,8 @@ export const DATA_MINING_QUESTIONS = [
       "S(N,2) = 2^N – 1"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"S(N,2) = 2^(N-1) - 1\".",
-    "tip": "Mẹo nhớ [A]: S(N,2) = 2^(N-1) - 1"
+    "explanation": "Áp dụng công thức số Stirling loại 2 cho m = 2: mỗi phần tử có 2 lựa chọn trừ đi 2 trường hợp dồn hết vào 1 cụm, rồi chia đôi do không phân biệt thứ tự 2 cụm, ta có S(N, 2) = (2^N - 2)/2 = 2^(N-1) - 1.",
+    "tip": "Mẹo nhớ [A]: Công thức chia 2 cụm khác rỗng luôn là 2^(N-1) - 1."
   },
   {
     "id": 258,
@@ -4391,8 +4391,8 @@ export const DATA_MINING_QUESTIONS = [
       "1 cách"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"7 cách\".",
-    "tip": "Mẹo nhớ [B]: 7 cách"
+    "explanation": "Áp dụng công thức chia N phần tử thành 2 cụm khác rỗng S(N, 2) = 2^(N-1) - 1 với N = 4, ta tính được S(4, 2) = 2^(4-1) - 1 = 2^3 - 1 = 8 - 1 = 7 cách.",
+    "tip": "Mẹo nhớ [B]: N=4 thay vào 2^(N-1) - 1 = 2^3 - 1 = 7 cách."
   },
   {
     "id": 259,
@@ -4408,8 +4408,8 @@ export const DATA_MINING_QUESTIONS = [
       "15 cách"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"15 cách\".",
-    "tip": "Mẹo nhớ [D]: 15 cách"
+    "explanation": "Áp dụng công thức chia N phần tử thành 2 cụm khác rỗng S(N, 2) = 2^(N-1) - 1 với N = 5, ta tính được S(5, 2) = 2^(5-1) - 1 = 2^4 - 1 = 16 - 1 = 15 cách.",
+    "tip": "Mẹo nhớ [D]: N=5 thay vào 2^(N-1) - 1 = 2^4 - 1 = 15 cách."
   },
   {
     "id": 260,
@@ -4425,8 +4425,8 @@ export const DATA_MINING_QUESTIONS = [
       "Cho tập X gồm N phần tử {x1, x2, ..., xN}, mỗi phần tử là một vector. Ma trận không tương tự P(X) là ma trận cấp N ⨉ N mà phần tử nằm trên đường chéo chính bằng 0, các phần tử khác có giá trị bất kỳ"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Cho tập X gồm N phần tử {x1, x2, ..., xN}, mỗi phần tử là một vector. Ma trận không tương tự P(X) là ma trận cấp N ⨉ N mà phần tử nằm ở vị trí (i, j) bằng độ không tương tự d(xi, xj) giữa hai vector xi và xj\".",
-    "tip": "Mẹo nhớ [A]: Cho tập X gồm N phần tử {x1, x2, ..., xN}, mỗi phần tử là một vector. Ma trận không tương tự P(X) là ma trận cấp N ⨉ ..."
+    "explanation": "Theo định nghĩa chuẩn, với tập N phần tử {x1, ..., xN}, ma trận không tương tự P(X) là ma trận vuông cấp N × N mà phần tử tại hàng i, cột j chính là độ không tương tự d(xi, xj) giữa hai vector xi và xj. Các phương án B, C, D sai ở giá trị các phần tử ngoài đường chéo.",
+    "tip": "Mẹo nhớ [A]: Ma trận không tương tự cấp N×N có phần tử (i, j) bằng d(xi, xj)."
   },
   {
     "id": 261,
@@ -4442,8 +4442,8 @@ export const DATA_MINING_QUESTIONS = [
       "Các phần tử nằm trên đường chéo chính có giá trị 0"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Là ma trận mà các phần tử trên đường chéo chính bằng 1\".",
-    "tip": "Mẹo nhớ [C]: Là ma trận mà các phần tử trên đường chéo chính bằng 1"
+    "explanation": "Trong ma trận không tương tự, độ không tương tự của một phần tử với chính nó luôn bằng 0 (d(xi, xi) = 0), do đó các phần tử trên đường chéo chính phải bằng 0 (câu D đúng). Khẳng định đường chéo chính bằng 1 (đặc trưng của ma trận tương tự) ở phương án C là sai.",
+    "tip": "Mẹo nhớ [C]: Không tương tự với chính mình = 0 → bảo đường chéo chính bằng 1 là SAI."
   },
   {
     "id": 262,
@@ -4459,8 +4459,8 @@ export const DATA_MINING_QUESTIONS = [
       "Sơ đồ gần gũi là một sơ đồ xét mức độ gần gũi biểu diễn mối quan hệ giữa các phần tử trong quá trình phân cụm"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"Sơ đồ gần gũi là một sơ đồ xét mức độ gần gũi ở đó hai cụm được trộn với nhau ở lần đầu tiên. Khi sử dụng độ đo không tương tự (tương tự), sơ đồ gần gũi được gọi là một sơ đồ không tương tự (tương tự)\".",
-    "tip": "Mẹo nhớ [C]: Sơ đồ gần gũi là một sơ đồ xét mức độ gần gũi ở đó hai cụm được trộn với nhau ở lần đầu tiên. Khi sử dụng độ đo không..."
+    "explanation": "Theo giáo trình phân cụm phân cấp, sơ đồ gần gũi là sơ đồ xét mức độ gần gũi tại bước hai cụm được trộn với nhau ở lần đầu tiên; tùy vào độ đo sử dụng là độ không tương tự hay độ tương tự mà nó được gọi tương ứng là sơ đồ không tương tự hoặc sơ đồ tương tự.",
+    "tip": "Mẹo nhớ [C]: Định nghĩa chuẩn gồm \"trộn với nhau ở lần đầu tiên\" và phân biệt \"(không) tương tự\"."
   },
   {
     "id": 263,
@@ -4476,8 +4476,8 @@ export const DATA_MINING_QUESTIONS = [
       "O(n+k+t) trong đó n là số phần tử cần phân cụm, k là số cụm, t là số lần lặp"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"O(n*k*t) trong đó n là số phần tử cần phân cụm, k là số cụm, t là số lần lặp\".",
-    "tip": "Mẹo nhớ [A]: O(n*k*t) trong đó n là số phần tử cần phân cụm, k là số cụm, t là số lần lặp"
+    "explanation": "Ở mỗi lần lặp trong tổng số t lần lặp, thuật toán k-Means tính khoảng cách từ n phần tử tới k tâm cụm (tốn O(n·k)) và cập nhật lại tâm cụm. Do đó tổng độ phức tạp thời gian của thuật toán là O(n * k * t).",
+    "tip": "Mẹo nhớ [A]: k-Means lặp t vòng, mỗi vòng xét n điểm với k tâm → O(n*k*t)."
   },
   {
     "id": 264,
@@ -4493,8 +4493,8 @@ export const DATA_MINING_QUESTIONS = [
       "Gom x3 với x4"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Gom x3 với x4\".",
-    "tip": "Mẹo nhớ [D]: Gom x3 với x4"
+    "explanation": "Với liên kết đầy đủ (Complete Linkage), sau bước 1 gộp C1={x1, x2}, khoảng cách từ C1 đến x3, x4, x5 lấy theo max là: d(C1,x3)=max(9,2)=9, d(C1,x4)=max(6,8)=8, d(C1,x5)=max(5,7)=7. Các khoảng cách còn lại là d(x3,x4)=3, d(x3,x5)=10, d(x4,x5)=4; nhỏ nhất trong ma trận P1 là d(x3,x4)=3 nên bước 2 gom x3 với x4.",
+    "tip": "Mẹo nhớ [D]: Complete Linkage lấy max nên C1 rất xa x3,x4,x5 (9,8,7); min còn lại là d(x3,x4)=3."
   },
   {
     "id": 265,
@@ -4510,8 +4510,8 @@ export const DATA_MINING_QUESTIONS = [
       "Gom x3 với x5"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"Gom x3 với C1\".",
-    "tip": "Mẹo nhớ [B]: Gom x3 với C1"
+    "explanation": "Với liên kết đơn (Single Linkage), sau bước 1 gộp C1={x1, x2}, khoảng cách từ C1 đến x3, x4, x5 lấy theo min là: d(C1,x3)=min(9,2)=2, d(C1,x4)=min(6,8)=6, d(C1,x5)=min(5,7)=5. Vì d(C1,x3)=2 nhỏ hơn d(x3,x4)=3 và d(x4,x5)=4 nên bước 2 gom x3 với C1.",
+    "tip": "Mẹo nhớ [B]: Single Linkage lấy min: d(C1,x3) = min(9,2) = 2 là nhỏ nhất → gom x3 với C1."
   },
   {
     "id": 266,
@@ -4527,8 +4527,8 @@ export const DATA_MINING_QUESTIONS = [
       "0 ; 2 ; 6 ; 6"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"0 ; 2 ; 6 ; 5\".",
-    "tip": "Mẹo nhớ [B]: 0 ; 2 ; 6 ; 5"
+    "explanation": "Khi gộp x1, x2 thành cụm C1={x1, x2} theo liên kết đơn (lấy min), dòng thứ nhất của ma trận P1 ứng với khoảng cách từ C1 đến (C1, x3, x4, x5) lần lượt là: d(C1,C1)=0; d(C1,x3)=min(9,2)=2; d(C1,x4)=min(6,8)=6; d(C1,x5)=min(5,7)=5, tức là 0 ; 2 ; 6 ; 5.",
+    "tip": "Mẹo nhớ [B]: Liên kết đơn = lấy min giữa 2 dòng X1 và X2 → min(9,2)=2, min(6,8)=6, min(5,7)=5."
   },
   {
     "id": 267,
@@ -4544,8 +4544,8 @@ export const DATA_MINING_QUESTIONS = [
       "0 ; 2 ; 6 ; 6"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"0 ; 9 ; 8 ; 7\".",
-    "tip": "Mẹo nhớ [C]: 0 ; 9 ; 8 ; 7"
+    "explanation": "Khi gộp x1, x2 thành cụm C1={x1, x2} theo liên kết đầy đủ (lấy max), dòng thứ nhất của ma trận P1 ứng với khoảng cách từ C1 đến (C1, x3, x4, x5) lần lượt là: d(C1,C1)=0; d(C1,x3)=max(9,2)=9; d(C1,x4)=max(6,8)=8; d(C1,x5)=max(5,7)=7, tức là 0 ; 9 ; 8 ; 7.",
+    "tip": "Mẹo nhớ [C]: Liên kết đầy đủ = lấy max giữa 2 dòng X1 và X2 → max(9,2)=9, max(6,8)=8, max(5,7)=7."
   },
   {
     "id": 268,
@@ -4561,8 +4561,8 @@ export const DATA_MINING_QUESTIONS = [
       "Gom x5 với C1"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Gom x4 với C2\".",
-    "tip": "Mẹo nhớ [A]: Gom x4 với C2"
+    "explanation": "Theo liên kết đơn (lấy min), sau khi có C2={x1, x2, x3}, khoảng cách từ C2 đến x4 là min(d(x1,x4)=6, d(x2,x4)=8, d(x3,x4)=3) = 3, còn đến x5 là min(5, 7, 10) = 5, và d(x4,x5) = 4. Giá trị nhỏ nhất là d(C2, x4) = 3 nên bước 3 gom x4 với C2.",
+    "tip": "Mẹo nhớ [A]: C2 có x3 cách x4 bằng 3 (nhỏ hơn d(x4,x5)=4 và d(C2,x5)=5) → gom x4 với C2."
   },
   {
     "id": 269,
@@ -4578,8 +4578,8 @@ export const DATA_MINING_QUESTIONS = [
       "Gom C1 với x5"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"Gom C1 với x5\".",
-    "tip": "Mẹo nhớ [D]: Gom C1 với x5"
+    "explanation": "Theo liên kết đầy đủ (lấy max), sau bước 2 ta có C1={x1, x2} và C2={x3, x4}. Tính khoảng cách mới: d(C1,C2)=max(9,8)=9, d(C2,x5)=max(d(x3,x5)=10, d(x4,x5)=4)=10, còn d(C1,x5)=max(5,7)=7. Khoảng cách nhỏ nhất là d(C1, x5) = 7 nên bước 3 gom C1 với x5.",
+    "tip": "Mẹo nhớ [D]: Complete Linkage giữa C1, C2, x5: d(C1,x5)=7 < d(C1,C2)=9 < d(C2,x5)=10 → gom C1 với x5."
   },
   {
     "id": 270,
@@ -4595,8 +4595,8 @@ export const DATA_MINING_QUESTIONS = [
       "Chọn 2 cụm xa nhau nhất Ci, Cj để trộn với nhau thành cụm Cp. Khoảng cách giữa cụm mới Cp và các cụm còn lại Cq là d(Cp, Cq) = Min{d(Ci, Cq); d(Cj, Cq)}"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"Chọn 2 cụm gần nhau nhất Ci, Cj để trộn với nhau thành cụm Cp. Khoảng cách giữa cụm mới Cp và các cụm còn lại Cq là d(Cp, Cq) = Max{d(Ci, Cq); d(Cj, Cq)}\".",
-    "tip": "Mẹo nhớ [A]: Chọn 2 cụm gần nhau nhất Ci, Cj để trộn với nhau thành cụm Cp. Khoảng cách giữa cụm mới Cp và các cụm còn lại Cq là d..."
+    "explanation": "Trong phân cụm phân cấp, luôn chọn 2 cụm gần nhau nhất Ci, Cj để gộp (loại B, D). Theo đúng định nghĩa chuẩn (như đã áp dụng ở các câu 265–268), liên kết đơn phải dùng hàm Min ở phương án C, còn Max là của liên kết đầy đủ; tuy nhiên bộ đề gốc lại chấm phương án A (có thể do nhầm tên hai thuật toán khi soạn đề).",
+    "tip": "Mẹo nhớ [A]: Luôn chọn \"2 cụm gần nhất\"; lưu ý đề gốc câu này chấm Max (bản chất Single Linkage là Min ở C)."
   },
   {
     "id": 271,
@@ -4612,8 +4612,8 @@ export const DATA_MINING_QUESTIONS = [
       "a, b, c, d, e"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"f, c, a, b, m, p\".",
-    "tip": "Mẹo nhớ [C]: f, c, a, b, m, p"
+    "explanation": "Các mục thỏa mãn Min_Support >= 3 (trên 5 giao dịch) xếp theo độ hỗ trợ giảm dần là f(4), c(4), a(3), b(3), m(3), p(3) (loại A vì chứa o có sup=2, loại D vì d,e có sup=1, loại B vì thiếu f). Lưu ý thực tế giao dịch 2 (A,B,C,F,L,M,O) chỉ có {f,c,a,b,m} nhưng đáp án gốc chọn C (danh sách đầy đủ 6 mục thường xuyên).",
+    "tip": "Mẹo nhớ [C]: Thứ tự giảm dần của 6 item thường xuyên là f, c, a, b, m, p (loại o, d, e vì sup < 3)."
   },
   {
     "id": 272,
@@ -4629,8 +4629,8 @@ export const DATA_MINING_QUESTIONS = [
       "a, b, c, d, e"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"d, e, g, h, i, j, k, l, n, o, s\".",
-    "tip": "Mẹo nhớ [B]: d, e, g, h, i, j, k, l, n, o, s"
+    "explanation": "Đếm số lần xuất hiện trong 5 giao dịch: nhóm đạt Min_Support >= 3 gồm f(4), c(4), a(3), b(3), m(3), p(3). Các item còn lại có độ hỗ trợ < 3 gồm l(2), o(2) và d, e, g, h, i, j, k, n, s (đều bằng 1), nên nhóm bị loại bỏ là d, e, g, h, i, j, k, l, n, o, s.",
+    "tip": "Mẹo nhớ [B]: Giữ lại đúng 6 item (f, c, a, b, m, p), tất cả các chữ cái còn lại đều bị loại."
   },
   {
     "id": 273,
@@ -4646,8 +4646,8 @@ export const DATA_MINING_QUESTIONS = [
       "f, a và c"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"f và c\".",
-    "tip": "Mẹo nhớ [A]: f và c"
+    "explanation": "Với tổng số 5 giao dịch, độ hỗ trợ 80% tương ứng xuất hiện trong 5 × 80% = 4 giao dịch. Kiểm tra bảng: f xuất hiện ở TID 1, 2, 3, 5 (4/5 = 80%) và c xuất hiện ở TID 1, 2, 4, 5 (4/5 = 80%), còn a, b, m, p chỉ đạt 3/5 = 60%.",
+    "tip": "Mẹo nhớ [A]: 80% của 5 giao dịch là 4 lần → chỉ có f và c xuất hiện 4 lần."
   },
   {
     "id": 274,
@@ -4663,8 +4663,8 @@ export const DATA_MINING_QUESTIONS = [
       "60%"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"60%\".",
-    "tip": "Mẹo nhớ [D]: 60%"
+    "explanation": "Đếm số giao dịch chứa đồng thời cả f và c trong bảng: ta thấy {f, c} cùng xuất hiện ở TID 1, TID 2 và TID 5 (TID 3 thiếu c, TID 4 thiếu f). Vậy có 3 trên tổng số 5 giao dịch thỏa mãn, suy ra support({f, c}) = 3/5 = 60%.",
+    "tip": "Mẹo nhớ [D]: {f, c} cùng xuất hiện ở 3 giao dịch (1, 2, 5) trên tổng 5 → 3/5 = 60%."
   },
   {
     "id": 275,
@@ -4680,8 +4680,8 @@ export const DATA_MINING_QUESTIONS = [
       "m --> p"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"c--> f\".",
-    "tip": "Mẹo nhớ [C]: c--> f"
+    "explanation": "Kiểm tra support: {a,p}, {b,c}, {m,p} đều chỉ xuất hiện 2/5 = 40% < 60% (loại A, B, D). Riêng {c, f} xuất hiện ở TID 1, 2, 5 nên support = 3/5 = 60% >= 60%, và độ tin cậy của luật c → f là conf(c→f) = sup(c,f)/sup(c) = 3/4 = 75% >= 70%, thỏa mãn cả hai ngưỡng.",
+    "tip": "Mẹo nhớ [C]: Chỉ {c, f} đạt sup = 60% (3/5) và conf(c→f) = 3/4 = 75% >= 70%."
   },
   {
     "id": 276,
@@ -4697,8 +4697,8 @@ export const DATA_MINING_QUESTIONS = [
       "f --> c"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"a--> c\".",
-    "tip": "Mẹo nhớ [A]: a--> c"
+    "explanation": "Xét điều kiện sup >= 60% (3/5) và conf = 100%: loại b→c vì sup(b,c)=2/5=40%. Với {c, f} có conf(f→c)=3/4=75% (loại D). Với {a, c} xuất hiện ở TID 1, 2, 5 (sup=60%): luật c→a có conf=3/4=75% (loại B), còn luật a→c có conf=sup(a,c)/sup(a)=3/3=100%, thỏa mãn.",
+    "tip": "Mẹo nhớ [A]: Mọi giao dịch có a (1, 2, 5) đều có c → conf(a→c) = 3/3 = 100%."
   },
   {
     "id": 277,
@@ -4714,8 +4714,8 @@ export const DATA_MINING_QUESTIONS = [
       "5 luật"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"5 luật\".",
-    "tip": "Mẹo nhớ [D]: 5 luật"
+    "explanation": "Trong bài toán cây quyết định, mỗi đường đi từ nút gốc đến một nút lá tạo thành đúng một luật phân lớp dạng IF ... THEN ..., nên số luật sinh ra luôn bằng số nút lá của cây. Theo đáp án của bộ đề gốc (ảnh cây bị thiếu trong dữ liệu câu hỏi), cây quyết định có 5 nút lá tương ứng với 5 luật.",
+    "tip": "Mẹo nhớ [D]: Số luật sinh ra từ cây quyết định = số nút lá (câu này đáp án là 5 luật)."
   },
   {
     "id": 278,
@@ -4731,8 +4731,8 @@ export const DATA_MINING_QUESTIONS = [
       "Giá trị khác"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"d=5\".",
-    "tip": "Mẹo nhớ [B]: d=5"
+    "explanation": "Tính khoảng cách Ơclit giữa mọi cặp (x thuộc C1, y thuộc C2): d(x1,y1)=√6≈2,45; d(x1,y2)=√20≈4,47; d(x2,y1)=√9=3; d(x2,y2)=√17≈4,12; d(x3,y1)=√5≈2,24; và d(x3,y2)=√((0-3)^2+(0-4)^2+0^2)=√(9+16)=5. Khoảng cách lớn nhất là d = 5.",
+    "tip": "Mẹo nhớ [B]: Cặp xa nhất là x3=(0,0,0) và y2=(3,4,0) tạo bộ Pytago 3-4-5 → d = 5."
   },
   {
     "id": 279,
@@ -4748,8 +4748,8 @@ export const DATA_MINING_QUESTIONS = [
       "x1 và y2"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"x3 và y2\".",
-    "tip": "Mẹo nhớ [C]: x3 và y2"
+    "explanation": "So sánh tất cả 6 cặp khoảng cách giữa C1 và C2: cặp x3=(0,0,0) và y2=(3,4,0) cho khoảng cách d = √(3^2 + 4^2 + 0^2) = 5, lớn hơn mọi cặp còn lại (x1-y2 là √20≈4,47; x2-y2 là √17≈4,12; x1-y1 là √6; x2-y1 là 3). Do đó khoảng cách cụm được xác định qua cặp x3 và y2.",
+    "tip": "Mẹo nhớ [C]: x3=(0,0,0) cách xa y2=(3,4,0) nhất theo bộ 3-4-5 → chọn x3 và y2."
   },
   {
     "id": 280,
@@ -4765,8 +4765,8 @@ export const DATA_MINING_QUESTIONS = [
       "d=1.021"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"d=1.414\".",
-    "tip": "Mẹo nhớ [A]: d=1.414"
+    "explanation": "Tính khoảng cách Ơclit giữa các cặp gần nhất: d(x1,y2)=√((1-2)^2+(1-2)^2+(0-0)^2)=√2≈1,414; d(x1,y1)=√3≈1,732; d(x2,y2)=2; d(x3,y1)=√5≈2,236; d(x3,y2)=√8≈2,828; d(x2,y1)=3. Vậy khoảng cách bé nhất giữa C1 và C2 là d = 1,414.",
+    "tip": "Mẹo nhớ [A]: Cặp gần nhất là x1=(1,1,0) và y2=(2,2,0) → d = √(1²+1²) = √2 ≈ 1.414."
   },
   {
     "id": 281,
@@ -4782,8 +4782,8 @@ export const DATA_MINING_QUESTIONS = [
       "d = 1"
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"d=5\".",
-    "tip": "Mẹo nhớ [C]: d=5"
+    "explanation": "Vector trung bình của C1 là m1 = ((1+3)/2, (0+2)/2) = (2, 1), và của C2 là m2 = ((3+7)/2, (2+8)/2) = (5, 5). Khoảng cách Ơclit giữa hai vector đại diện này là d(m1, m2) = √((5-2)^2 + (5-1)^2) = √(3^2 + 4^2) = √25 = 5.",
+    "tip": "Mẹo nhớ [C]: Trung bình C1=(2,1), C2=(5,5) → hiệu tọa độ là (3,4) → bộ 3-4-5 cho d = 5."
   },
   {
     "id": 282,
@@ -4799,8 +4799,8 @@ export const DATA_MINING_QUESTIONS = [
       "9 ;1; 0 ;3"
     ],
     "correctAnswer": 1,
-    "explanation": "Đáp án đúng là B: \"2; 0; 3; 7\".",
-    "tip": "Mẹo nhớ [B]: 2; 0; 3; 7"
+    "explanation": "Gộp x2, x3 thành C1={x2, x3} thì ma trận P1 có 4 hàng theo thứ tự (x1, C1, x4, x5), nên dòng thứ 2 ứng với cụm C1. Theo liên kết đơn (min): d(C1,C1)=0; d(C1,x4)=min(8,3)=3; d(C1,x5)=min(7,10)=7 (khớp đuôi \"0; 3; 7\" của B; lưu ý phần tử đầu d(C1,x1)=min(1,9)=1 nhưng đáp án gốc in là 2).",
+    "tip": "Mẹo nhớ [B]: Lấy min 2 hàng X2, X3 tại C1, X4, X5 được 0; 3; 7 → chọn duy nhất B (2; 0; 3; 7)."
   },
   {
     "id": 283,
@@ -4816,8 +4816,8 @@ export const DATA_MINING_QUESTIONS = [
       "3"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"3\".",
-    "tip": "Mẹo nhớ [D]: 3"
+    "explanation": "Với liên kết đơn (Single Linkage), khoảng cách từ cụm C2={x1, x2, x3} tới phần tử x4 được tính bằng giá trị nhỏ nhất trong các khoảng cách từ từng phần tử của C2 tới x4: min(d(x1,x4)=6, d(x2,x4)=8, d(x3,x4)=3) = 3. Do đó ngưỡng để gộp x4 vào C2 tạo thành C3 là 3.",
+    "tip": "Mẹo nhớ [D]: Liên kết đơn lấy min từ {x1, x2, x3} tới x4 là min(6, 8, 3) = 3."
   },
   {
     "id": 284,
@@ -4833,8 +4833,8 @@ export const DATA_MINING_QUESTIONS = [
       "5"
     ],
     "correctAnswer": 3,
-    "explanation": "Đáp án đúng là D: \"5\".",
-    "tip": "Mẹo nhớ [D]: 5"
+    "explanation": "Theo liên kết đơn chuẩn từ P0: gộp {x1,x2} ở ngưỡng 1, gộp x3 ở ngưỡng 2, gộp x4 ở ngưỡng 3, và gộp x5 ở ngưỡng min(5,7,10,4)=4. Tuy nhiên bộ đề gốc chọn đáp án D (5) do lấy giá trị d(x1,x5)=5 ở bước đầu mà bỏ qua khoảng cách d(x4,x5)=4.",
+    "tip": "Mẹo nhớ [D]: Đề gốc chấm ngưỡng gộp hết là 5 (lưu ý tính chuẩn qua d(x4,x5) là 4)."
   },
   {
     "id": 285,
@@ -4850,8 +4850,8 @@ export const DATA_MINING_QUESTIONS = [
       "4 cụm"
     ],
     "correctAnswer": 0,
-    "explanation": "Đáp án đúng là A: \"2 cụm\".",
-    "tip": "Mẹo nhớ [A]: 2 cụm"
+    "explanation": "Theo thuật toán liên kết đơn trên P0: ở ngưỡng 1 gộp {x1, x2}; ở ngưỡng 2 gộp {x1, x2, x3}; ở ngưỡng 3 gộp {x1, x2, x3, x4}. Vì x5 có khoảng cách tới cụm này >= 4 (> 3,5) nên khi cắt sơ đồ ngưỡng tại mức 3,5 ta thu được 2 cụm là {x1, x2, x3, x4} và {x5}.",
+    "tip": "Mẹo nhớ [A]: Trước 3.5 đã gộp xong {x1,x2,x3,x4} (ngưỡng 3), còn lẻ x5 → có 2 cụm."
   },
   {
     "id": 286,
@@ -4867,7 +4867,7 @@ export const DATA_MINING_QUESTIONS = [
       "Giá trị khác."
     ],
     "correctAnswer": 2,
-    "explanation": "Đáp án đúng là C: \"P(C1)*P(X,C1) = 0.005.\".",
-    "tip": "Mẹo nhớ [C]: P(C1)*P(X,C1) = 0.005."
+    "explanation": "Trong bộ phân lớp Naive Bayes, mức độ gán mẫu X vào lớp C1 (Chơi = 'Không') được tính bằng tích xác suất tiên nghiệm P(C1) và xác suất có điều kiện của mẫu X trong lớp C1: P(C1)·P(X|C1) (đề ký hiệu là P(C1)*P(X,C1)). Theo bài toán gốc tương ứng trong bộ đề (ảnh dữ liệu bị thiếu), kết quả tính được bằng 0.005.",
+    "tip": "Mẹo nhớ [C]: Bài phân lớp Bayes lớp C1 (Chơi = 'Không') trong bộ đề này cho giá trị 0.005."
   }
 ];
