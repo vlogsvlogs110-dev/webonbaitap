@@ -150,7 +150,7 @@ export default function Navbar({
       className="sticky top-0 z-40 w-full bg-white/85 dark:bg-slate-950/85 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80"
       style={{ transform: 'translateZ(0)' }}
     >
-      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      <div className="max-w-[1440px] mx-auto px-3 sm:px-5 lg:px-6">
         <div className="flex items-center justify-between h-16 gap-2">
           
           {/* Left section: Logo & Subject Dropdown */}
@@ -267,7 +267,7 @@ export default function Navbar({
           </div>
 
           {/* Center Navigation Links (Desktop) */}
-          <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1 shrink-0">
+          <nav className="hidden xl:flex items-center gap-0.5 2xl:gap-1 min-w-0">
             {primaryNavItems.map((item) => {
               const Icon = item.icon;
               const isActive = currentPage === item.id;
@@ -277,7 +277,7 @@ export default function Navbar({
                   type="button"
                   onClick={() => handleNavClick(item.id)}
                   aria-current={isActive ? 'page' : undefined}
-                  className={`relative flex items-center gap-1.5 px-2.5 xl:px-3 py-1.5 rounded-xl text-xs xl:text-sm font-semibold transition-all shrink-0 cursor-pointer ${
+                  className={`relative flex items-center gap-1 2xl:gap-1.5 px-2 2xl:px-2.5 py-1.5 rounded-xl text-xs 2xl:text-[13px] font-semibold transition-all whitespace-nowrap shrink-0 cursor-pointer ${
                     isActive
                       ? isDataMining
                         ? 'text-amber-800 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/70 shadow-sm border border-amber-200/70 dark:border-amber-800/60'
@@ -303,7 +303,7 @@ export default function Navbar({
               <button
                 type="button"
                 onClick={() => setIsMoreMenuOpen(!isMoreMenuOpen)}
-                className={`flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs xl:text-sm font-semibold transition ${
+                className={`flex items-center gap-1 px-2 py-1.5 rounded-xl text-xs 2xl:text-[13px] font-semibold transition whitespace-nowrap ${
                   ['history', 'admin'].includes(currentPage)
                     ? 'text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-950/50'
                     : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60'
@@ -351,10 +351,10 @@ export default function Navbar({
                 title="Tài khoản người dùng"
               >
                 <span className="text-base">{currentUser?.avatar || '🦁'}</span>
-                <span className="hidden md:inline max-w-[85px] truncate text-slate-800 dark:text-slate-200">
+                <span className="hidden md:inline max-w-[72px] truncate text-slate-800 dark:text-slate-200">
                   {currentUser?.displayName || 'Khách'}
                 </span>
-                <span className={`text-[9px] px-1.5 py-0.2 rounded-full font-black uppercase ${
+                <span className={`hidden 2xl:inline-block text-[9px] px-1.5 py-0.2 rounded-full font-black uppercase ${
                   currentUser?.isGuest 
                     ? 'bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300' 
                     : 'bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300'
@@ -426,14 +426,14 @@ export default function Navbar({
             <button
               onClick={onOpenUpdateModal}
               title="Thông báo cập nhật mới"
-              className="relative p-2 text-slate-500 dark:text-slate-400 hover:text-amber-500 dark:hover:text-amber-400 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+              className="relative p-1.5 text-slate-500 dark:text-slate-400 hover:text-amber-500 dark:hover:text-amber-400 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition"
               aria-label="Thông báo cập nhật"
             >
-              <Bell className="w-4 h-4 sm:w-5 sm:h-5" />
+              <Bell className="w-4 h-4 sm:w-[18px] sm:h-[18px]" />
               {hasUnseenUpdate && (
-                <span className="absolute top-1.5 right-1.5 flex h-2.5 w-2.5">
+                <span className="absolute top-1 right-1 flex h-2 w-2">
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
-                  <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-amber-500"></span>
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
                 </span>
               )}
             </button>
@@ -442,13 +442,13 @@ export default function Navbar({
             <button
               onClick={() => setIsSoundModalOpen(true)}
               title={soundEnabled ? 'Cài đặt âm thanh (Đang bật)' : 'Cài đặt âm thanh (Đang tắt)'}
-              className="p-2 text-slate-500 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+              className="p-1.5 text-slate-500 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition"
               aria-label="Cài đặt Âm thanh"
             >
               {soundEnabled ? (
-                <Volume2 className={`w-4 h-4 sm:w-5 sm:h-5 ${isMaNguonMo ? 'text-emerald-600 dark:text-emerald-400' : 'text-indigo-600 dark:text-indigo-400'}`} />
+                <Volume2 className={`w-4 h-4 sm:w-[18px] sm:h-[18px] ${isMaNguonMo ? 'text-emerald-600 dark:text-emerald-400' : 'text-indigo-600 dark:text-indigo-400'}`} />
               ) : (
-                <VolumeX className="w-4 h-4 sm:w-5 sm:h-5 text-slate-400" />
+                <VolumeX className="w-4 h-4 sm:w-[18px] sm:h-[18px] text-slate-400" />
               )}
             </button>
 
@@ -456,26 +456,26 @@ export default function Navbar({
             <button
               onClick={toggleDarkMode}
               title={darkMode ? 'Chuyển sang chế độ sáng' : 'Chuyển sang chế độ tối'}
-              className="p-2 text-slate-500 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+              className="p-1.5 text-slate-500 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition"
               aria-label="Toggle Dark Mode"
             >
-              {darkMode ? <Sun className="w-4 h-4 sm:w-5 sm:h-5 text-amber-400" /> : <Moon className="w-4 h-4 sm:w-5 sm:h-5 text-slate-600" />}
+              {darkMode ? <Sun className="w-4 h-4 sm:w-[18px] sm:h-[18px] text-amber-400" /> : <Moon className="w-4 h-4 sm:w-[18px] sm:h-[18px] text-slate-600" />}
             </button>
 
             {/* Quick Reset Button */}
             <button
               onClick={onOpenResetModal}
               title="Làm lại từ đầu môn này"
-              className="p-2 text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 rounded-xl hover:bg-rose-50 dark:hover:bg-rose-950/40 transition"
+              className="p-1.5 text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 rounded-xl hover:bg-rose-50 dark:hover:bg-rose-950/40 transition"
               aria-label="Làm lại từ đầu"
             >
-              <RotateCcw className="w-4 h-4 sm:w-5 sm:h-5" />
+              <RotateCcw className="w-4 h-4 sm:w-[18px] sm:h-[18px]" />
             </button>
 
             {/* Mobile Menu Trigger */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden p-2 text-slate-600 dark:text-slate-300 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none"
+              className="xl:hidden p-1.5 text-slate-600 dark:text-slate-300 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none"
               aria-label="Open Navigation Menu"
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -487,7 +487,7 @@ export default function Navbar({
 
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white/98 dark:bg-slate-900/98 backdrop-blur-xl px-4 pt-3 pb-6 space-y-3 shadow-2xl animate-pop">
+        <div className="xl:hidden border-t border-slate-200 dark:border-slate-800 bg-white/98 dark:bg-slate-900/98 backdrop-blur-xl px-4 pt-3 pb-6 space-y-3 shadow-2xl animate-pop">
           
           {/* Mobile User Profile Section */}
           <div className="p-3 rounded-2xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 flex items-center justify-between">
