@@ -1,8 +1,27 @@
 import { INITIAL_QUESTIONS as CLOUD_QUESTIONS } from './questions.js';
 import { MA_NGUON_MO_QUESTIONS } from './ma_nguon_mo_questions.js';
 import { DATA_MINING_QUESTIONS } from './data_mining_questions.js';
+import { GIAI_THUAT_SONG_SONG_QUESTIONS } from './giai_thuat_song_song_questions.js';
 
 export const SUBJECTS = [
+  {
+    id: 'giai-thuat-song-song',
+    name: 'Khái quát về giải thuật song song',
+    shortName: 'Giải thuật song song',
+    badge: '228 câu có ảnh',
+    description: 'Ngân hàng 228 câu hỏi trắc nghiệm Khái quát về giải thuật song song chuẩn EduQuiz HUBT (gồm 4 phần, 70 câu có sơ đồ minh họa Flynn, Pipeline, P-RAM, Mạng liên kết, Lập trình Pthread/OpenMP/MPI).',
+    totalQuestions: GIAI_THUAT_SONG_SONG_QUESTIONS.length,
+    initialQuestions: GIAI_THUAT_SONG_SONG_QUESTIONS,
+    storagePrefix: 'giai_thuat_song_song_quiz',
+    iconName: 'Cpu',
+    themeColor: 'cyan',
+    parts: [
+      { id: 1, name: 'Phần 1: Tổng quan Xử lý song song & Phân loại Flynn (SISD, SIMD, MISD, MIMD)', range: 'Câu 1 - 60' },
+      { id: 2, name: 'Phần 2: Pipeline, Máy P-RAM & Mô hình Bộ nhớ (Chia sẻ, Phân tán, Lai)', range: 'Câu 61 - 125' },
+      { id: 3, name: 'Phần 3: Mạng liên kết (Tuyến tính, Vòng, Lưới, Hình hộp) & Đánh giá hiệu năng', range: 'Câu 126 - 185' },
+      { id: 4, name: 'Phần 4: Xung đột đọc/ghi, Lập trình song song (Pthread, OpenMP, MPI) & Thuật toán', range: 'Câu 186 - 228' }
+    ]
+  },
   {
     id: 'data-mining',
     name: 'Data Mining (Khai phá dữ liệu)',
@@ -65,7 +84,7 @@ export const SUBJECTS = [
   }
 ];
 
-export const DEFAULT_SUBJECT_ID = 'data-mining';
+export const DEFAULT_SUBJECT_ID = 'giai-thuat-song-song';
 
 export function getSubjectById(id) {
   return SUBJECTS.find(s => s.id === id) || SUBJECTS[0];

@@ -13,6 +13,7 @@ import {
   ArrowRight,
   Terminal,
   Cloud,
+  Cpu,
   Layers,
   Swords,
   ArrowUpRight
@@ -40,6 +41,7 @@ export default function HomePage({
   const handleTriggerReset = onOpenResetModal || onResetProgress;
   const isMaNguonMo = activeSubject?.id === 'ma-nguon-mo';
   const isDataMining = activeSubject?.id === 'data-mining';
+  const isParallel = activeSubject?.id === 'giai-thuat-song-song';
 
   const accent = isDataMining
     ? {
@@ -48,6 +50,14 @@ export default function HomePage({
         text: 'text-amber-600 dark:text-amber-400',
         ring: '#d97706',
         badge: 'bg-amber-600 text-white'
+      }
+    : isParallel
+    ? {
+        solid: 'bg-cyan-600 hover:bg-cyan-700 text-white border-cyan-700',
+        soft: 'bg-cyan-50 dark:bg-cyan-950/50 text-cyan-700 dark:text-cyan-300 border-cyan-200 dark:border-cyan-800/60',
+        text: 'text-cyan-600 dark:text-cyan-400',
+        ring: '#0891b2',
+        badge: 'bg-cyan-600 text-white'
       }
     : isMaNguonMo
     ? {
@@ -67,6 +77,7 @@ export default function HomePage({
 
   const renderSubjectIcon = (id, className = 'w-4 h-4') => {
     if (id === 'data-mining') return <Database className={className} />;
+    if (id === 'giai-thuat-song-song') return <Cpu className={className} />;
     if (id === 'ma-nguon-mo') return <Terminal className={className} />;
     return <Cloud className={className} />;
   };
@@ -129,6 +140,8 @@ export default function HomePage({
               <span>
                 {isDataMining
                   ? '286 câu hỏi chuẩn • 121 câu hình ảnh'
+                  : isParallel
+                  ? '228 câu hỏi chuẩn • 70 câu hình ảnh'
                   : isMaNguonMo
                   ? '272 câu hỏi chuẩn • 44 câu hình ảnh'
                   : '228 câu hỏi chuẩn • 11 phần kiến thức'}
@@ -138,6 +151,8 @@ export default function HomePage({
             <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-slate-900 dark:text-white tracking-tight leading-[1.15]">
               {isDataMining
                 ? 'Ôn thi Data Mining'
+                : isParallel
+                ? 'Ôn thi Giải thuật song song'
                 : isMaNguonMo
                 ? 'Ôn thi Mã nguồn mở'
                 : 'Ôn thi Cloud Computing'}
@@ -146,6 +161,8 @@ export default function HomePage({
             <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base max-w-2xl leading-relaxed">
               {isDataMining
                 ? 'Hệ thống luyện thi Khai phá dữ liệu: Apriori & FP-Growth, Cây quyết định ID3/CLS/ILA, Chuẩn hóa & Phân cụm K-Means, Phân lớp Bayes kèm hình ảnh minh họa.'
+                : isParallel
+                ? 'Ngân hàng 228 câu hỏi Khái quát về giải thuật song song: Phân loại Flynn (SISD/SIMD/MISD/MIMD), Pipeline, P-RAM, Mạng liên kết, Speedup/Cost & Pthread/OpenMP/MPI.'
                 : isMaNguonMo
                 ? 'Bộ đề trắc nghiệm chính thức: Copyleft, Giấy phép GPL/BSD, Hệ điều hành Linux, Quản trị XAMPP, phpMyAdmin và Moodle E-Learning.'
                 : 'Ngân hàng trắc nghiệm Điện toán đám mây toàn diện 11 phần: IaaS/PaaS/SaaS, Virtualization, Public/Private Cloud, Security và DevOps.'}
@@ -273,8 +290,8 @@ export default function HomePage({
         <StatsCard
           title="Tổng số câu"
           value={totalQuestions}
-          subtitle={isDataMining ? '4 phần • 121 ảnh' : isMaNguonMo ? '3 phần chuẩn' : '11 phần chuẩn'}
-          color={isDataMining ? 'amber' : isMaNguonMo ? 'emerald' : 'indigo'}
+          subtitle={isDataMining ? '4 phần • 121 ảnh' : isParallel ? '4 phần • 70 ảnh' : isMaNguonMo ? '3 phần chuẩn' : '11 phần chuẩn'}
+          color={isDataMining ? 'amber' : isParallel ? 'cyan' : isMaNguonMo ? 'emerald' : 'indigo'}
           icon={HelpCircle}
           onClick={() => onNavigate('practice')}
         />

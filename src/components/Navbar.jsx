@@ -26,7 +26,8 @@ import {
   LogOut,
   Zap,
   ShieldCheck,
-  Gamepad2
+  Gamepad2,
+  Cpu
 } from 'lucide-react';
 import SoundModal from './SoundModal';
 import { createGuestUser, logout } from '../utils/auth';
@@ -61,8 +62,10 @@ export default function Navbar({
 
   const isMaNguonMo = activeSubject?.id === 'ma-nguon-mo';
   const isDataMining = activeSubject?.id === 'data-mining';
+  const isParallel = activeSubject?.id === 'giai-thuat-song-song';
   const renderSubjectIcon = (id, className = 'w-4 h-4') => {
     if (id === 'data-mining') return <Database className={className} />;
+    if (id === 'giai-thuat-song-song') return <Cpu className={className} />;
     if (id === 'ma-nguon-mo') return <Terminal className={className} />;
     return <Cloud className={className} />;
   };
@@ -163,6 +166,8 @@ export default function Navbar({
               <div className={`w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform ${
                 isDataMining
                   ? 'bg-amber-600 shadow-amber-600/20'
+                  : isParallel
+                  ? 'bg-cyan-600 shadow-cyan-600/20'
                   : isMaNguonMo
                   ? 'bg-emerald-600 shadow-emerald-600/20'
                   : 'bg-blue-600 shadow-blue-600/20'
@@ -173,14 +178,16 @@ export default function Navbar({
                 <div className={`text-xs sm:text-sm font-extrabold tracking-tight leading-none ${
                   isDataMining
                     ? 'text-amber-600 dark:text-amber-400'
+                    : isParallel
+                    ? 'text-cyan-600 dark:text-cyan-400'
                     : isMaNguonMo
                     ? 'text-emerald-600 dark:text-emerald-400'
                     : 'text-indigo-600 dark:text-indigo-400'
                 }`}>
-                  {isDataMining ? 'DATA MINING' : isMaNguonMo ? 'MÃ NGUỒN MỞ' : 'CLOUD QUIZ'}
+                  {isDataMining ? 'DATA MINING' : isParallel ? 'GIẢI THUẬT SONG SONG' : isMaNguonMo ? 'MÃ NGUỒN MỞ' : 'CLOUD QUIZ'}
                 </div>
                 <span className="text-[10px] font-semibold text-slate-400 dark:text-slate-500 tracking-wider">
-                  {isDataMining ? '286 CÂU CÓ ẢNH' : isMaNguonMo ? '272 CÂU CÓ ẢNH' : '228 CÂU CHUẨN'}
+                  {isDataMining ? '286 CÂU CÓ ẢNH' : isParallel ? '228 CÂU CÓ ẢNH' : isMaNguonMo ? '272 CÂU CÓ ẢNH' : '228 CÂU CHUẨN'}
                 </span>
               </div>
             </button>
@@ -196,6 +203,8 @@ export default function Navbar({
                   className={`flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-bold transition-all border shadow-sm cursor-pointer ${
                     isDataMining
                       ? 'bg-amber-50 dark:bg-amber-950/60 border-amber-300 dark:border-amber-800 text-amber-800 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-900/60'
+                      : isParallel
+                      ? 'bg-cyan-50 dark:bg-cyan-950/60 border-cyan-300 dark:border-cyan-800 text-cyan-800 dark:text-cyan-300 hover:bg-cyan-100 dark:hover:bg-cyan-900/60'
                       : isMaNguonMo
                       ? 'bg-emerald-50 dark:bg-emerald-950/60 border-emerald-300 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300 hover:bg-emerald-100 dark:hover:bg-emerald-900/60'
                       : 'bg-indigo-50 dark:bg-indigo-950/60 border-indigo-300 dark:border-indigo-800 text-indigo-800 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-900/60'
@@ -220,6 +229,7 @@ export default function Navbar({
                       const isSubActive = sub.id === activeSubject?.id;
                       const isMnm = sub.id === 'ma-nguon-mo';
                       const isDm = sub.id === 'data-mining';
+                      const isPar = sub.id === 'giai-thuat-song-song';
                       return (
                         <button
                           key={sub.id}
@@ -232,6 +242,8 @@ export default function Navbar({
                             isSubActive
                               ? isDm
                                 ? 'bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300'
+                                : isPar
+                                ? 'bg-cyan-50 dark:bg-cyan-950/60 text-cyan-700 dark:text-cyan-300'
                                 : isMnm 
                                 ? 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300' 
                                 : 'bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300'
@@ -243,8 +255,8 @@ export default function Navbar({
                             <div>
                               <div className="font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
                                 <span>{sub.name}</span>
-                                {isDm && (
-                                  <span className="px-1.5 py-0.2 rounded text-[10px] bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300 font-bold">
+                                {isPar && (
+                                  <span className="px-1.5 py-0.2 rounded text-[10px] bg-cyan-100 text-cyan-800 dark:bg-cyan-950 dark:text-cyan-300 font-bold">
                                     Mới
                                   </span>
                                 )}
@@ -281,6 +293,8 @@ export default function Navbar({
                     isActive
                       ? isDataMining
                         ? 'text-amber-800 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/70 shadow-sm border border-amber-200/70 dark:border-amber-800/60'
+                        : isParallel
+                        ? 'text-cyan-800 dark:text-cyan-300 bg-cyan-50 dark:bg-cyan-950/70 shadow-sm border border-cyan-200/70 dark:border-cyan-800/60'
                         : isMaNguonMo
                         ? 'text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/70 shadow-sm border border-emerald-200/60 dark:border-emerald-800/60'
                         : 'text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-950/70 shadow-sm border border-indigo-200/60 dark:border-indigo-800/60'
@@ -538,6 +552,7 @@ export default function Navbar({
                   const isSubActive = sub.id === activeSubject?.id;
                   const isMnm = sub.id === 'ma-nguon-mo';
                   const isDm = sub.id === 'data-mining';
+                  const isPar = sub.id === 'giai-thuat-song-song';
                   return (
                     <button
                       key={sub.id}
@@ -550,6 +565,8 @@ export default function Navbar({
                         isSubActive
                           ? isDm
                             ? 'bg-amber-600 border-amber-500 text-white shadow-md'
+                            : isPar
+                            ? 'bg-cyan-600 border-cyan-500 text-white shadow-md'
                             : isMnm
                             ? 'bg-emerald-600 border-emerald-500 text-white shadow-md'
                             : 'bg-indigo-600 border-indigo-500 text-white shadow-md'

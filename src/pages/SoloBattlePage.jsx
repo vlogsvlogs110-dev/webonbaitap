@@ -1978,7 +1978,7 @@ export default function SoloBattlePage({
                                   : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:border-indigo-300 disabled:opacity-60'
                               }`}
                             >
-                              <span>{sub.id === 'data-mining' ? '⛏️' : sub.id === 'ma-nguon-mo' ? '🐧' : '☁️'}</span>
+                              <span>{sub.id === 'data-mining' ? '⛏️' : sub.id === 'giai-thuat-song-song' ? '⚡' : sub.id === 'ma-nguon-mo' ? '🐧' : '☁️'}</span>
                               <span className="truncate">{sub.name}</span>
                             </button>
                           );
