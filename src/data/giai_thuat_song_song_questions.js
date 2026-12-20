@@ -44,12 +44,12 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "options": [
       "Là mô hình giống như máy tuần tự",
       "Là mô hình song song thực sự",
-      "Là mô hình chia sẻ bộ nhớ",
+      "Là mô hình đa luồng lệnh xử lý trên một luồng dữ liệu duy nhất (nguyên lý đường ống / mảng tâm thu)",
       "Là mô hình song song hóa về mặt dữ liệu"
     ],
     "correctAnswer": 2,
-    "explanation": "MISD viết tắt của Multiple Instruction, Single Data (nhiều luồng lệnh cùng xử lý trên một luồng dữ liệu duy nhất). Trong bộ đề thi môn học này, khi đối chiếu 4 mô hình Flynn (SISD tuần tự, SIMD song song dữ liệu, MIMD song song thực sự), đáp án quy ước gán cho MISD là phương án C (mô hình chia sẻ bộ nhớ).",
-    "tip": "Mẹo nhớ [C]: Theo bộ đề: SISD tuần tự, SIMD dữ liệu, MIMD thực sự, MISD -> chia sẻ bộ nhớ."
+    "explanation": "MISD (Multiple Instruction, Single Data) là mô hình nhiều luồng lệnh cùng tác động lên một luồng dữ liệu duy nhất (ví dụ mảng tâm thu / đường ống xử lý).",
+    "tip": "Mẹo nhớ [C]: MISD = Multiple Instruction, Single Data (đa luồng lệnh, đơn luồng dữ liệu)."
   },
   {
     "id": 4,
@@ -158,7 +158,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "originalNum": 10,
     "originalNumber": 10,
     "part": "Phần 1: Tổng quan Xử lý song song & Phân loại Flynn (SISD, SIMD, MISD, MIMD)",
-    "question": "Bài toán nào không thể thực hiện được giải thuật song hóa?",
+    "question": "Theo công thức lặp tuần tự F[i] = F[i-1] + F[i-2], bài toán nào có phụ thuộc dữ liệu trực tiếp khó song song hóa trực tiếp nhất?",
     "image": null,
     "options": [
       "Nhân ma trận với ma trận",
@@ -167,7 +167,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Tìm số nguyên tố nhỏ hơn N"
     ],
     "correctAnswer": 2,
-    "explanation": "Theo công thức truy hồi F(n) = F(n-1) + F(n-2), để tính phần tử thứ n bắt buộc phải có kết quả của hai bước liền trước nên các bước bị phụ thuộc tuần tự chặt chẽ, không thể chia đoạn tính song song trực tiếp như nhân ma trận hay sàng số nguyên tố. Vì vậy trong bài giảng môn học, Fibonacci được xếp vào bài toán không thực hiện giải thuật song song hóa được.",
+    "explanation": "Với công thức truy hồi tuần tự F[i] = F[i-1] + F[i-2], mỗi bước phụ thuộc trực tiếp vào 2 bước liền trước nên không thể chia đều trực tiếp như nhân ma trận hay sàng nguyên tố (chú ý: nếu biến đổi sang lũy thừa ma trận 2x2 kết hợp parallel prefix vẫn song song hóa được).",
     "tip": "Mẹo nhớ [C]: Fibonacci phụ thuộc kết quả bước trước -> không song song hóa trực tiếp."
   },
   {
@@ -396,7 +396,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "originalNum": 24,
     "originalNumber": 24,
     "part": "Phần 1: Tổng quan Xử lý song song & Phân loại Flynn (SISD, SIMD, MISD, MIMD)",
-    "question": "Sau khi mỗi máy thực thực hiện n/2 phép tính nhân của bài toán tính giai thừa trên cụm máy sẽ\nlàm gì?",
+    "question": "Sau khi mỗi máy thực hiện n/2 phép tính nhân của bài toán tính giai thừa trên cụm máy sẽ\nlàm gì?",
     "image": null,
     "options": [
       "Máy 2 gửi kết quả về máy 1.",
@@ -464,7 +464,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "originalNum": 28,
     "originalNumber": 28,
     "part": "Phần 1: Tổng quan Xử lý song song & Phân loại Flynn (SISD, SIMD, MISD, MIMD)",
-    "question": "Bài toán Fibonaci sẽ thực hiện theo giải thuật song song như thế nào?",
+    "question": "Bài toán Fibonaci theo công thức lặp tuần tự F[i] = F[i-1] + F[i-2] sẽ thực hiện theo giải thuật song song trực tiếp như thế nào?",
     "image": null,
     "options": [
       "Chia bài toán thành bài toán nhỏ hơn, gán mỗi bài toán nhỏ cho mỗi bộ xử lý khác nhau thực hiện.",
@@ -473,7 +473,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Thực hiện được theo thuật giải song song."
     ],
     "correctAnswer": 1,
-    "explanation": "Dãy Fibonacci xác định theo công thức truy hồi F(n) = F(n-1) + F(n-2), giá trị sau phụ thuộc trực tiếp vào hai giá trị liền trước nên không thể chia đoạn tính độc lập đồng thời. Do đó trong khuôn khổ môn học, bài toán này không xử lý theo giải thuật song song được.",
+    "explanation": "Ở dạng lặp tuần tự F[i] = F[i-1] + F[i-2], giá trị sau phụ thuộc trực tiếp vào hai giá trị trước nên không song song hóa trực tiếp được (muốn song song hóa phải đổi sang thuật toán lũy thừa ma trận).",
     "tip": "Mẹo nhớ [B]: Fibonacci có phụ thuộc bước trước -> không xử lý song song được."
   },
   {
@@ -537,7 +537,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "options": [
       "Các bộ xử lý không truyền dữ liệu cho nhau",
       "Các bộ xử lý truyền dữ liệu không cần mạng",
-      "Các bộ xử lý truyền dữ liệu truyền dự liệu thông qua mạng",
+      "Các bộ xử lý truyền dữ liệu thông qua mạng",
       "Tất cả đều sai"
     ],
     "correctAnswer": 2,
@@ -622,7 +622,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "options": [
       "Processor 2",
       "Procedure 2",
-      "Tất cả đề đúng",
+      "Tất cả đều đúng",
       "Tất cả đều sai"
     ],
     "correctAnswer": 0,
@@ -688,10 +688,10 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "question": "Hình vẽ trên phát biểu nào đúng?",
     "image": "/images/giai-thuat-song-song/gtss_04.png",
     "options": [
-      "Chỉ có bộ xử lý 1 được phép truy cập vào bộ",
-      "Chỉ có bộ xử lý 2 được phép truy cập vào bộ nhớ nhớ",
-      "Chỉ có bộ xử lý 3 được phép truy cập vào bộ",
-      "Tất cả bộ xử lý đều được phép truy cập nhớ vào bộ nhớ"
+      "Chỉ có bộ xử lý 1 được phép truy cập vào bộ nhớ",
+      "Chỉ có bộ xử lý 2 được phép truy cập vào bộ nhớ",
+      "Chỉ có bộ xử lý 3 được phép truy cập vào bộ nhớ",
+      "Tất cả bộ xử lý đều được phép truy cập vào bộ nhớ"
     ],
     "correctAnswer": 3,
     "explanation": "Trên hình gtss_04.png, có các đường nối từ biến a trong Shared memory space tới cả proc1, proc2, proc3 và procN. Điều đó thể hiện tất cả bộ xử lý đều được phép truy cập vào bộ nhớ dùng chung.",
@@ -807,8 +807,8 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "question": "Phát biểu nào sai?",
     "image": null,
     "options": [
-      "Mô hình SISD thực hiện theo 1 thứ tự nhất",
-      "Mô hình SISD thực hiện không theo thứ định tự nào cả",
+      "Mô hình SISD thực hiện theo 1 thứ tự nhất định",
+      "Mô hình SISD thực hiện không theo thứ tự nào cả",
       "Mô hình SISD có một bộ xử lý",
       "Mô hình SISD thực hiện một lệnh tại một thời điểm"
     ],
@@ -995,7 +995,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "image": "/images/giai-thuat-song-song/gtss_07.png",
     "options": [
       "Đơn luồng lệnh, đa luồng dữ liệu",
-      "Đơn luồng dữ liệu, đơn luồng dữ liệu",
+      "Đơn luồng lệnh, đơn luồng dữ liệu",
       "Đa luồng lệnh, đơn luồng dữ liệu",
       "Đa luồng lệnh, đa luồng dữ liệu"
     ],
@@ -1064,7 +1064,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "options": [
       "Đa luồng lệnh, đơn luồng dữ liệu",
       "Đơn luồng lệnh, đơn luồng dữ liệu",
-      "Đa luồng lệnh, đa luồng dữ liệu ﻿",
+      "Đơn luồng lệnh, đa luồng dữ liệu",
       "Đa luồng lệnh, đa luồng dữ liệu"
     ],
     "correctAnswer": 0,
@@ -1081,7 +1081,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "options": [
       "IS",
       "CU",
-      "Tất cả đều đúng",
+      "DS",
       "Tất cả đều sai"
     ],
     "correctAnswer": 0,
@@ -1284,7 +1284,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "image": "/images/giai-thuat-song-song/gtss_12.png",
     "options": [
       "Instruction Stream A, Instruction Stream B, Instruction Stream C",
-      "Data Input Stream AData Input Stream B, Data Input Stream C",
+      "Data Input Stream A, Data Input Stream B, Data Input Stream C",
       "Tất cả đều đúng",
       "Tất cả đều sai"
     ],
@@ -1810,13 +1810,13 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "question": "Hình trên xây dựng theo công thức nào?",
     "image": "/images/giai-thuat-song-song/gtss_18.png",
     "options": [
-      "S in =S out + a[i]",
+      "S out = S in + a[i]",
       "S = S + a[i]",
       "Tất cả đều đúng",
       "Tất cả đều sai"
     ],
     "correctAnswer": 0,
-    "explanation": "Trong sơ đồ đường ống tính tổng mảng a[0..4], mỗi phần tử xử lý nhận giá trị tích lũy từ trước và cộng thêm a[i] để truyền sang bước sau (về mặt toán học là Sout = Sin + a[i]; lưu ý trong ngân hàng đề gốc đáp án A ghi 'S in =S out + a[i]').",
+    "explanation": "Trong sơ đồ đường ống tính tổng mảng a[0..4], mỗi bộ xử lý nhận giá trị tích lũy từ trước (S_in), cộng thêm phần tử a[i] và xuất ra S_out = S_in + a[i] cho bước kế tiếp.",
     "tip": "Mẹo nhớ [A]: Hình có Sin, Sout và a[i] => công thức chứa S và a[i] (đề chọn A)."
   },
   {
@@ -1824,7 +1824,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "originalNum": 108,
     "originalNumber": 108,
     "part": "Phần 2: Pipeline, Máy P-RAM & Mô hình Bộ nhớ (Chia sẻ, Phân tán, Lai)",
-    "question": "Mỗi ô nhớ của bộ nhớ kết hợp gồm mấy tín hiệu đầu ra vào?",
+    "question": "Mỗi ô nhớ của bộ nhớ kết hợp gồm mấy tín hiệu đầu ra?",
     "image": "/images/giai-thuat-song-song/gtss_19.png",
     "options": [
       "4 tín hiệu",
@@ -1998,12 +1998,12 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "image": "/images/giai-thuat-song-song/gtss_24.png",
     "options": [
       "Các bộ xử lý có một vùng nhớ chung",
-      "Mỗi bộ xử lý có một vùng nhớ riêng",
+      "Mỗi nút (cụm CPU) có một vùng nhớ riêng kết hợp chia sẻ bộ nhớ trong nút",
       "Tất cả đều đúng",
       "Tất cả đều sai"
     ],
     "correctAnswer": 1,
-    "explanation": "Hình vẽ minh họa kiến trúc bộ nhớ lai (Hybrid Distributed-Shared Memory), trong đó hệ thống gồm nhiều nút tách biệt nối qua 'network' và mỗi nút/cụm xử lý nắm giữ một vùng nhớ cục bộ riêng biệt so với các nút khác (ngân hàng đề chấm chọn B).",
+    "explanation": "Trong kiến trúc bộ nhớ lai (Hybrid Distributed-Shared Memory), các CPU trong cùng một nút dùng chung bộ nhớ cục bộ, và mỗi nút lại có vùng nhớ riêng kết nối qua mạng.",
     "tip": "Mẹo nhớ [B]: Câu bộ nhớ lai (hình gtss_24) trong đề chọn 'Mỗi bộ xử lý có một vùng nhớ riêng'."
   },
   {
@@ -2066,7 +2066,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "image": null,
     "options": [
       "Là mạng các thành phần của hệ thống máy tính, trong đó các BXL, bộ nhớ được liên kết với nhau một cách cố định, không thay đổi được",
-      "Là mạng các thành phần của hệ thống máy tính, trong đó các BXL, bộ nhớ được liên kết với nhau một cách cố định, có thể thay đổi được",
+      "Là mạng các thành phần của hệ thống máy tính, trong đó các BXL, bộ nhớ được liên kết với nhau một cách không cố định, có thể thay đổi được",
       "Tất cả đều đúng",
       "Tất cả đều sai"
     ],
@@ -2083,7 +2083,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "image": null,
     "options": [
       "Là mạng các thành phần của hệ thống máy tính, trong đó các BXL, bộ nhớ được liên kết với nhau một cách cố định, không thay đổi được",
-      "Là mạng các thành phần của hệ thống máy tính, trong đó các BXL, bộ nhớ được liên kết với nhau một cách cố định, có thể thay đổi được",
+      "Là mạng các thành phần của hệ thống máy tính, trong đó các BXL, bộ nhớ được liên kết với nhau một cách không cố định, có thể thay đổi được",
       "Tất cả đều đúng",
       "Tất cả đều sai"
     ],
@@ -2167,8 +2167,8 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "question": "Mô hình mạng liên kết tuyến tính có đặc điểm gì?",
     "image": null,
     "options": [
-      "Một đường truyền lần lượt chạy qua các",
-      "Không có đường truyền chạy qua các bộ xử lý bộ xử lý",
+      "Một đường truyền lần lượt chạy qua các bộ xử lý",
+      "Không có đường truyền chạy qua các bộ xử lý",
       "Tất cả đều đúng",
       "Tất cả đều sai"
     ],
@@ -2320,13 +2320,13 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "question": "Đặc điểm của mạng liên kết nhị phân?",
     "image": "/images/giai-thuat-song-song/gtss_28.png",
     "options": [
-      "Mỗi BXL là một node của cây, có N=2k-1",
-      "Cụm BXL là một node của cây, có N=2k-1 nodes nodes",
-      "Ba BXL là một node của cây, có N=2k-1 nodes",
-      "Bốn BXL là một node của cây, có N=2k-1 nodes"
+      "Mỗi BXL là một node của cây, có N = 2^k - 1 nodes",
+      "Cụm BXL là một node của cây, có N = 2^k - 1 nodes",
+      "Ba BXL là một node của cây, có N = 2^k - 1 nodes",
+      "Bốn BXL là một node của cây, có N = 2^k - 1 nodes"
     ],
     "correctAnswer": 0,
-    "explanation": "Hình vẽ minh họa cây nhị phân đầy đủ gồm 4 mức (Level 3 ở gốc đến Level 0 ở lá), trong đó mỗi nút của cây tương ứng với một bộ xử lý đơn lẻ và tổng số nút của cây có k mức là N = 2^k - 1 (trong đề viết là N=2k-1).",
+    "explanation": "Trong mạng liên kết cây nhị phân hoàn chỉnh có k mức (k=4 với Level 0..3 trong hình), mỗi BXL là một node của cây và tổng số node là N = 2^k - 1 (ví dụ 2^4 - 1 = 15 nodes).",
     "tip": "Mẹo nhớ [A]: Mỗi BXL là 1 node của cây nhị phân, tổng N = 2^k - 1."
   },
   {
@@ -2388,8 +2388,8 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "question": "Hình trên thuộc mô hình mạng liên kết gì?",
     "image": "/images/giai-thuat-song-song/gtss_32.png",
     "options": [
-      "Mạng liên kết xáo trộn hoàn hảo quay",
-      "Mạng liên kết hình hộp vòng",
+      "Mạng liên kết xáo trộn hoàn hảo quay vòng",
+      "Mạng liên kết hình hộp",
       "Mạng liên kết tuyến tính",
       "Mạng liên kết nhị phân"
     ],
@@ -2504,16 +2504,16 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "originalNum": 148,
     "originalNumber": 148,
     "part": "Phần 3: Mạng liên kết (Tuyến tính, Vòng, Lưới, Hình hộp) & Đánh giá hiệu năng",
-    "question": "Trong thuật giải song song thuật ngữ Flop là?",
+    "question": "Trong thuật giải song song thuật ngữ FLOPS là?",
     "image": null,
     "options": [
-      "Là đơn vị đo tốc độ cua máy tính song song",
+      "Là đơn vị đo tốc độ của máy tính song song",
       "Là tỷ số giữa thời gian thực hiện cũng công việc đó của thuật toán song song và thời gian thực hiện trong tình huống xấu nhất của thuật toán tuần tự tốt nhất",
       "Tất cả đều sai",
       "Tất cả đều đúng"
     ],
     "correctAnswer": 0,
-    "explanation": "FLOP / FLOPS (Floating-point Operations Per Second) là số phép tính dấu phẩy động thực hiện được trong một giây, được dùng làm đơn vị đo tốc độ tính toán của siêu máy tính và máy tính song song.",
+    "explanation": "FLOPS (Floating-Point Operations Per Second) là đơn vị đo tốc độ tính toán dấu phẩy động trên giây của máy tính song song.",
     "tip": "Mẹo nhớ [A]: Flop = đơn vị đo tốc độ của máy tính song song."
   },
   {
@@ -2544,7 +2544,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Giá = Độ phức tạp tính toán x Số lượng bộ xử lý tham gia tính",
       "Giá = Độ phức tạp tính toán + Số lượng bộ xử lý tham gia tính",
       "Giá = Độ phức tạp tính toán - Số lượng bộ xử lý tham gia tính",
-      "Giá = Độ phức tạp tính toán * Số lượng bộ xử lý tham gia tính"
+      "Giá = Độ phức tạp tính toán / Số lượng bộ xử lý tham gia tính"
     ],
     "correctAnswer": 0,
     "explanation": "Giá (Cost) của một thuật toán song song trên mô hình P-RAM bằng tích giữa thời gian tính toán (độ phức tạp T) và tổng số bộ xử lý tham gia (P): Cost = T × P.",
@@ -2561,7 +2561,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Giá = Độ phức tạp tính toán x Số lượng bộ xử lý tham gia tính",
       "Giá = Độ phức tạp tính toán / Số lượng bộ xử lý tham gia tính",
       "Giá = Độ phức tạp tính toán + Số lượng bộ xử lý tham gia tính",
-      "Giá = Độ phức tạp tính toán * Số lượng bộ xử lý tham gia tính"
+      "Giá = Độ phức tạp tính toán - Số lượng bộ xử lý tham gia tính"
     ],
     "correctAnswer": 0,
     "explanation": "Theo định nghĩa chi phí tính toán song song trên mô hình P-RAM, Cost = T × P (Độ phức tạp tính toán nhân với số lượng bộ xử lý tham gia tính; ngân hàng đề ưu tiên ký hiệu dấu nhân 'x' ở phương án A).",
@@ -2661,8 +2661,8 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "image": null,
     "options": [
       "Khi kích thước bài toán tăng lên như bằng cách tăng số bộ xử lý.",
-      "Khi kích thước bài toán tăng lên như không tăng số bộ xử lý.",
-      "Khi kích thước bài toán tăng lên như bằng cách giảm số bộ xử lý.",
+      "Khi kích thước bài toán tăng lên mà không tăng số bộ xử lý.",
+      "Khi kích thước bài toán tăng lên mà bằng cách giảm số bộ xử lý.",
       "Tất cả đều đúng"
     ],
     "correctAnswer": 0,
@@ -2745,8 +2745,8 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "question": "Chương trình tìm phần tử lớn nhất trên ma trận viết bằng ngôn ngữ lập trình MPI thực hiện\nnhư thế nào?",
     "image": null,
     "options": [
-      "Có sử dụng truyền thông điệp giữa các bộ",
-      "Không sử dụng truyền thông điệp giữa các bộ xử lý xử lý",
+      "Có sử dụng truyền thông điệp giữa các bộ xử lý",
+      "Không sử dụng truyền thông điệp giữa các bộ xử lý",
       "Sử dụng bộ nhớ chia sẻ",
       "Tất cả đều sai"
     ],
@@ -2827,7 +2827,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "originalNum": 167,
     "originalNumber": 167,
     "part": "Phần 3: Mạng liên kết (Tuyến tính, Vòng, Lưới, Hình hộp) & Đánh giá hiệu năng",
-    "question": "Lập trình Pthead thuộc loại kiến trúc bộ nhớ nào của máy tính song song?",
+    "question": "Lập trình Pthread thuộc loại kiến trúc bộ nhớ nào của máy tính song song?",
     "image": null,
     "options": [
       "Mô hình chia sẻ bộ nhớ",
@@ -3275,7 +3275,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Bộ xử lý P1 xóa bội số của 2, P2 xóa bội của 3, P3 xóa bội của 5 …",
       "Chia thành nhiều đoạn, mỗi bộ xử lý tìm trên một đoạn bằng hàm kiểm tra",
       "Một bộ xử lý tìm từ đầu xuống, một bộ xử lý tìm từ dưới lên",
-      "Một bộ xử lý tìm từ đầu xuống, một bộ bộ xử lý tìm từ giữa đến cuối"
+      "Một bộ xử lý tìm từ đầu xuống, một bộ xử lý tìm từ giữa đến cuối"
     ],
     "correctAnswer": 0,
     "explanation": "Theo cách song song hóa sàng Eratosthenes trong bài giảng, công việc sàng bội số được phân cho các bộ xử lý theo từng số nguyên tố: P1 xóa bội của 2, P2 xóa bội của 3, P3 xóa bội của 5,... (hoặc chia đoạn cho mỗi bộ xử lý gạch bội).",
@@ -3292,7 +3292,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Bộ xử lý P1 xóa bội số của 2, P2 xóa bội của 3, P3 xóa bội của 5 …",
       "Chia thành nhiều đoạn, mỗi bộ xử lý tìm trên một đoạn bằng hàm kiểm tra",
       "Một bộ xử lý tìm từ đầu xuống, một bộ xử lý tìm từ dưới lên",
-      "Một bộ xử lý tìm từ đầu xuống, một bộ bộ xử lý tìm từ giữa đến cuối SC 36 = 4"
+      "Một bộ xử lý tìm từ đầu xuống, một bộ xử lý tìm từ giữa đến cuối"
     ],
     "correctAnswer": 0,
     "explanation": "Tương tự nguyên lý song song hóa sàng Eratosthenes: mỗi bộ xử lý đảm nhận việc loại bỏ các bội số của một số nguyên tố cụ thể (P1 xóa bội của 2, P2 xóa bội của 3, P3 xóa bội của 5...) để lọc đồng thời hợp số.",
@@ -3311,9 +3311,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Tất cả bộ xử lý xóa bội số của 2, sau đó tất cả bộ xử lý tập trung xóa bội của 3, …",
       "Bộ xử lý P1, P2 xóa bội số của 2, P3, P5 xóa bội của 3, …"
     ],
-    "correctAnswer": 0,
-    "explanation": "Theo ngân hàng đề, thuật toán tối ưu dựa trên sàng Eratosthenes là phân công P1 xóa bội của 2, P2 xóa bội của 3, P3 xóa bội của 5... vì tránh phải kiểm tra chia thử từng số như cách dùng hàm kiểm tra nguyên tố.",
-    "tip": "Mẹo nhớ [A]: Tìm nguyên tố < n tối ưu theo sàng: P1 xóa bội 2, P2 xóa bội 3..."
+    "correctAnswer": 2,
+    "explanation": "Để tối ưu cân bằng tải khi song song hóa sàng Eratosthenes tìm số nguyên tố < n, tất cả bộ xử lý cùng phối hợp xóa bội của 2 trên các đoạn dữ liệu được chia đều, rồi cùng xóa bội của 3, 5... (tránh tình trạng P1 phải gánh n/2 số nếu giao mỗi BXL 1 số nguyên tố).",
+    "tip": "Mẹo nhớ [C]: Tối ưu sàng nguyên tố song song = tất cả BXL cùng chia nhau xóa bội từng số nguyên tố để cân bằng tải."
   },
   {
     "id": 196,
@@ -3360,7 +3360,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Lập trình theo luồng",
       "Lập trình truyền thông điệp",
       "Lập trình theo luồng và truyền thông điệp",
-      "Câu Không theo lập trình luồng và không truyền thông điệp"
+      "Không theo lập trình luồng và không truyền thông điệp"
     ],
     "correctAnswer": 0,
     "explanation": "OpenMP dùng các chỉ thị biên dịch để phân chia vòng lặp và khối lệnh cho nhiều luồng cùng chạy trên bộ nhớ chia sẻ, nên thuộc hình thức lập trình theo luồng.",
@@ -3411,7 +3411,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Lập trình Pthread Posix",
       "Lập trình MPI",
       "Lập trình OpenMP",
-      "Cshasp"
+      "C#"
     ],
     "correctAnswer": 3,
     "explanation": "Pthread Posix, MPI và OpenMP đều là các chuẩn/thư viện lập trình song song chuyên dụng. Còn Cshasp (viết lỗi chính tả của C#) là ngôn ngữ lập trình đa dụng nói chung, không phải công nghệ lập trình song song chuyên biệt trong nhóm này.",
@@ -3495,7 +3495,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "options": [
       "Prolog",
       "VB.Net",
-      "Cshasp",
+      "C#",
       "Pthread Posix"
     ],
     "correctAnswer": 3,
@@ -3575,7 +3575,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "originalNum": 211,
     "originalNumber": 211,
     "part": "Phần 4: Xung đột đọc/ghi, Lập trình song song (Pthread, OpenMP, MPI) & Thuật toán",
-    "question": "Trong cú pháp hàm như sau:\nint pthread_create pthread_t *thread, const pthread_attr_t attr, void *start_routine void * , void\n*arg;\nGiá trị nào là tham số của Thread mới?",
+    "question": "Trong cú pháp hàm như sau:\nint pthread_create pthread_t *thread, const pthread_attr_t attr, void *start_routine void * , void\n*arg;\nGiá trị nào là thuộc tính của Thread mới?",
     "image": null,
     "options": [
       "Thread",
@@ -3584,7 +3584,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "arg"
     ],
     "correctAnswer": 1,
-    "explanation": "Tham số thứ 2 `attr` (attributes) trong pthread_create chứa các thuộc tính/tham số cấu hình cho thread mới (như kích thước stack, chính sách lập lịch; truyền NULL nếu dùng mặc định).",
+    "explanation": "Tham số `attr` (kiểu `const pthread_attr_t *`) dùng để truyền vào các thuộc tính cấu hình cho thread mới (như kích thước stack, trạng thái detach); còn `arg` là tham số của hàm `start_routine`.",
     "tip": "Mẹo nhớ [B]: `attr` (attributes) = tham số/thuộc tính của Thread mới."
   },
   {
@@ -3711,7 +3711,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "originalNum": 219,
     "originalNumber": 219,
     "part": "Phần 4: Xung đột đọc/ghi, Lập trình song song (Pthread, OpenMP, MPI) & Thuật toán",
-    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\nnrow=0;\nwhile nrow < P\n{\nint oldrow;\nfor oldrow = nrow*N/P; oldrow < nrow+1 * N/P; oldrow++\n{\nint j; int t=0;\nfor j=0;j<N ; j++\nt += A[oldrow * N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\nBiến nào chạy từ tiến trình đầu đến tiến trình cuối",
+    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n{\nint j; int t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow * N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\nBiến nào chạy từ tiến trình đầu đến tiến trình cuối",
     "image": null,
     "options": [
       "nrow",
@@ -3728,7 +3728,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "originalNum": 220,
     "originalNumber": 220,
     "part": "Phần 4: Xung đột đọc/ghi, Lập trình song song (Pthread, OpenMP, MPI) & Thuật toán",
-    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\nnrow=0;\nwhile nrow < P\n{\nint oldrow;\nfor oldrow = nrow*N/P; oldrow < nrow+1 * N/P;\noldrow++\n{\nint j;\nint t=0;\nfor j=0;j<N ; j++\nt += A[oldrow * N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\nBiến nào chạy từ phần tử đầu đến phần tử cuối trong mỗi tiến trình",
+    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor oldrow = nrow*N/P; oldrow < nrow+1 * N/P;\noldrow++\n{\nint j;\nint t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow * N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\nBiến nào chạy từ phần tử đầu đến phần tử cuối trong mỗi tiến trình",
     "image": null,
     "options": [
       "nrow",
@@ -3745,16 +3745,16 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "originalNum": 221,
     "originalNumber": 221,
     "part": "Phần 4: Xung đột đọc/ghi, Lập trình song song (Pthread, OpenMP, MPI) & Thuật toán",
-    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\nnrow=0;\nwhile nrow < P\n{\nint oldrow;\nfor oldrow = nrow*N/P; oldrow < nrow+1 * N/P;\noldrow++\n{\nint j;\nint t=0;\nfor j=0;j<N ; j++\nt += A[oldrow * N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\nĐoạn lệnh trên thực hiện song song hóa như thế nào ?",
+    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor oldrow = nrow*N/P; oldrow < nrow+1 * N/P;\noldrow++\n{\nint j;\nint t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow * N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\nĐoạn lệnh trên thực hiện song song hóa như thế nào ?",
     "image": null,
     "options": [
       "Đồng thời từng dòng của ma trận nhân với véc tơ",
-      "Đồng thời từng đoạn của dòng ma trận nhân với các tọa độ của véc tơ",
+      "Đồng thời từng nhóm (đoạn) dòng của ma trận nhân với toàn bộ véc tơ",
       "Tất cả đều đúng",
       "Tất cả đều sai"
     ],
     "correctAnswer": 1,
-    "explanation": "Mỗi tiến trình `nrow` được phân công xử lý một đoạn gồm N/P dòng liên tiếp của ma trận A (từ `nrow*N/P` đến `(nrow+1)*N/P - 1`) để nhân với các tọa độ của vector B. Vì vậy đoạn lệnh song song hóa bằng cách thực hiện đồng thời từng đoạn dòng ma trận nhân với vector.",
+    "explanation": "Vòng lặp `oldrow` chạy từ `nrow*N/P` đến `(nrow+1)*N/P - 1` chia ma trận thành P nhóm dòng liên tiếp; mỗi nhóm dòng được nhân đồng thời với toàn bộ véc tơ B.",
     "tip": "Mẹo nhớ [B]: Chia N dòng cho P tiến trình -> đồng thời từng đoạn của dòng ma trận."
   },
   {
@@ -3762,7 +3762,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "originalNum": 222,
     "originalNumber": 222,
     "part": "Phần 4: Xung đột đọc/ghi, Lập trình song song (Pthread, OpenMP, MPI) & Thuật toán",
-    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\nnrow=0;\nwhile nrow < P\n{\nint oldrow;\nfor oldrow = nrow*N/P; oldrow < nrow+1 * N/P; oldrow++\n{\nint j; int t=0;\nfor j=0;j<N ; j++\nt += A[oldrow * N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\nBiến nào dùng để lưu tọa độ vecto kết quả ?",
+    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\nnrow=0;\nwhile (nrow < P)\n{\nint oldrow;\nfor (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n{\nint j; int t=0;\nfor (j=0; j<N; j++)\nt += A[oldrow * N + j] * B[j];\nC[oldrow] = t;\n}\nnrow++;\n}\nBiến nào dùng để lưu tọa độ vecto kết quả ?",
     "image": null,
     "options": [
       "Biến t",
@@ -3813,7 +3813,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "originalNum": 225,
     "originalNumber": 225,
     "part": "Phần 4: Xung đột đọc/ghi, Lập trình song song (Pthread, OpenMP, MPI) & Thuật toán",
-    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n1.nrow=0;\n2.while nrow < P\n3.{ int oldrow;\n4.for oldrow = nrow*N/P; oldrow < nrow+1 * N/P; oldrow++\n5.{\n6.int j; int t=0;\n7.for j=0;j<N ; j++\n8.t += A[oldrow * N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\nMuốn sửa đoạn lệnh trên thành cộng cuối ma trận thì sửa dòng lệnh nào ?",
+    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow * N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\nMuốn sửa đoạn lệnh trên thành cộng các phần tử trên từng dòng ma trận thì sửa dòng lệnh nào ?",
     "image": null,
     "options": [
       "Dòng 4",
@@ -3830,7 +3830,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "originalNum": 226,
     "originalNumber": 226,
     "part": "Phần 4: Xung đột đọc/ghi, Lập trình song song (Pthread, OpenMP, MPI) & Thuật toán",
-    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n1.nrow=0;\n2.while nrow < P\n3.{ int oldrow;\n4.for oldrow = nrow*N/P; oldrow < nrow+1 * N/P; oldrow++\n5.{\n6.int j; int t=0;\n7.for j=0;j<N ; j++\n8.t += A[oldrow * N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\nMuốn tìm phần tử lớn nhất trên ma trận A thì thêm dòng lệnh ở vị trí nào ?",
+    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow * N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\nMuốn tìm phần tử lớn nhất trên ma trận A thì thêm dòng lệnh (trong thân vòng for j) ở vị trí nào ?",
     "image": null,
     "options": [
       "Trước dòng 4",
@@ -3847,7 +3847,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "originalNum": 227,
     "originalNumber": 227,
     "part": "Phần 4: Xung đột đọc/ghi, Lập trình song song (Pthread, OpenMP, MPI) & Thuật toán",
-    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n1.nrow=0;\n2.while nrow < P\n3.{ int oldrow;\n4.for oldrow = nrow*N/P; oldrow < nrow+1 * N/P; oldrow++\n5.{\n6.int j; int t=0;\n7.for j=0;j<N ; j++\n8.t += A[oldrow * N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\nMuốn tìm phần tử lớn nhất trên ma trận A thì thêm dòng lệnh nào ?",
+    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow * N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\nMuốn tìm phần tử lớn nhất trên ma trận A thì thêm dòng lệnh nào ?",
     "image": null,
     "options": [
       "if Max < A[oldrow * N + j] Max = A[oldrow * N + j]",
@@ -3864,7 +3864,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "originalNum": 228,
     "originalNumber": 228,
     "part": "Phần 4: Xung đột đọc/ghi, Lập trình song song (Pthread, OpenMP, MPI) & Thuật toán",
-    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n1.nrow=0;\n2.while nrow < P\n3.{ int oldrow;\n4.for oldrow = nrow*N/P; oldrow < nrow+1 * N/P; oldrow++\n5.{\n6.int j; int t=0;\n7.for j=0;j<N ; j++\n8.t += A[oldrow * N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\nMuốn tìm tọa độ lớn nhất của vec tơ kết quả thì thêm 1 dòng lệnh ở vị trí nào ?",
+    "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n1.nrow=0;\n2.while (nrow < P)\n3.{ int oldrow;\n4.for (oldrow = nrow*N/P; oldrow < (nrow+1)*N/P; oldrow++)\n5.{\n6.int j; int t=0;\n7.for (j=0; j<N; j++)\n8.t += A[oldrow * N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\nMuốn tìm tọa độ lớn nhất của vec tơ kết quả (qua biến t trước khi gán C[oldrow]) thì thêm 1 dòng lệnh ở vị trí nào ?",
     "image": null,
     "options": [
       "Trước dòng 4",
