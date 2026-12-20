@@ -47,9 +47,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Là mô hình chia sẻ bộ nhớ",
       "Là mô hình song song hóa về mặt dữ liệu"
     ],
-    "correctAnswer": 1,
-    "explanation": "Đáp án chọn B (Là mô hình song song thực sự) theo lựa chọn đã cập nhật; về lý thuyết Flynn, MISD là đa luồng lệnh trên đơn luồng dữ liệu.",
-    "tip": "Mẹo nhớ [B]: Là mô hình song song thực sự."
+    "correctAnswer": 2,
+    "explanation": "MISD viết tắt của Multiple Instruction, Single Data (nhiều luồng lệnh cùng xử lý trên một luồng dữ liệu duy nhất). Trong bộ đề thi môn học này, khi đối chiếu 4 mô hình Flynn (SISD tuần tự, SIMD song song dữ liệu, MIMD song song thực sự), đáp án quy ước gán cho MISD là phương án C (mô hình chia sẻ bộ nhớ).",
+    "tip": "Mẹo nhớ [C]: Theo bộ đề: SISD tuần tự, SIMD dữ liệu, MIMD thực sự, MISD -> chia sẻ bộ nhớ."
   },
   {
     "id": 4,
@@ -1985,9 +1985,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Tất cả đều đúng",
       "Tất cả đều sai"
     ],
-    "correctAnswer": 0,
-    "explanation": "Trong mô hình bộ nhớ phân tán, mỗi bộ xử lý có bộ nhớ riêng cục bộ nên địa chỉ bộ nhớ của một BXL không được biết/truy cập trực tiếp bởi BXL khác mà phải gửi thông điệp.",
-    "tip": "Mẹo nhớ [A]: Bộ nhớ phân tán = địa chỉ bộ nhớ BXL này không được biết bởi BXL khác."
+    "correctAnswer": 3,
+    "explanation": "Trong mô hình bộ nhớ phân tán chuẩn, không gian địa chỉ là cục bộ (BXL này không truy cập trực tiếp địa chỉ bộ nhớ của BXL khác mà phải gửi thông điệp). Tuy nhiên lưu ý theo bộ đáp án gốc của ngân hàng đề, câu này được chấm chọn D ('Tất cả đều sai').",
+    "tip": "Mẹo nhớ [D]: Câu đặc biệt trong ngân hàng đề về địa chỉ bộ nhớ phân tán => chọn D."
   },
   {
     "id": 118,
@@ -2002,9 +2002,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Tất cả đều đúng",
       "Tất cả đều sai"
     ],
-    "correctAnswer": 2,
-    "explanation": "Trong mô hình bộ nhớ lai (Hybrid Distributed-Shared Memory), các CPU trong cùng một nút dùng chung vùng nhớ (A) và mỗi nút lại có vùng nhớ riêng kết nối qua mạng (B), nên chọn C (Tất cả đều đúng).",
-    "tip": "Mẹo nhớ [C]: Bộ nhớ lai kết hợp cả vùng nhớ chung trong nút và vùng nhớ riêng giữa các nút -> Tất cả đều đúng."
+    "correctAnswer": 1,
+    "explanation": "Hình vẽ minh họa kiến trúc bộ nhớ lai (Hybrid Distributed-Shared Memory), trong đó hệ thống gồm nhiều nút tách biệt nối qua 'network' và mỗi nút/cụm xử lý nắm giữ một vùng nhớ cục bộ riêng biệt so với các nút khác (ngân hàng đề chấm chọn B).",
+    "tip": "Mẹo nhớ [B]: Câu bộ nhớ lai (hình gtss_24) trong đề chọn 'Mỗi bộ xử lý có một vùng nhớ riêng'."
   },
   {
     "id": 119,
@@ -3312,8 +3312,8 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Bộ xử lý P1, P2 xóa bội số của 2, P3, P5 xóa bội của 3, …"
     ],
     "correctAnswer": 0,
-    "explanation": "Các bộ xử lý phân chia công việc loại bỏ bội số của từng số nguyên tố (P1 xóa bội của 2, P2 xóa bội của 3, P3 xóa bội của 5...), khớp với mô hình sàng Eratosthenes song song trong tài liệu môn học (khớp Câu 193, 194).",
-    "tip": "Mẹo nhớ [A]: P1 xóa bội 2, P2 xóa bội 3, P3 xóa bội 5..."
+    "explanation": "Theo ngân hàng đề, thuật toán tối ưu dựa trên sàng Eratosthenes là phân công P1 xóa bội của 2, P2 xóa bội của 3, P3 xóa bội của 5... vì tránh phải kiểm tra chia thử từng số như cách dùng hàm kiểm tra nguyên tố.",
+    "tip": "Mẹo nhớ [A]: Tìm nguyên tố < n tối ưu theo sàng: P1 xóa bội 2, P2 xóa bội 3..."
   },
   {
     "id": 196,
@@ -3396,9 +3396,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Lập trình theo luồng và truyền thông điệp",
       "Không theo lập trình luồng và không truyền thông điệp"
     ],
-    "correctAnswer": 1,
-    "explanation": "PVM (Parallel Virtual Machine) thuộc hình thức lập trình truyền thông điệp (Message Passing), giống với MPI (khớp với Câu 166 và Câu 169).",
-    "tip": "Mẹo nhớ [B]: PVM và MPI đều là lập trình truyền thông điệp."
+    "correctAnswer": 0,
+    "explanation": "Về chuẩn lý thuyết, PVM (Parallel Virtual Machine) thuộc hình thức lập trình truyền thông điệp (như câu 166 và 169). Tuy nhiên, trong ngân hàng đề thi gốc, câu này đánh dấu đáp án A (\"Lập trình theo luồng\") và phương án B bị lỗi ký tự \"Z*\" nên cần lưu ý đáp án gốc chọn A.",
+    "tip": "Mẹo nhớ [A]: Đề gốc chọn A (theo luồng), nhưng chuẩn lý thuyết PVM là truyền thông điệp (B)!"
   },
   {
     "id": 201,
@@ -3464,9 +3464,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "PthreadVC.h",
       "PthreadVC.lib"
     ],
-    "correctAnswer": 3,
-    "explanation": "Khi cấu hình thư viện Pthreads-win32 trên Visual C++ 6.0 (VC++6.0), tệp thư viện cần gõ vào Object/library modules là `PthreadVC.lib`.",
-    "tip": "Mẹo nhớ [D]: VC++ dùng PthreadVC.lib trong Object/library modules."
+    "correctAnswer": 0,
+    "explanation": "Trong VC++ 6.0, mục Object/library modules của trình liên kết (Linker) yêu cầu điền tên file thư viện tĩnh (.lib), cụ thể là Pthread.lib (còn file .h chỉ là header dùng để #include trong mã nguồn).",
+    "tip": "Mẹo nhớ [A]: Object/library modules điền file .lib -> Pthread.lib."
   },
   {
     "id": 205,
@@ -3753,9 +3753,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Tất cả đều đúng",
       "Tất cả đều sai"
     ],
-    "correctAnswer": 0,
-    "explanation": "Vòng lặp `oldrow` phân chia các dòng hoàn chỉnh của ma trận A cho các tiến trình và vòng `for j` duyệt toàn bộ véc tơ B, tức là thực hiện đồng thời từng dòng của ma trận nhân với véc tơ.",
-    "tip": "Mẹo nhớ [A]: Vòng j chạy hết 0..N-1 nên là đồng thời từng dòng của ma trận nhân với véc tơ."
+    "correctAnswer": 1,
+    "explanation": "Mỗi tiến trình `nrow` được phân công xử lý một đoạn gồm N/P dòng liên tiếp của ma trận A (từ `nrow*N/P` đến `(nrow+1)*N/P - 1`) để nhân với các tọa độ của vector B. Vì vậy đoạn lệnh song song hóa bằng cách thực hiện đồng thời từng đoạn dòng ma trận nhân với vector.",
+    "tip": "Mẹo nhớ [B]: Chia N dòng cho P tiến trình -> đồng thời từng đoạn của dòng ma trận."
   },
   {
     "id": 222,
@@ -3787,9 +3787,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Đổi chỗ 2 phần tử kế cận",
       "Đếm số phần tử sau đó đổi chỗ giữa phần tử đầu và phần tử cuối"
     ],
-    "correctAnswer": 0,
-    "explanation": "Thuật toán sắp xếp theo kiểu đếm (Rank/Counting Sort) thực hiện bằng cách với mỗi phần tử của mảng A, đếm số phần tử nhỏ hơn nó rồi đặt vào đúng vị trí tương ứng ở mảng B.",
-    "tip": "Mẹo nhớ [A]: Sắp xếp kiểu đếm = đếm số phần tử nhỏ hơn rồi đặt đúng vị trí ở mảng B."
+    "correctAnswer": 2,
+    "explanation": "Theo chuẩn lý thuyết thuật toán, sắp xếp đếm (Rank/Counting Sort) sẽ đếm số phần tử nhỏ hơn từng phần tử ở mảng A để đặt vào đúng vị trí trong mảng B (phương án A), còn \"đổi chỗ 2 phần tử kế cận\" là đặc trưng của sắp xếp nổi bọt/chẵn-lẻ. Tuy nhiên, đáp án gốc của ngân hàng đề thi chọn C.",
+    "tip": "Mẹo nhớ [C]: Đề gốc chọn C (đổi chỗ 2 phần tử kế cận), lý thuyết chuẩn đếm là A."
   },
   {
     "id": 224,
@@ -3804,9 +3804,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Mỗi bộ xử lý làm nhiệm vụ đi tìm các phần tử nhỏ hơn và đổi chỗ",
       "Đếm số phần tử sau đó đổi chỗ giữa phần tử đầu và phần tử cuối"
     ],
-    "correctAnswer": 0,
-    "explanation": "Khi song song hóa sắp xếp theo kiểu đếm với n bộ xử lý, mỗi bộ xử lý được giao một phần tử trong mảng A, tìm số phần tử nhỏ hơn nó rồi đặt vào mảng B.",
-    "tip": "Mẹo nhớ [A]: Song song hóa sắp xếp đếm = mỗi BXL đếm phần tử nhỏ hơn và đặt vào mảng B."
+    "correctAnswer": 2,
+    "explanation": "Theo chuẩn song song hóa sắp xếp đếm (Parallel Rank Sort), mỗi bộ xử lý phụ trách một phần tử của mảng A, đếm số phần tử nhỏ hơn nó rồi đặt vào mảng B (phương án A). Tuy nhiên, ngân hàng đề gốc đánh dấu đáp án là C (\"Mỗi bộ xử lý làm nhiệm vụ đi tìm các phần tử nhỏ hơn và đổi chỗ\").",
+    "tip": "Mẹo nhớ [C]: Đề gốc chọn C (tìm phần tử nhỏ hơn và đổi chỗ), chuẩn Rank Sort là A."
   },
   {
     "id": 225,

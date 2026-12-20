@@ -34,7 +34,8 @@ function getKeysForSubject(subjectId) {
   const prefix = sub.storagePrefix || 'quiz';
   return {
     prefix,
-    QUESTIONS: sid === 'cloud' ? 'cloud_quiz_questions_v5' : `${prefix}_questions_v2`,
+    QUESTIONS: sid === 'cloud' ? 'cloud_quiz_questions_v5' : `${prefix}_questions_v3`,
+    QUESTIONS_SIG: `${prefix}_questions_sig_v1`,
     BOOKMARKS: `${prefix}_bookmarks_v1`,
     WRONG_QUESTIONS: `${prefix}_wrong_questions_v1`,
     PRACTICE_ANSWERS: `${prefix}_practice_answers_v1`,
@@ -43,15 +44,28 @@ function getKeysForSubject(subjectId) {
   };
 }
 
+function computeQuestionsSignature(questions) {
+  if (!Array.isArray(questions)) return '0';
+  let hash = questions.length;
+  for (let i = 0; i < questions.length; i++) {
+    const q = questions[i];
+    hash = ((hash * 31) + (q.id || 0) + ((q.correctAnswer ?? 0) * 7) + (q.explanation?.length || 0)) | 0;
+  }
+  return String(hash);
+}
+
 // --- QUẢN LÝ CÂU HỎI ---
 export function getStoredQuestions(subjectId) {
   const sid = subjectId || getActiveSubjectId();
   const sub = getSubjectById(sid) || SUBJECTS[0];
   const keys = getKeysForSubject(sid);
+  const currentSig = computeQuestionsSignature(sub.initialQuestions);
 
   try {
+    const savedSig = localStorage.getItem(keys.QUESTIONS_SIG);
     const raw = localStorage.getItem(keys.QUESTIONS);
-    if (!raw) {
+    if (!raw || savedSig !== currentSig) {
+      localStorage.setItem(keys.QUESTIONS_SIG, currentSig);
       saveStoredQuestions(sub.initialQuestions, sid);
       return sub.initialQuestions;
     }
@@ -59,6 +73,7 @@ export function getStoredQuestions(subjectId) {
     if (Array.isArray(parsed) && parsed.length === sub.initialQuestions.length) {
       return parsed;
     }
+    localStorage.setItem(keys.QUESTIONS_SIG, currentSig);
     saveStoredQuestions(sub.initialQuestions, sid);
     return sub.initialQuestions;
   } catch (e) {
