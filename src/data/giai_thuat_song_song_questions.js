@@ -47,9 +47,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Là mô hình chia sẻ bộ nhớ",
       "Là mô hình song song hóa về mặt dữ liệu"
     ],
-    "correctAnswer": 2,
-    "explanation": "MISD viết tắt của Multiple Instruction, Single Data (nhiều luồng lệnh cùng xử lý trên một luồng dữ liệu duy nhất). Trong bộ đề thi môn học này, khi đối chiếu 4 mô hình Flynn (SISD tuần tự, SIMD song song dữ liệu, MIMD song song thực sự), đáp án quy ước gán cho MISD là phương án C (mô hình chia sẻ bộ nhớ).",
-    "tip": "Mẹo nhớ [C]: Theo bộ đề: SISD tuần tự, SIMD dữ liệu, MIMD thực sự, MISD -> chia sẻ bộ nhớ."
+    "correctAnswer": 1,
+    "explanation": "Đáp án chọn B (Là mô hình song song thực sự) theo lựa chọn đã cập nhật; về lý thuyết Flynn, MISD là đa luồng lệnh trên đơn luồng dữ liệu.",
+    "tip": "Mẹo nhớ [B]: Là mô hình song song thực sự."
   },
   {
     "id": 4,
@@ -2002,9 +2002,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Tất cả đều đúng",
       "Tất cả đều sai"
     ],
-    "correctAnswer": 1,
-    "explanation": "Hình vẽ minh họa kiến trúc bộ nhớ lai (Hybrid Distributed-Shared Memory), trong đó hệ thống gồm nhiều nút tách biệt nối qua 'network' và mỗi nút/cụm xử lý nắm giữ một vùng nhớ cục bộ riêng biệt so với các nút khác (ngân hàng đề chấm chọn B).",
-    "tip": "Mẹo nhớ [B]: Câu bộ nhớ lai (hình gtss_24) trong đề chọn 'Mỗi bộ xử lý có một vùng nhớ riêng'."
+    "correctAnswer": 2,
+    "explanation": "Trong mô hình bộ nhớ lai (Hybrid Distributed-Shared Memory), các CPU trong cùng một nút dùng chung vùng nhớ (A) và mỗi nút lại có vùng nhớ riêng kết nối qua mạng (B), nên chọn C (Tất cả đều đúng).",
+    "tip": "Mẹo nhớ [C]: Bộ nhớ lai kết hợp cả vùng nhớ chung trong nút và vùng nhớ riêng giữa các nút -> Tất cả đều đúng."
   },
   {
     "id": 119,
