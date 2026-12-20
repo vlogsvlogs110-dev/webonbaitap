@@ -1985,9 +1985,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Tất cả đều đúng",
       "Tất cả đều sai"
     ],
-    "correctAnswer": 3,
-    "explanation": "Trong mô hình bộ nhớ phân tán chuẩn, không gian địa chỉ là cục bộ (BXL này không truy cập trực tiếp địa chỉ bộ nhớ của BXL khác mà phải gửi thông điệp). Tuy nhiên lưu ý theo bộ đáp án gốc của ngân hàng đề, câu này được chấm chọn D ('Tất cả đều sai').",
-    "tip": "Mẹo nhớ [D]: Câu đặc biệt trong ngân hàng đề về địa chỉ bộ nhớ phân tán => chọn D."
+    "correctAnswer": 0,
+    "explanation": "Trong mô hình bộ nhớ phân tán, mỗi bộ xử lý có không gian địa chỉ riêng cục bộ nên địa chỉ bộ nhớ của một BXL không được biết/truy cập trực tiếp bởi các BXL khác mà phải trao đổi qua mạng truyền thông điệp.",
+    "tip": "Mẹo nhớ [A]: Bộ nhớ phân tán = mỗi BXL có bộ nhớ riêng, địa chỉ không chia sẻ cho BXL khác."
   },
   {
     "id": 118,
@@ -2306,7 +2306,7 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Tất cả đều đúng",
       "Sự truyền thông trong mạng liên kết vòng, nhất là giữa những BXL ở xa nhau thì cũng vẫn bị trễ",
       "Sự trao đổi giữa các bộ xử lý có thể thực hiện theo một chiều gọi là mạng đơn",
-      "Sự trao đổi giữa các bộ xử lý có thể thực hiện theo Cõui chiều gọi là mạng kép"
+      "Sự trao đổi giữa các bộ xử lý có thể thực hiện theo hai chiều gọi là mạng kép"
     ],
     "correctAnswer": 0,
     "explanation": "Cả ba đặc điểm đều đúng với mạng liên kết vòng: truyền thông giữa các BXL xa nhau bị trễ, truyền một chiều gọi là mạng đơn và truyền hai chiều gọi là mạng kép (phương án D trong đề bị lỗi gõ 'Cõui chiều' tức 'hai chiều').",
@@ -3392,13 +3392,13 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "image": null,
     "options": [
       "Lập trình theo luồng",
-      "Z*Lập trình truyền thông điệp",
+      "Lập trình truyền thông điệp",
       "Lập trình theo luồng và truyền thông điệp",
       "Không theo lập trình luồng và không truyền thông điệp"
     ],
-    "correctAnswer": 0,
-    "explanation": "Về chuẩn lý thuyết, PVM (Parallel Virtual Machine) thuộc hình thức lập trình truyền thông điệp (như câu 166 và 169). Tuy nhiên, trong ngân hàng đề thi gốc, câu này đánh dấu đáp án A (\"Lập trình theo luồng\") và phương án B bị lỗi ký tự \"Z*\" nên cần lưu ý đáp án gốc chọn A.",
-    "tip": "Mẹo nhớ [A]: Đề gốc chọn A (theo luồng), nhưng chuẩn lý thuyết PVM là truyền thông điệp (B)!"
+    "correctAnswer": 1,
+    "explanation": "PVM (Parallel Virtual Machine) thuộc mô hình lập trình truyền thông điệp (Message Passing Model), giống với MPI (khớp với Câu 166 và Câu 169).",
+    "tip": "Mẹo nhớ [B]: PVM và MPI đều là lập trình truyền thông điệp (Message Passing)."
   },
   {
     "id": 201,
@@ -3787,9 +3787,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Đổi chỗ 2 phần tử kế cận",
       "Đếm số phần tử sau đó đổi chỗ giữa phần tử đầu và phần tử cuối"
     ],
-    "correctAnswer": 2,
-    "explanation": "Theo chuẩn lý thuyết thuật toán, sắp xếp đếm (Rank/Counting Sort) sẽ đếm số phần tử nhỏ hơn từng phần tử ở mảng A để đặt vào đúng vị trí trong mảng B (phương án A), còn \"đổi chỗ 2 phần tử kế cận\" là đặc trưng của sắp xếp nổi bọt/chẵn-lẻ. Tuy nhiên, đáp án gốc của ngân hàng đề thi chọn C.",
-    "tip": "Mẹo nhớ [C]: Đề gốc chọn C (đổi chỗ 2 phần tử kế cận), lý thuyết chuẩn đếm là A."
+    "correctAnswer": 0,
+    "explanation": "Thuật toán sắp xếp kiểu đếm (Rank/Counting Sort) thực hiện bằng cách với mỗi phần tử của mảng A, đếm số phần tử nhỏ hơn nó (xác định thứ hạng) rồi đặt đúng vào vị trí tương ứng ở mảng B.",
+    "tip": "Mẹo nhớ [A]: Sắp xếp kiểu đếm = đếm số phần tử nhỏ hơn rồi đặt đúng vị trí ở mảng B."
   },
   {
     "id": 224,
@@ -3804,9 +3804,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Mỗi bộ xử lý làm nhiệm vụ đi tìm các phần tử nhỏ hơn và đổi chỗ",
       "Đếm số phần tử sau đó đổi chỗ giữa phần tử đầu và phần tử cuối"
     ],
-    "correctAnswer": 2,
-    "explanation": "Theo chuẩn song song hóa sắp xếp đếm (Parallel Rank Sort), mỗi bộ xử lý phụ trách một phần tử của mảng A, đếm số phần tử nhỏ hơn nó rồi đặt vào mảng B (phương án A). Tuy nhiên, ngân hàng đề gốc đánh dấu đáp án là C (\"Mỗi bộ xử lý làm nhiệm vụ đi tìm các phần tử nhỏ hơn và đổi chỗ\").",
-    "tip": "Mẹo nhớ [C]: Đề gốc chọn C (tìm phần tử nhỏ hơn và đổi chỗ), chuẩn Rank Sort là A."
+    "correctAnswer": 0,
+    "explanation": "Khi song song hóa sắp xếp kiểu đếm với n bộ xử lý, mỗi bộ xử lý được giao một phần tử trong mảng A, tìm số phần tử nhỏ hơn nó rồi đặt vào đúng vị trí ở mảng B.",
+    "tip": "Mẹo nhớ [A]: Song song hóa sắp xếp đếm = mỗi BXL đếm phần tử nhỏ hơn và đặt vào mảng B."
   },
   {
     "id": 225,
@@ -3850,13 +3850,13 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
     "question": "Cho đoạn lệnh nhân véc tơ với ma trận cấp N\n1.nrow=0;\n2.while nrow < P\n3.{ int oldrow;\n4.for oldrow = nrow*N/P; oldrow < nrow+1 * N/P; oldrow++\n5.{\n6.int j; int t=0;\n7.for j=0;j<N ; j++\n8.t += A[oldrow * N + j] * B[j];\n9.C[oldrow] = t;\n10.}\n11.nrow++;\n12.}\nMuốn tìm phần tử lớn nhất trên ma trận A thì thêm dòng lệnh nào ?",
     "image": null,
     "options": [
-      "if Max< A[oldrow * N + j] Max= A[oldrow",
-      "if Max> A[oldrow * N + j] Max= A[oldrow * * N + j] N + j]",
+      "if Max < A[oldrow * N + j] Max = A[oldrow * N + j]",
+      "if Max > A[oldrow * N + j] Max = A[oldrow * N + j]",
       "if Max< A[oldrow, j] Max= A[oldrow,j]",
       "if Max< A[nrow, j] Max= A[nrow,j]"
     ],
     "correctAnswer": 0,
-    "explanation": "Ma trận A được lưu dạng mảng một chiều theo hàng nên phần tử tại hàng `oldrow`, cột `j` là `A[oldrow * N + j]`. Để tìm Max, ta so sánh `if (Max < A[oldrow * N + j]) Max = A[oldrow * N + j];` (trong đề gốc phương án A bị ngắt dòng nhầm phần `* N + j]` sang B).",
+    "explanation": "Ma trận A được lưu dạng mảng một chiều theo hàng nên phần tử tại hàng oldrow, cột j là A[oldrow * N + j]. Để tìm Max, ta so sánh if (Max < A[oldrow * N + j]) Max = A[oldrow * N + j];.",
     "tip": "Mẹo nhớ [A]: Tìm Max trên mảng 1D `A[oldrow * N + j]` dùng dấu `<` (`Max < A[...]`)."
   },
   {
