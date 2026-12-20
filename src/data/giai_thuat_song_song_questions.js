@@ -3311,9 +3311,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "Tất cả bộ xử lý xóa bội số của 2, sau đó tất cả bộ xử lý tập trung xóa bội của 3, …",
       "Bộ xử lý P1, P2 xóa bội số của 2, P3, P5 xóa bội của 3, …"
     ],
-    "correctAnswer": 2,
-    "explanation": "Để tối ưu cân bằng tải khi song song hóa sàng Eratosthenes tìm số nguyên tố < n, tất cả bộ xử lý cùng phối hợp xóa bội của 2, rồi cùng xóa bội của 3... thay vì giao P1 gánh một nửa số lượng (bội của 2).",
-    "tip": "Mẹo nhớ [C]: Tối ưu sàng nguyên tố song song = tất cả BXL cùng chia nhau xóa bội từng số nguyên tố."
+    "correctAnswer": 0,
+    "explanation": "Các bộ xử lý phân chia công việc loại bỏ bội số của từng số nguyên tố (P1 xóa bội của 2, P2 xóa bội của 3, P3 xóa bội của 5...), khớp với mô hình sàng Eratosthenes song song trong tài liệu môn học (khớp Câu 193, 194).",
+    "tip": "Mẹo nhớ [A]: P1 xóa bội 2, P2 xóa bội 3, P3 xóa bội 5..."
   },
   {
     "id": 196,
