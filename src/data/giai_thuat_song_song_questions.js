@@ -3464,9 +3464,9 @@ export const GIAI_THUAT_SONG_SONG_QUESTIONS = [
       "PthreadVC.h",
       "PthreadVC.lib"
     ],
-    "correctAnswer": 0,
-    "explanation": "Trong VC++ 6.0, mục Object/library modules của trình liên kết (Linker) yêu cầu điền tên file thư viện tĩnh (.lib), cụ thể là Pthread.lib (còn file .h chỉ là header dùng để #include trong mã nguồn).",
-    "tip": "Mẹo nhớ [A]: Object/library modules điền file .lib -> Pthread.lib."
+    "correctAnswer": 3,
+    "explanation": "Khi dùng thư viện Pthreads-win32 trên Visual C++ 6.0 (VC++6.0), tệp thư viện liên kết dành cho VC++ là PthreadVC.lib (còn .h là tệp header để #include, không gõ vào Object/library modules).",
+    "tip": "Mẹo nhớ [D]: VC++ dùng PthreadVC.lib trong Object/library modules (VC = Visual C++, .lib = thư viện liên kết)."
   },
   {
     "id": 205,
