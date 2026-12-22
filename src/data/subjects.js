@@ -2,8 +2,27 @@ import { INITIAL_QUESTIONS as CLOUD_QUESTIONS } from './questions.js';
 import { MA_NGUON_MO_QUESTIONS } from './ma_nguon_mo_questions.js';
 import { DATA_MINING_QUESTIONS } from './data_mining_questions.js';
 import { GIAI_THUAT_SONG_SONG_QUESTIONS } from './giai_thuat_song_song_questions.js';
+import { JAVA_MOBILE_QUESTIONS } from './java_mobile_questions.js';
 
 export const SUBJECTS = [
+  {
+    id: 'cong-nghe-java-di-dong',
+    name: 'Công nghệ Java cho di động',
+    shortName: 'Java Di Động',
+    badge: '328 câu chuẩn',
+    description: 'Ngân hàng 328 câu hỏi trắc nghiệm Công nghệ Java cho di động (Lập trình ứng dụng Di động HUBT) gồm 4 phần từ cơ bản đến nâng cao.',
+    totalQuestions: JAVA_MOBILE_QUESTIONS.length,
+    initialQuestions: JAVA_MOBILE_QUESTIONS,
+    storagePrefix: 'java_mobile_quiz',
+    iconName: 'Smartphone',
+    themeColor: 'violet',
+    parts: [
+      { id: 1, name: 'Phần 1: Kiến trúc Android, Manifest, Tài nguyên & Thành phần cơ bản', range: 'Câu 1 - 80' },
+      { id: 2, name: 'Phần 2: Activity, Fragment, Intent, Broadcast, Service & Loader', range: 'Câu 81 - 160' },
+      { id: 3, name: 'Phần 3: Dalvik/APK, Emulator, UI/Canvas, Cảm biến & Kết nối', range: 'Câu 161 - 240' },
+      { id: 4, name: 'Phần 4: Layout, Adapter, Lưu trữ dữ liệu, Retrofit/API, Maps & Media', range: 'Câu 241 - 328' }
+    ]
+  },
   {
     id: 'giai-thuat-song-song',
     name: 'Khái quát về giải thuật song song',
@@ -84,7 +103,7 @@ export const SUBJECTS = [
   }
 ];
 
-export const DEFAULT_SUBJECT_ID = 'giai-thuat-song-song';
+export const DEFAULT_SUBJECT_ID = 'cong-nghe-java-di-dong';
 
 export function getSubjectById(id) {
   return SUBJECTS.find(s => s.id === id) || SUBJECTS[0];

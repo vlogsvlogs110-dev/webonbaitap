@@ -14,6 +14,7 @@ export default function StatsCard({
     rose: 'text-rose-600 dark:text-rose-400',
     amber: 'text-amber-600 dark:text-amber-400',
     cyan: 'text-cyan-600 dark:text-cyan-400',
+    violet: 'text-violet-600 dark:text-violet-400',
     purple: 'text-slate-700 dark:text-slate-300',
   };
 

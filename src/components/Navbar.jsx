@@ -27,7 +27,8 @@ import {
   Zap,
   ShieldCheck,
   Gamepad2,
-  Cpu
+  Cpu,
+  Smartphone
 } from 'lucide-react';
 import SoundModal from './SoundModal';
 import { createGuestUser, logout } from '../utils/auth';
@@ -63,7 +64,9 @@ export default function Navbar({
   const isMaNguonMo = activeSubject?.id === 'ma-nguon-mo';
   const isDataMining = activeSubject?.id === 'data-mining';
   const isParallel = activeSubject?.id === 'giai-thuat-song-song';
+  const isJavaMobile = activeSubject?.id === 'cong-nghe-java-di-dong';
   const renderSubjectIcon = (id, className = 'w-4 h-4') => {
+    if (id === 'cong-nghe-java-di-dong') return <Smartphone className={className} />;
     if (id === 'data-mining') return <Database className={className} />;
     if (id === 'giai-thuat-song-song') return <Cpu className={className} />;
     if (id === 'ma-nguon-mo') return <Terminal className={className} />;
@@ -164,7 +167,9 @@ export default function Navbar({
               className="flex items-center gap-2.5 group text-left focus:outline-none shrink-0"
             >
               <div className={`w-9 h-9 sm:w-10 sm:h-10 rounded-xl flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform ${
-                isDataMining
+                isJavaMobile
+                  ? 'bg-violet-600 shadow-violet-600/20'
+                  : isDataMining
                   ? 'bg-amber-600 shadow-amber-600/20'
                   : isParallel
                   ? 'bg-cyan-600 shadow-cyan-600/20'
@@ -176,7 +181,9 @@ export default function Navbar({
               </div>
               <div className="hidden xs:block">
                 <div className={`text-xs sm:text-sm font-extrabold tracking-tight leading-none ${
-                  isDataMining
+                  isJavaMobile
+                    ? 'text-violet-600 dark:text-violet-400'
+                    : isDataMining
                     ? 'text-amber-600 dark:text-amber-400'
                     : isParallel
                     ? 'text-cyan-600 dark:text-cyan-400'
@@ -184,10 +191,10 @@ export default function Navbar({
                     ? 'text-emerald-600 dark:text-emerald-400'
                     : 'text-indigo-600 dark:text-indigo-400'
                 }`}>
-                  {isDataMining ? 'DATA MINING' : isParallel ? 'GIẢI THUẬT SONG SONG' : isMaNguonMo ? 'MÃ NGUỒN MỞ' : 'CLOUD QUIZ'}
+                  {isJavaMobile ? 'JAVA DI ĐỘNG' : isDataMining ? 'DATA MINING' : isParallel ? 'GIẢI THUẬT SONG SONG' : isMaNguonMo ? 'MÃ NGUỒN MỞ' : 'CLOUD QUIZ'}
                 </div>
                 <span className="text-[10px] font-semibold text-slate-400 dark:text-slate-500 tracking-wider">
-                  {isDataMining ? '286 CÂU CÓ ẢNH' : isParallel ? '228 CÂU CÓ ẢNH' : isMaNguonMo ? '272 CÂU CÓ ẢNH' : '228 CÂU CHUẨN'}
+                  {isJavaMobile ? '328 CÂU CHUẨN' : isDataMining ? '286 CÂU CÓ ẢNH' : isParallel ? '228 CÂU CÓ ẢNH' : isMaNguonMo ? '272 CÂU CÓ ẢNH' : '228 CÂU CHUẨN'}
                 </span>
               </div>
             </button>
@@ -201,7 +208,9 @@ export default function Navbar({
                   aria-expanded={isSubjectDropdownOpen}
                   aria-haspopup="menu"
                   className={`flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-bold transition-all border shadow-sm cursor-pointer ${
-                    isDataMining
+                    isJavaMobile
+                      ? 'bg-violet-50 dark:bg-violet-950/60 border-violet-300 dark:border-violet-800 text-violet-800 dark:text-violet-300 hover:bg-violet-100 dark:hover:bg-violet-900/60'
+                      : isDataMining
                       ? 'bg-amber-50 dark:bg-amber-950/60 border-amber-300 dark:border-amber-800 text-amber-800 dark:text-amber-300 hover:bg-amber-100 dark:hover:bg-amber-900/60'
                       : isParallel
                       ? 'bg-cyan-50 dark:bg-cyan-950/60 border-cyan-300 dark:border-cyan-800 text-cyan-800 dark:text-cyan-300 hover:bg-cyan-100 dark:hover:bg-cyan-900/60'
@@ -230,6 +239,7 @@ export default function Navbar({
                       const isMnm = sub.id === 'ma-nguon-mo';
                       const isDm = sub.id === 'data-mining';
                       const isPar = sub.id === 'giai-thuat-song-song';
+                      const isJm = sub.id === 'cong-nghe-java-di-dong';
                       return (
                         <button
                           key={sub.id}
@@ -240,7 +250,9 @@ export default function Navbar({
                           }}
                           className={`w-full flex items-center justify-between p-2.5 rounded-xl text-left text-xs font-semibold transition ${
                             isSubActive
-                              ? isDm
+                              ? isJm
+                                ? 'bg-violet-50 dark:bg-violet-950/60 text-violet-700 dark:text-violet-300'
+                                : isDm
                                 ? 'bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300'
                                 : isPar
                                 ? 'bg-cyan-50 dark:bg-cyan-950/60 text-cyan-700 dark:text-cyan-300'
@@ -255,8 +267,8 @@ export default function Navbar({
                             <div>
                               <div className="font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
                                 <span>{sub.name}</span>
-                                {isPar && (
-                                  <span className="px-1.5 py-0.2 rounded text-[10px] bg-cyan-100 text-cyan-800 dark:bg-cyan-950 dark:text-cyan-300 font-bold">
+                                {isJm && (
+                                  <span className="px-1.5 py-0.2 rounded text-[10px] bg-violet-100 text-violet-800 dark:bg-violet-950 dark:text-violet-300 font-bold">
                                     Mới
                                   </span>
                                 )}
@@ -291,7 +303,9 @@ export default function Navbar({
                   aria-current={isActive ? 'page' : undefined}
                   className={`relative flex items-center gap-1 2xl:gap-1.5 px-2 2xl:px-2.5 py-1.5 rounded-xl text-xs 2xl:text-[13px] font-semibold transition-all whitespace-nowrap shrink-0 cursor-pointer ${
                     isActive
-                      ? isDataMining
+                      ? isJavaMobile
+                        ? 'text-violet-800 dark:text-violet-300 bg-violet-50 dark:bg-violet-950/70 shadow-sm border border-violet-200/70 dark:border-violet-800/60'
+                        : isDataMining
                         ? 'text-amber-800 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/70 shadow-sm border border-amber-200/70 dark:border-amber-800/60'
                         : isParallel
                         ? 'text-cyan-800 dark:text-cyan-300 bg-cyan-50 dark:bg-cyan-950/70 shadow-sm border border-cyan-200/70 dark:border-cyan-800/60'
@@ -553,6 +567,7 @@ export default function Navbar({
                   const isMnm = sub.id === 'ma-nguon-mo';
                   const isDm = sub.id === 'data-mining';
                   const isPar = sub.id === 'giai-thuat-song-song';
+                  const isJm = sub.id === 'cong-nghe-java-di-dong';
                   return (
                     <button
                       key={sub.id}
@@ -563,7 +578,9 @@ export default function Navbar({
                       }}
                       className={`flex items-center justify-between p-2.5 rounded-xl text-xs font-bold transition-all border ${
                         isSubActive
-                          ? isDm
+                          ? isJm
+                            ? 'bg-violet-600 border-violet-500 text-white shadow-md'
+                            : isDm
                             ? 'bg-amber-600 border-amber-500 text-white shadow-md'
                             : isPar
                             ? 'bg-cyan-600 border-cyan-500 text-white shadow-md'

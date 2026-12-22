@@ -14,6 +14,7 @@ import {
   Terminal,
   Cloud,
   Cpu,
+  Smartphone,
   Layers,
   Swords,
   ArrowUpRight
@@ -42,8 +43,17 @@ export default function HomePage({
   const isMaNguonMo = activeSubject?.id === 'ma-nguon-mo';
   const isDataMining = activeSubject?.id === 'data-mining';
   const isParallel = activeSubject?.id === 'giai-thuat-song-song';
+  const isJavaMobile = activeSubject?.id === 'cong-nghe-java-di-dong';
 
-  const accent = isDataMining
+  const accent = isJavaMobile
+    ? {
+        solid: 'bg-violet-600 hover:bg-violet-700 text-white border-violet-700',
+        soft: 'bg-violet-50 dark:bg-violet-950/50 text-violet-700 dark:text-violet-300 border-violet-200 dark:border-violet-800/60',
+        text: 'text-violet-600 dark:text-violet-400',
+        ring: '#7c3aed',
+        badge: 'bg-violet-600 text-white'
+      }
+    : isDataMining
     ? {
         solid: 'bg-amber-600 hover:bg-amber-700 text-white border-amber-700',
         soft: 'bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-800/60',
@@ -76,6 +86,7 @@ export default function HomePage({
       };
 
   const renderSubjectIcon = (id, className = 'w-4 h-4') => {
+    if (id === 'cong-nghe-java-di-dong') return <Smartphone className={className} />;
     if (id === 'data-mining') return <Database className={className} />;
     if (id === 'giai-thuat-song-song') return <Cpu className={className} />;
     if (id === 'ma-nguon-mo') return <Terminal className={className} />;
@@ -138,7 +149,9 @@ export default function HomePage({
             <div className={`inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold border ${accent.soft}`}>
               {renderSubjectIcon(activeSubject?.id, 'w-3.5 h-3.5 shrink-0')}
               <span>
-                {isDataMining
+                {isJavaMobile
+                  ? '328 câu hỏi chuẩn • 4 phần kiến thức'
+                  : isDataMining
                   ? '286 câu hỏi chuẩn • 121 câu hình ảnh'
                   : isParallel
                   ? '228 câu hỏi chuẩn • 70 câu hình ảnh'
@@ -149,7 +162,9 @@ export default function HomePage({
             </div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-slate-900 dark:text-white tracking-tight leading-[1.15]">
-              {isDataMining
+              {isJavaMobile
+                ? 'Ôn thi Java cho di động'
+                : isDataMining
                 ? 'Ôn thi Data Mining'
                 : isParallel
                 ? 'Ôn thi Giải thuật song song'
@@ -159,7 +174,9 @@ export default function HomePage({
             </h1>
 
             <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base max-w-2xl leading-relaxed">
-              {isDataMining
+              {isJavaMobile
+                ? 'Ngân hàng 328 câu hỏi Lập trình ứng dụng Di động (Công nghệ Java cho di động): AndroidManifest, Activity/Fragment, Intent, Service, BroadcastReceiver, SQLite, Layout, Retrofit & Maps.'
+                : isDataMining
                 ? 'Hệ thống luyện thi Khai phá dữ liệu: Apriori & FP-Growth, Cây quyết định ID3/CLS/ILA, Chuẩn hóa & Phân cụm K-Means, Phân lớp Bayes kèm hình ảnh minh họa.'
                 : isParallel
                 ? 'Ngân hàng 228 câu hỏi Khái quát về giải thuật song song: Phân loại Flynn (SISD/SIMD/MISD/MIMD), Pipeline, P-RAM, Mạng liên kết, Speedup/Cost & Pthread/OpenMP/MPI.'
@@ -290,8 +307,8 @@ export default function HomePage({
         <StatsCard
           title="Tổng số câu"
           value={totalQuestions}
-          subtitle={isDataMining ? '4 phần • 121 ảnh' : isParallel ? '4 phần • 70 ảnh' : isMaNguonMo ? '3 phần chuẩn' : '11 phần chuẩn'}
-          color={isDataMining ? 'amber' : isParallel ? 'cyan' : isMaNguonMo ? 'emerald' : 'indigo'}
+          subtitle={isJavaMobile ? '4 phần chuẩn' : isDataMining ? '4 phần • 121 ảnh' : isParallel ? '4 phần • 70 ảnh' : isMaNguonMo ? '3 phần chuẩn' : '11 phần chuẩn'}
+          color={isJavaMobile ? 'violet' : isDataMining ? 'amber' : isParallel ? 'cyan' : isMaNguonMo ? 'emerald' : 'indigo'}
           icon={HelpCircle}
           onClick={() => onNavigate('practice')}
         />
